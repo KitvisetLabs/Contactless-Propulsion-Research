@@ -10,3 +10,7 @@ Cross-lane interface: A controls/optimization; C power/data/thermal; D/G devices
 ## Source and migration
 Original source lane: https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/main/research_lanes/I_FIELD_AGNOSTIC_CONTACTLESS_VEHICLE_LEVITATION
 The original files remain intact pending full inventory and link validation. This repository is a working copy; no physical levitation, antigravity, fusion propulsion or vehicle performance is claimed as demonstrated.
+
+
+## Cross-project integration: Quantum Gravity ↔ Propulsion
+This project will explicitly evaluate whether any candidate quantum-gravity theory yields a mathematically consistent, experimentally constrained and falsifiable propulsion-relevant prediction. It will also feed engineering requirements back into QGR research. See [Quantum Gravity Research](https://github.com/KitvisetLabs/Quantum-Gravity-Research), [UQPU](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research) and the [shared integration bridge](integration/QUANTUM_GRAVITY_PROPULSION_BRIDGE.md). Conventional force, momentum, energy and noise baselines remain mandatory; no new-physics propulsion claim is presumed.
