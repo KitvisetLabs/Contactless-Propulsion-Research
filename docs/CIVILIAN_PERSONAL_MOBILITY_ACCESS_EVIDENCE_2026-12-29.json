@@ -1,0 +1,44 @@
+{
+  "source": {
+    "creator": "UK Department for Transport",
+    "title": "National Travel Survey 2025: disability",
+    "version": "Updated 3 December 2026",
+    "url": "https://www.gov.uk/government/statistics/national-travel-survey-2025/nts-2025-disability",
+    "license": "Crown copyright 2026; Open Government Licence v3.0 except otherwise stated",
+    "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "accessed": "2026-12-29",
+    "population": "England household sample; travel within Great Britain; age 16+"
+  },
+  "reported": {
+    "DIS0401": {
+      "disabled_trips": 713,
+      "non_disabled_trips": 901
+    },
+    "DIS0402": {
+      "disabled_car_driver_pct": 41,
+      "non_disabled_car_driver_pct": 47,
+      "disabled_car_passenger_pct": 18,
+      "non_disabled_car_passenger_pct": 12
+    },
+    "DIS0405": {
+      "disabled_no_car_access_pct": 32,
+      "non_disabled_no_car_access_pct": 16
+    }
+  },
+  "derived": {
+    "annual_trip_gap": 188,
+    "relative_gap_pct": 20.865704772475027,
+    "total_car_trip_shares_pct": [
+      59,
+      59
+    ],
+    "no_car_access_pct_point_gap": 16,
+    "no_car_access_ratio": 2
+  },
+  "unknown": {
+    "thailand_estimate": null,
+    "motorcycle_specific_access": null,
+    "contactless_demand": null,
+    "energy_noise_feasibility": null
+  }
+}
