@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "id": "walk",
+      "rural": 0.7,
+      "urban": 0.7,
+      "relative_pct": 0
+    },
+    {
+      "id": "car_van_driver",
+      "rural": 10.2,
+      "urban": 7.7,
+      "relative_pct": 32.46753246753244
+    },
+    {
+      "id": "local_bus",
+      "rural": 7.2,
+      "urban": 4.9,
+      "relative_pct": 46.93877551020407
+    },
+    {
+      "id": "nonlocal_bus",
+      "rural": 88.6,
+      "urban": 101.3,
+      "relative_pct": -12.537018756169793
+    },
+    {
+      "id": "surface_rail",
+      "rural": 56,
+      "urban": 32.2,
+      "relative_pct": 73.91304347826086
+    },
+    {
+      "id": "taxi_minicab",
+      "rural": 10.5,
+      "urban": 6.4,
+      "relative_pct": 64.0625
+    },
+    {
+      "id": "all_modes",
+      "rural": 8.9,
+      "urban": 6.1,
+      "relative_pct": 45.9016393442623
+    }
+  ],
+  "unlisted": [
+    "motorcycle"
+  ],
+  "universal_rural_longer_rejected": true,
+  "scope": "average trip length, miles, rounded 0.1; 2024 England 2021 urban rural classification",
+  "source": "Defra, Statistical Digest of Rural England: 5 – Connectivity and Accessibility, July 2026, table C-1 p.43, 2024 National Travel Survey data, https://assets.publishing.service.gov.uk/media/6a5f77f7712f1615191a2373/5_Connectivity_and_Accessibility_22_07_26.pdf#page=43 ; Crown copyright 2026, OGL v3.0 p.2 https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ ; accessed 2026-12-29."
+}
