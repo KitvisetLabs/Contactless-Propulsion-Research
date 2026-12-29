@@ -1,0 +1,37 @@
+{
+  "period": "2024 to 2025",
+  "rows": [
+    {
+      "id": "car_driver",
+      "change_percent": -9,
+      "measure": "person trips/person/year",
+      "population": "England residents in Great Britain"
+    },
+    {
+      "id": "car_passenger",
+      "change_percent": -12,
+      "measure": "person trips/person/year",
+      "population": "England residents in Great Britain"
+    },
+    {
+      "id": "car_taxi_traffic",
+      "change_percent": 2,
+      "measure": "vehicle traffic",
+      "population": "Great Britain road network including other travel and residents"
+    },
+    {
+      "id": "motorcycle_traffic",
+      "change_percent": 0,
+      "measure": "vehicle traffic",
+      "population": "Great Britain road network including other travel and residents"
+    }
+  ],
+  "descriptive_percentage_point_contrast": {
+    "car_driver_vs_car_taxi": -11,
+    "car_passenger_vs_car_taxi": -14
+  },
+  "same_estimand": false,
+  "car_trip_traffic_opposite_directions": true,
+  "motorcycle_preference_inference_allowed": false,
+  "source": "Department for Transport, NTS 2025: Quality report, updated 3 December 2026, section 3, trip rates and coherence with other official statistics; section 2, road traffic population. https://www.gov.uk/government/statistics/national-travel-survey-2025/nts-2025-quality-report . © Crown copyright 2026, Open Government Licence v3.0 https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ . Accessed 2026-12-29. Facts and original calculations only."
+}
