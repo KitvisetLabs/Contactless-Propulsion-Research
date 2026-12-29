@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-29",
+  "round": "23:40–23:45 ICT",
+  "base": "3197e7628276b005c41894c1ea8d2b9454af0909",
+  "firstHead": "bc1de12298067511bd279eb2c80bd8aff12d7979",
+  "firstCompare": "https://github.com/KitvisetLabs/Contactless-Propulsion-Research/compare/3197e7628276b005c41894c1ea8d2b9454af0909...bc1de12298067511bd279eb2c80bd8aff12d7979",
+  "roundHead": "Git commit containing manifest; pin exact SHA in review",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_2340_2026-12-29.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_2345_2026-12-29.md",
+    "docs/CIVILIAN_THAILAND_LOCAL_TRAVEL_CATEGORY_SCOPE_2026-12-29.json",
+    "docs/CIVILIAN_THAILAND_LOCAL_TRAVEL_CATEGORY_SCOPE_2026-12-29.md",
+    "docs/CIVILIAN_THAILAND_REGULAR_TRAVEL_CLASS_WEIGHT_BOUND_2026-12-29.json",
+    "docs/CIVILIAN_THAILAND_REGULAR_TRAVEL_CLASS_WEIGHT_BOUND_2026-12-29.md",
+    "docs/REVIEW_ROUND_2340_2345_2026-12-29.json",
+    "scripts/civilian_thailand_local_travel_category_scope.mjs",
+    "scripts/civilian_thailand_regular_travel_class_weight_bound.mjs"
+  ],
+  "expectedCount": 10,
+  "review": "Two non-force commits existing open PR; no merge. Bounded compare base to manifest commit."
+}

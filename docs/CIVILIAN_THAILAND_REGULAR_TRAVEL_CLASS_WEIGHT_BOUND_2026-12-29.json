@@ -1,0 +1,34 @@
+{
+  "source": "Thailand NSO Household Socio-Economic Survey 2023 [Table7 PDF90](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_45133.pdf#page=90), accessed official indexed page 2026-12-29. Historical monthly regular local transportation average by socio-economic class and all-household mean; selected public aggregate facts, original mixture bound.",
+  "result": {
+    "vals": [
+      1759,
+      1618,
+      991,
+      2076,
+      3610,
+      1056,
+      1074,
+      1792,
+      1679,
+      948
+    ],
+    "mean": 1770,
+    "target": 3610,
+    "min": 948,
+    "max": 2076,
+    "conditionalWeight": [
+      0,
+      0.30879038317054847
+    ],
+    "zeroWitness": [
+      0.6666666666666666,
+      0.33333333333333337
+    ],
+    "upperWitness": [
+      0.30879038317054847,
+      0.6912096168294515
+    ],
+    "actualWeight": null
+  }
+}
