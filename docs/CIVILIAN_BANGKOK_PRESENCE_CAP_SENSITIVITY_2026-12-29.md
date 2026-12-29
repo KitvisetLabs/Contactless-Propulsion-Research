@@ -1,0 +1,7 @@
+# Civilian Bangkok — presence inference under alternate trip caps
+
+R12 constructive cap-four hypothetical reversal extended to cap 2,3,4,5 with exact published aggregates. Cap 2 impossible because 26,520 slots <31,055 trips. Cap 3 is already sufficient for disjoint constructive reversal of car/motorcycle presence, as are 4 and 5. Exact constraints and source totals checked; synthetic rows not released, only derived scenario counts. These caps are not documented survey facts. No unique people, public preference, city mode share, routes or technical vehicle conclusions. Next joint presence versus disjoint construction.
+
+Source: Thailand OTP / Chulalongkorn / Srinakharinwirot Universities, Innovative Big Data Analytic Systems Development Phase I Bangkok, executive summary indexed 2024 [Table3.6-2 PDF130](https://www.otp.go.th/uploads/tiny_uploads/PDF/2567-10/POTP-01102024-01_Exe%20Sum%20Rep%20eng%20Big%20Data_comp.pdf#page=130). [Love Money R12 §3](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d957125d2901aadfa3366dd9440f0bff3b455b70/research/integration/CROSS_PROJECT_INTEGRATION_R12.md), KitvisetLabs original hypothetical cap-4 construction. Accessed 2026-12-29. Public aggregate facts only, source rights not established.
+
+[Structured result](CIVILIAN_BANGKOK_PRESENCE_CAP_SENSITIVITY_2026-12-29.json), reproduce `node scripts/civilian_bangkok_presence_cap_sensitivity.mjs`; V8 verified, independent review pending.

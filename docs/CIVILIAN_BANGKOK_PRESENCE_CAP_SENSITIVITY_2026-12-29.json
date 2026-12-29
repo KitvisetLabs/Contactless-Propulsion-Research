@@ -1,0 +1,55 @@
+{
+  "source": "Thailand OTP / Chulalongkorn / Srinakharinwirot Universities, Innovative Big Data Analytic Systems Development Phase I Bangkok, executive summary indexed 2024 [Table3.6-2 PDF130](https://www.otp.go.th/uploads/tiny_uploads/PDF/2567-10/POTP-01102024-01_Exe%20Sum%20Rep%20eng%20Big%20Data_comp.pdf#page=130). [Love Money R12 §3](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d957125d2901aadfa3366dd9440f0bff3b455b70/research/integration/CROSS_PROJECT_INTEGRATION_R12.md), KitvisetLabs original hypothetical cap-4 construction. Accessed 2026-12-29. Public aggregate facts only, source rights not established.",
+  "result": {
+    "n": 13260,
+    "total": 31055,
+    "rows": [
+      {
+        "cap": 2,
+        "aggregateCapacity": 26520,
+        "feasibleCapacity": false,
+        "A": null,
+        "B": null
+      },
+      {
+        "cap": 3,
+        "aggregateCapacity": 39780,
+        "feasibleCapacity": true,
+        "A": {
+          "carPresence": 5968,
+          "motoPresence": 2632
+        },
+        "B": {
+          "carPresence": 1990,
+          "motoPresence": 7895
+        }
+      },
+      {
+        "cap": 4,
+        "aggregateCapacity": 53040,
+        "feasibleCapacity": true,
+        "A": {
+          "carPresence": 5968,
+          "motoPresence": 1974
+        },
+        "B": {
+          "carPresence": 1492,
+          "motoPresence": 7895
+        }
+      },
+      {
+        "cap": 5,
+        "aggregateCapacity": 66300,
+        "feasibleCapacity": true,
+        "A": {
+          "carPresence": 5968,
+          "motoPresence": 1579
+        },
+        "B": {
+          "carPresence": 1194,
+          "motoPresence": 7895
+        }
+      }
+    ]
+  }
+}
