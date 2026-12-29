@@ -1,0 +1,35 @@
+{
+  "source": "KitvisetLabs R07 directed-context/resource-yield groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b95cda32e36ffc5b3038aee4522cc22776122518/research/integration/CROSS_PROJECT_INTEGRATION_R07.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; previously source-pinned OTP historical proxy https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/bdcb220155c3471e3e986d4c4fa14f857f5e2426/docs/CIVILIAN_BANGKOK_HISTORICAL_EXPENSE_VOLUME_PROXY_2026-12-29.md ; OTP road relief report PDF58 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project06/07_Summary_Report_Eng_compressed.pdf#page=58 and annual Bangkok Travel Demand Survey PDF16/28 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=28 ; selected historic public facts, reference-only rights.",
+  "result": [
+    {
+      "mode": "car",
+      "older": 793.4514,
+      "newer": 703.824,
+      "relativeCoverageThreshold": 1.1273434835981724,
+      "delta20": [
+        -230.3922,
+        51.13739999999984
+      ],
+      "delta25": [
+        -265.5834000000001,
+        86.32859999999994
+      ],
+      "scope": "synthetic relative scope multiplier, not justified correction"
+    },
+    {
+      "mode": "motorcycle",
+      "older": 77.588,
+      "newer": 98.7624,
+      "relativeCoverageThreshold": 0.7856026180003726,
+      "delta20": [
+        1.4219200000000143,
+        40.92688
+      ],
+      "delta25": [
+        -3.5161999999999978,
+        45.86500000000001
+      ],
+      "scope": "synthetic relative scope multiplier, not justified correction"
+    }
+  ]
+}

@@ -120,3 +120,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [20:15 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_2015_2026-12-29.md) — subtype, path bound and expense proxy; review pending.
 
 - [20:20 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_2020_2026-12-29.md) — temporal scope, mixed operator words and interval controls; review pending.
+
+- [20:25 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_2025_2026-12-29.md) — temporal tags, nested commutator and coverage threshold; review pending.
