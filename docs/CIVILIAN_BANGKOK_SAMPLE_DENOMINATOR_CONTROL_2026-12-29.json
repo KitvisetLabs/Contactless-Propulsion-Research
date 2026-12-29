@@ -1,0 +1,32 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 Table3-2 PDF20 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=20 ; annual PDF9 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=9 ; selected facts reference-only rights.",
+  "result": {
+    "rows": [
+      {
+        "area": "Bangkok",
+        "households": 3103483,
+        "sample": 39711,
+        "coverage": 0.012795623497857084,
+        "expansionProxy": 78.1517211855657
+      },
+      {
+        "area": "Samut Prakan",
+        "households": 711804,
+        "sample": 8666,
+        "coverage": 0.012174699776904878,
+        "expansionProxy": 82.13754904223401
+      },
+      {
+        "area": "Chachoengsao",
+        "households": 73702,
+        "sample": 1035,
+        "coverage": 0.014043038180782069,
+        "expansionProxy": 71.20966183574879
+      }
+    ],
+    "overall": 0.012697111247423534,
+    "aboveExpected": 0.06719999999999993,
+    "aboveOnePercentTarget": 0.26972040452111834,
+    "scope": "household coverage ratios, not response rates or actual survey weights"
+  }
+}

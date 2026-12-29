@@ -1,0 +1,7 @@
+# Civilian household survey denominators and representation
+
+OTP household survey actual sample 74,704 versus expected70,000 and 1% target58,835; these yield distinct completion percentages. Selected area household coverage differs, so equal raw participant weighting is not equivalent to household frame weighting. Expansion proxies are simple inverse coverage, not published survey weights, nor response rate without invited count. Need actual design/nonresponse weights before inferring service needs or combining subgroup rates. No engineering or operational advice.
+
+Source: Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 Table3-2 PDF20 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=20 ; annual PDF9 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=9 ; selected facts reference-only rights.
+
+[Structured result](CIVILIAN_BANGKOK_SAMPLE_DENOMINATOR_CONTROL_2026-12-29.json). Reproduce: `node scripts/civilian_bangkok_sample_denominator.mjs`; V8 checked, independent review pending.
