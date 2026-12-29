@@ -1,0 +1,7 @@
+# Civilian age-purpose trip-rate weighting controls
+
+Using reported population shares, compare purpose rate weighted by population alone versus population×traveler participation normalized by traveler total. Latter more closely reproduces published purpose summaries, consistent with traveler-conditional reporting. Rounding-level consistency, not proof of actual survey weights or independent replication of raw microdata; purpose labels distinct from home/non-home model categories. R02 method: matched summaries not independent evidence. No hardware or service-specific inference.
+
+Source: KitvisetLabs cross-project integration R02 independent-evidence group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b18c2a99bfc42c6c5e5e06304de4d1bc46ef13d4/research/integration/CROSS_PROJECT_INTEGRATION_R02.md ; project-owned records Apache-2.0 where authorized; source-specific rights retained; method only. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 population shares PDF21, purpose/participation PDF25 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=25 ; annual PDF17 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=17 ; selected facts reference-only rights.
+
+[Structured result](CIVILIAN_BANGKOK_AGE_PURPOSE_WEIGHT_RECONCILIATION_2026-12-29.json). Reproduce: `node scripts/civilian_bangkok_age_purpose_weights.mjs`; V8 checked, independent review pending.
