@@ -1,0 +1,23 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 mode share p25 and distances p26 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=26 ; annual p23 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=23 ; selected public numeric facts, reference-only rights.",
+  "result": {
+    "rows": [
+      {
+        "mode": "car",
+        "tripPct": 49.6,
+        "km": 15.3,
+        "withinPairTripShare": 0.6085889570552148,
+        "withinPairDistanceProxyShare": 0.7322198743740412
+      },
+      {
+        "mode": "motorcycle",
+        "tripPct": 31.9,
+        "km": 8.7,
+        "withinPairTripShare": 0.39141104294478524,
+        "withinPairDistanceProxyShare": 0.26778012562595876
+      }
+    ],
+    "pairMeanKm": 12.716687116564419,
+    "scope": "main-mode survey trip-distance proxy for two modes only"
+  }
+}

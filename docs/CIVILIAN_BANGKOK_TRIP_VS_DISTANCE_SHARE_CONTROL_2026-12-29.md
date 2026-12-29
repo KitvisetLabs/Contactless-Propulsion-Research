@@ -1,0 +1,7 @@
+# Civilian personal mobility trip-count vs trip-distance composition
+
+Within the two conventional main modes only, compare reported trip counts (car49.6%, motorcycle31.9%) to trip-count times mean reported trip distance (15.3,8.7km). These are main-mode trip-distance proxies, not actual vehicle-km, passenger-km by segment, occupancy-adjusted distance, emissions or energy. Different weights answer different service questions. No physical vehicle design. Seek matched segment and occupancy before using distance for energy comparison.
+
+Source: Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 mode share p25 and distances p26 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=26 ; annual p23 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=23 ; selected public numeric facts, reference-only rights.
+
+[Structured result](CIVILIAN_BANGKOK_TRIP_VS_DISTANCE_SHARE_CONTROL_2026-12-29.json). Reproduce: `node scripts/civilian_bangkok_trip_distance_share.mjs`; V8 checked, independent review pending.
