@@ -38,3 +38,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 ## 2026-12-29 — Civilian passenger source audit
 - [Operating-evidence register](docs/CIVILIAN_PASSENGER_SOURCE_REGISTER_2026-12-29.md) (machine-readable companion): distinguishes three documented civilian operating services in particular transport settings from one dated test/development case. This is a source audit only, not physical or engineering validation. Next: independently published passenger-service/accessibility/ridership and lifecycle evidence, with source versions and reuse terms; retain unavailable fields as null.
+
+- [17:00 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_1700_2026-12-29.md) — new source and independent bounded checks; review pending.

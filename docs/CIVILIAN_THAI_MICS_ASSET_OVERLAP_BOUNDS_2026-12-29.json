@@ -1,0 +1,225 @@
+{
+  "source": "National Statistical Office Thailand, in collaboration with UNICEF, Thailand Multiple Indicator Cluster Survey 2022, Survey Findings Report, July 2023, Table SR.2.2, printed p.26, https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230726093138_35751.pdf#page=47 ; NSO website policy §4.5 https://www.nso.go.th/nsoweb/main/website_policy?set_lang=en ; rights to entire report not established, selected public statistic facts only, no table/figures imported. Accessed 2026-12-29.",
+  "result": {
+    "unit": "tenths of percentage point, not household counts",
+    "rows": [
+      {
+        "area": "Total",
+        "m": 788,
+        "c": 495,
+        "both_bounds": [
+          283,
+          495
+        ],
+        "neither_bounds": [
+          0,
+          212
+        ],
+        "synthetic_endpoints": [
+          {
+            "both": 283,
+            "m_only": 505,
+            "c_only": 212,
+            "neither": 0
+          },
+          {
+            "both": 495,
+            "m_only": 293,
+            "c_only": 0,
+            "neither": 212
+          }
+        ]
+      },
+      {
+        "area": "Urban",
+        "m": 721,
+        "c": 495,
+        "both_bounds": [
+          216,
+          495
+        ],
+        "neither_bounds": [
+          0,
+          279
+        ],
+        "synthetic_endpoints": [
+          {
+            "both": 216,
+            "m_only": 505,
+            "c_only": 279,
+            "neither": 0
+          },
+          {
+            "both": 495,
+            "m_only": 226,
+            "c_only": 0,
+            "neither": 279
+          }
+        ]
+      },
+      {
+        "area": "Rural",
+        "m": 868,
+        "c": 494,
+        "both_bounds": [
+          362,
+          494
+        ],
+        "neither_bounds": [
+          0,
+          132
+        ],
+        "synthetic_endpoints": [
+          {
+            "both": 362,
+            "m_only": 506,
+            "c_only": 132,
+            "neither": 0
+          },
+          {
+            "both": 494,
+            "m_only": 374,
+            "c_only": 0,
+            "neither": 132
+          }
+        ]
+      },
+      {
+        "area": "Bangkok",
+        "m": 489,
+        "c": 428,
+        "both_bounds": [
+          0,
+          428
+        ],
+        "neither_bounds": [
+          83,
+          511
+        ],
+        "synthetic_endpoints": [
+          {
+            "both": 0,
+            "m_only": 489,
+            "c_only": 428,
+            "neither": 83
+          },
+          {
+            "both": 428,
+            "m_only": 61,
+            "c_only": 0,
+            "neither": 511
+          }
+        ]
+      },
+      {
+        "area": "Central",
+        "m": 778,
+        "c": 551,
+        "both_bounds": [
+          329,
+          551
+        ],
+        "neither_bounds": [
+          0,
+          222
+        ],
+        "synthetic_endpoints": [
+          {
+            "both": 329,
+            "m_only": 449,
+            "c_only": 222,
+            "neither": 0
+          },
+          {
+            "both": 551,
+            "m_only": 227,
+            "c_only": 0,
+            "neither": 222
+          }
+        ]
+      },
+      {
+        "area": "North",
+        "m": 890,
+        "c": 505,
+        "both_bounds": [
+          395,
+          505
+        ],
+        "neither_bounds": [
+          0,
+          110
+        ],
+        "synthetic_endpoints": [
+          {
+            "both": 395,
+            "m_only": 495,
+            "c_only": 110,
+            "neither": 0
+          },
+          {
+            "both": 505,
+            "m_only": 385,
+            "c_only": 0,
+            "neither": 110
+          }
+        ]
+      },
+      {
+        "area": "Northeast",
+        "m": 885,
+        "c": 477,
+        "both_bounds": [
+          362,
+          477
+        ],
+        "neither_bounds": [
+          0,
+          115
+        ],
+        "synthetic_endpoints": [
+          {
+            "both": 362,
+            "m_only": 523,
+            "c_only": 115,
+            "neither": 0
+          },
+          {
+            "both": 477,
+            "m_only": 408,
+            "c_only": 0,
+            "neither": 115
+          }
+        ]
+      },
+      {
+        "area": "South",
+        "m": 875,
+        "c": 458,
+        "both_bounds": [
+          333,
+          458
+        ],
+        "neither_bounds": [
+          0,
+          125
+        ],
+        "synthetic_endpoints": [
+          {
+            "both": 333,
+            "m_only": 542,
+            "c_only": 125,
+            "neither": 0
+          },
+          {
+            "both": 458,
+            "m_only": 417,
+            "c_only": 0,
+            "neither": 125
+          }
+        ]
+      }
+    ]
+  },
+  "evidence_class": "published marginal percentages and synthetic arithmetic bounds; no observed joint distribution"
+}
