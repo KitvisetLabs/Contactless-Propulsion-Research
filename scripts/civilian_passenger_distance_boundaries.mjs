@@ -1,0 +1,4 @@
+const total=829,carVanTaxi=700,roundedMotorcycleShare=1;
+const result={total_billion_pkm:total,car_van_taxi_billion_pkm:carVanTaxi,car_van_taxi_share_pct:100*carVanTaxi/total,reported_motorcycle_share_pct:roundedMotorcycleShare,motorcycle_billion_pkm_rounded_share_interval:[total*5/1000,total*15/1000],interval_assumption:"conditional on conventional nearest whole percent and displayed total treated fixed; not source estimate",car_taxi_vehicle_miles_comparable:false,occupancy_window_years:{2024:2,2025:3}};
+if(Math.round(result.car_van_taxi_share_pct)!==84||Math.abs(result.motorcycle_billion_pkm_rounded_share_interval[0]-4.145)>1e-10||Math.abs(result.motorcycle_billion_pkm_rounded_share_interval[1]-12.435)>1e-10||result.car_taxi_vehicle_miles_comparable)throw Error("coverage check");
+if(typeof console!=="undefined")console.log(JSON.stringify(result,null,2));
