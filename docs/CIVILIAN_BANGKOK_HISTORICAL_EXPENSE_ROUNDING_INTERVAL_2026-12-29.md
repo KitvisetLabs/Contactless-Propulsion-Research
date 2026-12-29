@@ -1,0 +1,7 @@
+# Civilian historical expense proxy rounding uncertainty
+
+Using prior nominal cost-volume products, apply independent conservative nearest rounding bounds total±.05m/day, share±.05 percentage point, expense±.5 baht/trip. Conditional proxy directions remain separated from zero across those intervals. Rounding robustness does not solve mismatched historical coverage, price changes or weighting; no actual aggregate expense trend or forecast. R07 interval discipline, no vehicle engineering.
+
+Source: KitvisetLabs R07 directed-context/resource-yield groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b95cda32e36ffc5b3038aee4522cc22776122518/research/integration/CROSS_PROJECT_INTEGRATION_R07.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; Thailand OTP Bangkok road relief report Fig3-2 PDF58 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project06/07_Summary_Report_Eng_compressed.pdf#page=58 shares ; OTP Bangkok Travel Demand Survey 2022 annual A21 Consultant/PlanPro/TransConsult PDF16 totals https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=16 and PDF28 expense means; selected historical facts reference-only.
+
+[Structured result](CIVILIAN_BANGKOK_HISTORICAL_EXPENSE_ROUNDING_INTERVAL_2026-12-29.json). Reproduce: `node scripts/civilian_bangkok_historical_expense_rounding.mjs`; V8 checked, independent review pending.
