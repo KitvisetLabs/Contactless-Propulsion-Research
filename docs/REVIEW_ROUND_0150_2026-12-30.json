@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "01:50 ICT",
+  "base": "703dba81604b3c6451e8b9427cb6e967c4de2869",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_0150_2026-12-30.md",
+    "docs/CIVILIAN_THAILAND_2025_H1_REGIONAL_WEIGHT_INTERVALS_2026-12-30.json",
+    "docs/CIVILIAN_THAILAND_2025_H1_REGIONAL_WEIGHT_INTERVALS_2026-12-30.md",
+    "docs/REVIEW_ROUND_0150_2026-12-30.json",
+    "scripts/civilian_thailand_2025_h1_regional_weight_intervals.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

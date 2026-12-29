@@ -1,0 +1,64 @@
+{
+  "source": "Thailand NSO 2025 first-half SES [Table3 PDF p26](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=26), actual published indebted-household counts and percentages by region, [Table2 PDF p25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), direct read; historical aggregate facts only.",
+  "result": {
+    "rows": [
+      {
+        "region": "Bangkok+3",
+        "debt": 1667712,
+        "permille": 312,
+        "travel": 4783,
+        "lo": 5336678.4,
+        "hi": 5353810.593900481
+      },
+      {
+        "region": "central",
+        "debt": 2156642,
+        "permille": 374,
+        "travel": 3603,
+        "lo": 5758723.631508678,
+        "hi": 5774141.900937081
+      },
+      {
+        "region": "north",
+        "debt": 1677337,
+        "permille": 422,
+        "travel": 2325,
+        "lo": 3970028.402366864,
+        "hi": 3979447.2123368923
+      },
+      {
+        "region": "northeast",
+        "debt": 3185678,
+        "permille": 525,
+        "travel": 2629,
+        "lo": 6062184.5861084685,
+        "hi": 6073742.612011439
+      },
+      {
+        "region": "south",
+        "debt": 1221522,
+        "permille": 384,
+        "travel": 3555,
+        "lo": 3176910.2730819248,
+        "hi": 3185194.263363755
+      }
+    ],
+    "national": {
+      "debt": 9908891,
+      "permille": 407,
+      "lo": 24316296.932515338,
+      "hi": 24376115.621156212
+    },
+    "sumLo": 24304525.293065935,
+    "sumHi": 24366336.58254965,
+    "intersection": [
+      24316296.932515338,
+      24366336.58254965
+    ],
+    "outerTravelMean": [
+      3403.342455550147,
+      3405.276205444427
+    ],
+    "publishedComponentSum": 3404
+  }
+}

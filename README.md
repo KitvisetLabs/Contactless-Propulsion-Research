@@ -224,3 +224,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [01:30 ICT Dec30 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_0130_2026-12-30.md) and [bounded review](docs/REVIEW_ROUND_0130_2026-12-30.json) — source and bounded controls; review pending.
 
 - [01:40 ICT Dec30 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_0140_2026-12-30.md) and [bounded review](docs/REVIEW_ROUND_0140_2026-12-30.json) — source and bounded controls; review pending.
+
+- [01:50 ICT Dec30 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_0150_2026-12-30.md) and [bounded review](docs/REVIEW_ROUND_0150_2026-12-30.json) — source and bounded controls; review pending.
