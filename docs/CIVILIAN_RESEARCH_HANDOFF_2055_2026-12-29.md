@@ -1,0 +1,1 @@
+I-005/I-007 civilian historical service/primary source: R10 scalarization extended to unknown rail mix and time value. No preference data. I-001–004/I-006 no new technical evidence, no technical design or testing; conventional modes comparator only. Review pending; matched aggregate needed.
