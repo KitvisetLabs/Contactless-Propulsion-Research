@@ -1,0 +1,81 @@
+{
+  "categories": [
+    {
+      "id": "EG61",
+      "group": "purchase",
+      "scope": "car/van/pickup"
+    },
+    {
+      "id": "EG62",
+      "group": "purchase",
+      "scope": "motorcycle/bicycle/other combined"
+    },
+    {
+      "id": "EG71",
+      "group": "normal_transport",
+      "scope": "public multimodal"
+    },
+    {
+      "id": "EG72",
+      "group": "normal_transport",
+      "scope": "school/staff transport"
+    },
+    {
+      "id": "EG73",
+      "group": "normal_transport",
+      "scope": "taxi/tricycle/motorcycle/others combined"
+    },
+    {
+      "id": "EG74",
+      "group": "normal_transport",
+      "scope": "private fuel"
+    },
+    {
+      "id": "EG75",
+      "group": "normal_transport",
+      "scope": "private fuel parent category"
+    },
+    {
+      "id": "EG7501",
+      "group": "normal_transport",
+      "scope": "child category EG75"
+    },
+    {
+      "id": "EG7502",
+      "group": "normal_transport",
+      "scope": "child category EG75"
+    },
+    {
+      "id": "EG7503",
+      "group": "normal_transport",
+      "scope": "child category EG75"
+    },
+    {
+      "id": "EG7504",
+      "group": "normal_transport",
+      "scope": "child category EG75"
+    }
+  ],
+  "recall_months": 12,
+  "columns": [
+    "annual_cash",
+    "annual_in_kind",
+    "office_monthly_cash",
+    "office_monthly_in_kind"
+  ],
+  "scenarios": [
+    {
+      "public_service": 600,
+      "private_fuel": 400,
+      "total": 1000
+    },
+    {
+      "public_service": 200,
+      "private_fuel": 800,
+      "total": 1000
+    }
+  ],
+  "warning": "synthetic not surveyed; parent-child disallow double count, exact production aggregation unverified",
+  "observed_mode_split": null,
+  "source": "National Statistical Office Thailand, The 2024 Household Socio-Economic Survey, published 2025, Appendix B SES.2 expenditure questionnaire, item8.1–8.4 pp.104–105, https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260128091234_49296.pdf ; accessed 2026-12-29. Reference and field identifiers only, reuse licence not verified, no respondent records."
+}
