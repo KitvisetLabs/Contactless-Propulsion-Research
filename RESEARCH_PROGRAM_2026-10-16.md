@@ -34,3 +34,6 @@ Autonomous reading, modeling, drafting, unit tests and PRs permitted within repo
 
 ## 2026-12-29 — Civilian passenger source audit
 - [Operating-evidence register](docs/CIVILIAN_PASSENGER_SOURCE_REGISTER_2026-12-29.md) (machine-readable companion): distinguishes three documented civilian operating services in particular transport settings from one dated test/development case. This is a source audit only, not physical or engineering validation. Next: independently published passenger-service/accessibility/ridership and lifecycle evidence, with source versions and reuse terms; retain unavailable fields as null.
+
+## Scope and migration clarification (2026-12-29; review pending)
+See [the standalone research scope and continuation audit](RESEARCH_SCOPE_AND_HANDOFF_2026-12-29.md) for the owner-defined civilian automobile/motorcycle objective, comparative-only evidence from existing passenger transport services, and the distinction between historical Lane I and current UQPU A–H. The dated program text remains intact as history. This note adds no technical method, mechanism claim, design or performance result.

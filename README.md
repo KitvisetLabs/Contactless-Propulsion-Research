@@ -2,7 +2,9 @@
 
 **Canonical repository:** https://github.com/KitvisetLabs/Contactless-Propulsion-Research
 
-Primary owner for contactless lift/propulsion research, including Earth-field feasibility bounds, superconducting guideway limits, atmospheric EHD/ionic wind, matched-mission noise/thrust/energy contracts and fusion-to-propulsion accounting.
+**Primary owner-defined goal:** research the feasibility of a fully contactless civilian personal automobile and motorcycle, prioritizing quiet operation and minimum total energy for a safe defined mission. Existing conventional passenger services are comparative references, not evidence that this personal-vehicle objective is achieved. See [scope and migration handoff — 2026-12-29](RESEARCH_SCOPE_AND_HANDOFF_2026-12-29.md).
+
+This standalone repository owns contactless research, including Earth-field feasibility bounds, superconducting guideway limits, atmospheric EHD/ionic wind, matched-mission noise/thrust/energy contracts and fusion-to-propulsion accounting.
 
 Start with `RESEARCH_PROGRAM_2026-10-16.md`, then the ionic-jet/fusion and quiet-high-thrust directives. All current artifacts are `MODEL_ONLY` or research plans. No antigravity, arbitrary-terrain levitation, occupied vehicle, onboard fusion or propulsion performance is demonstrated. High-voltage, high-field, outdoor, occupied or hazardous tests require explicit human authorization and safety review.
 
