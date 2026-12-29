@@ -1,0 +1,54 @@
+{
+  "source": "Thailand OTP, Bangkok Travel Demand Survey 2022 executive summary Oct 2023 [Table4-13 PDF56](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=56), accessed official indexed page 2026-12-29. Selected civilian value-of-time model inputs/forecasts, reference only; no technical vehicle data reused.",
+  "result": {
+    "factor": 1.5076954615987284,
+    "rows": [
+      {
+        "name": "motorcycle",
+        "base": 69,
+        "end": 104.1,
+        "projected": 104.03098685031226,
+        "residual": 0.0690131496877342,
+        "impliedAnnual": 0.01181917148975975,
+        "roundingCompatible": true
+      },
+      {
+        "name": "passengerCar",
+        "base": 126,
+        "end": 190,
+        "projected": 189.96962816143977,
+        "residual": 0.03037183856022807,
+        "impliedAnnual": 0.011804621466593224,
+        "roundingCompatible": true
+      },
+      {
+        "name": "high",
+        "base": 112.8,
+        "end": 170,
+        "projected": 170.06804806833657,
+        "residual": -0.06804806833656585,
+        "impliedAnnual": 0.011788430778869818,
+        "roundingCompatible": true
+      },
+      {
+        "name": "medium",
+        "base": 67.5,
+        "end": 101.9,
+        "projected": 101.76944365791417,
+        "residual": 0.1305563420858391,
+        "impliedAnnual": 0.011837062672874543,
+        "roundingCompatible": false
+      },
+      {
+        "name": "low",
+        "base": 59,
+        "end": 89.1,
+        "projected": 88.95403223432497,
+        "residual": 0.14596776567502445,
+        "impliedAnnual": 0.011847399312573614,
+        "roundingCompatible": false
+      }
+    ],
+    "notObservedFuture": true
+  }
+}
