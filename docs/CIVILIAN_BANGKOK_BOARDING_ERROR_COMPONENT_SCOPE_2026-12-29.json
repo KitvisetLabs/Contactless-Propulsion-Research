@@ -1,0 +1,34 @@
+{
+  "source": "Thailand OTP, Bangkok Travel Demand Survey 2022 executive summary Oct2023 [Table4-34 PDF71](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=71), accessed official indexed page 2026-12-29. Selected aggregate historical boarding totals, original decomposition; source rights not established.",
+  "result": {
+    "rows": [
+      {
+        "year": 2022,
+        "actual": 4710000,
+        "model": 5480400,
+        "busActual": 2993000,
+        "busModel": 3637500,
+        "totalDiff": 770400,
+        "busDiff": 644500,
+        "busFraction": 0.8365784008307373,
+        "restA": 1717000,
+        "restM": 1842900,
+        "restRelative": 0.07332556785090273
+      },
+      {
+        "year": 2023,
+        "actual": 4953900,
+        "model": 5786200,
+        "busActual": 3003000,
+        "busModel": 3703500,
+        "totalDiff": 832300,
+        "busDiff": 700500,
+        "busFraction": 0.841643638111258,
+        "restA": 1950900,
+        "restM": 2082700,
+        "restRelative": 0.06755856271464453
+      }
+    ],
+    "actualOmittedMotorcycleTaxiCount": null
+  }
+}
