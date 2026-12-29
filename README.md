@@ -152,3 +152,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [21:35 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_2135_2026-12-29.md) — bounded rank and denominator controls; review pending.
 
 - [21:40 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_2140_2026-12-29.md) — source and bounded controls; review pending.
+
+- [21:45 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_2145_2026-12-29.md) — source and joint scope controls; review pending.

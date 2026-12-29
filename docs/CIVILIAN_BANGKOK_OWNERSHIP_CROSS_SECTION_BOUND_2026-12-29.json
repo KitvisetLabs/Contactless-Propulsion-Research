@@ -1,0 +1,94 @@
+{
+  "source": "Thailand OTP, A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive summary Oct 2023 [§3.1.2 PDF23](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=23), accessed 2026-12-29 official indexed page. Selected historical public ownership percentages only; original bounds.",
+  "result": {
+    "rows": [
+      {
+        "k": "both",
+        "p": 0.26,
+        "q": 0.372,
+        "persistence": [
+          0,
+          0.26
+        ],
+        "entry": [
+          0.11199999999999999,
+          0.372
+        ],
+        "exit": [
+          0,
+          0.26
+        ]
+      },
+      {
+        "k": "carAny",
+        "p": 0.554,
+        "q": 0.6559999999999999,
+        "persistence": [
+          0.20999999999999996,
+          0.554
+        ],
+        "entry": [
+          0.10199999999999987,
+          0.44599999999999995
+        ],
+        "exit": [
+          0,
+          0.3440000000000001
+        ]
+      },
+      {
+        "k": "motoAny",
+        "p": 0.48,
+        "q": 0.627,
+        "persistence": [
+          0.10699999999999998,
+          0.48
+        ],
+        "entry": [
+          0.14700000000000002,
+          0.52
+        ],
+        "exit": [
+          0,
+          0.373
+        ]
+      },
+      {
+        "k": "any",
+        "p": 0.774,
+        "q": 0.911,
+        "persistence": [
+          0.685,
+          0.774
+        ],
+        "entry": [
+          0.137,
+          0.22599999999999998
+        ],
+        "exit": [
+          0,
+          0.08899999999999997
+        ]
+      },
+      {
+        "k": "none",
+        "p": 0.226,
+        "q": 0.089,
+        "persistence": [
+          0,
+          0.089
+        ],
+        "entry": [
+          0,
+          0.089
+        ],
+        "exit": [
+          0.137,
+          0.226
+        ]
+      }
+    ],
+    "sameCohortHypothetical": true,
+    "actualPanel": null
+  }
+}
