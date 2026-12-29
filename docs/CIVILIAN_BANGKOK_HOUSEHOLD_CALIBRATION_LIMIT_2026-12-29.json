@@ -1,0 +1,26 @@
+{
+  "source": "Thailand OTP, Bangkok Travel Demand Survey 2022 executive summary Oct 2023, [§3.1.1 PDF17](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=17), [Table3-2 PDF20](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=20), accessed 2026-12-29 official indexed primary pages. Selected public aggregates; original counterexamples, source rights not established.",
+  "result": {
+    "F": 5883543,
+    "S": 74704,
+    "weights": [
+      78.1517211855657,
+      78.47196900638104,
+      78.94389481905753,
+      82.13754904223401,
+      80.60824427480917,
+      77.75544142822206,
+      71.20966183574879,
+      79.93401360544217
+    ],
+    "ess": 74673.23901723672,
+    "ratio": 0.9995882284380584,
+    "coverage": 0.012697111247423534,
+    "conditionalObservedMean": 0.5,
+    "populationBounds": [
+      0.006348555623711767,
+      0.9936514443762883
+    ],
+    "actualWeights": null
+  }
+}
