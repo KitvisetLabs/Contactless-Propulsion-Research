@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "01:20 ICT",
+  "base": "f2c005c42a4f8f41895a239b219268b668be495e",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_0120_2026-12-30.md",
+    "docs/CIVILIAN_THAILAND_2025_HISTORICAL_TRAVEL_EXPENDITURE_UPDATE_2026-12-30.json",
+    "docs/CIVILIAN_THAILAND_2025_HISTORICAL_TRAVEL_EXPENDITURE_UPDATE_2026-12-30.md",
+    "docs/REVIEW_ROUND_0120_2026-12-30.json",
+    "scripts/civilian_thailand_2025_travel_expenditure_update.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

@@ -1,0 +1,75 @@
+{
+  "source": "Thailand NSO, full-year SES 2025 [summary PDF p10](https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260505141117_55523.pdf#page=10), first-half 2025 [summary p13](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=13), direct read; 2023 [PDF p52](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_75928.pdf#page=52) and 2024 [PDF p52](https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260128091234_49296.pdf#page=52), prior verified. Official historical aggregate facts, report redistribution not implied.",
+  "result": {
+    "rows": [
+      {
+        "year": 2023,
+        "total": 23695,
+        "consumption": 20645,
+        "travel": 3803,
+        "shareTotal": 0.1604979953576704,
+        "shareConsumption": 0.1842092516347784
+      },
+      {
+        "year": 2024,
+        "total": 22282,
+        "consumption": 19319,
+        "travel": 3713,
+        "shareTotal": 0.16663674715016605,
+        "shareConsumption": 0.1921942129509809
+      },
+      {
+        "year": 2025,
+        "total": 22420,
+        "consumption": 19482,
+        "travel": 3430,
+        "shareTotal": 0.15298840321141838,
+        "shareConsumption": 0.1760599527769223
+      }
+    ],
+    "changes": [
+      {
+        "year": 2024,
+        "travelChange": -90,
+        "totalChange": -1413,
+        "travelRelative": -0.023665527215356308,
+        "percentagePointChange": 0.613875179249565
+      },
+      {
+        "year": 2025,
+        "travelChange": -283,
+        "totalChange": 138,
+        "travelRelative": -0.07621869108537571,
+        "percentagePointChange": -1.3648343938747671
+      }
+    ],
+    "half": {
+      "total": 21984,
+      "consumption": 19058,
+      "travel": 3405
+    },
+    "equalWeightH2": {
+      "total": 22856,
+      "consumption": 19906,
+      "travel": 3455
+    },
+    "sensitivity": [
+      {
+        "w": 0.45,
+        "impliedH2Travel": 3450.454545454545,
+        "impliedH2Total": 22776.72727272727
+      },
+      {
+        "w": 0.5,
+        "impliedH2Travel": 3455,
+        "impliedH2Total": 22856
+      },
+      {
+        "w": 0.55,
+        "impliedH2Travel": 3460.555555555555,
+        "impliedH2Total": 22952.88888888889
+      }
+    ],
+    "scope": "H2 inferred only if weighted mixture of H1 and H2 and assumed H1 weight; published weights not verified"
+  }
+}

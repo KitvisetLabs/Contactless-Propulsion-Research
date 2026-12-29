@@ -1,0 +1,7 @@
+# Civilian Thailand historical travel expenditure update — 2025
+
+New official full-year SES 2025 vehicle and travel monthly household mean 3,430 baht, total 22,420, consumption19,482. Compare 2023/2024 same broad categories; not regular local transportation alone or personal travel fares. 2024→25 travel mean down283 while total rises138; shares move opposite to 2023→24. Full-year vs first-half 2025 means 3430/3405; conditional arithmetic H2 under equal weights3455, sensitivity H1 weights .45/.50/.55. These are hypothetical mixture inversions, no actual H2 estimate because weights and comparability unverified. No individual burden, engineering or forecast. Next official regional/class tables.
+
+Source: Thailand NSO, full-year SES 2025 [summary PDF p10](https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260505141117_55523.pdf#page=10), first-half 2025 [summary p13](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=13), direct read; 2023 [PDF p52](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_75928.pdf#page=52) and 2024 [PDF p52](https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260128091234_49296.pdf#page=52), prior verified. Official historical aggregate facts, report redistribution not implied.
+
+[Structured result](CIVILIAN_THAILAND_2025_HISTORICAL_TRAVEL_EXPENDITURE_UPDATE_2026-12-30.json), reproduce `node scripts/civilian_thailand_2025_travel_expenditure_update.mjs`; V8 verified, independent review pending.
