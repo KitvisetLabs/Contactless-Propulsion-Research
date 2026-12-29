@@ -1,0 +1,4 @@
+const rows=[{area:"municipal",total:25308,combined:5026,communication:964,purchase:1228,repair:416,local:1912,special:507},{area:"non-municipal",total:19615,combined:4109,communication:704,purchase:1147,repair:377,local:1652,special:229}].map(r=>({...r,transport:r.combined-r.communication,component_sum:r.purchase+r.repair+r.local+r.special,transport_share_pct:100*(r.combined-r.communication)/r.total}));
+const result={rows,transport_gap:rows[0].transport-rows[1].transport,share_gap_pp:rows[0].transport_share_pct-rows[1].transport_share_pct,components_gap:Object.fromEntries(["purchase","repair","local","special"].map(k=>[k,rows[0][k]-rows[1][k]])),scope:"municipal/non-municipal administrative areas, 2024 Thai household mean nominal baht/month"};
+if(result.transport_gap!==657||result.share_gap_pp>=0||rows.some(r=>Math.abs(r.component_sum-r.transport)>1))throw Error("area contrast");
+if(typeof console!=="undefined")console.log(JSON.stringify(result,null,2));

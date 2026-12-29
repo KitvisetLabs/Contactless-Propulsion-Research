@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "area": "municipal",
+      "total": 25308,
+      "combined": 5026,
+      "communication": 964,
+      "purchase": 1228,
+      "repair": 416,
+      "local": 1912,
+      "special": 507,
+      "transport": 4062,
+      "component_sum": 4063,
+      "transport_share_pct": 16.050260787102893
+    },
+    {
+      "area": "non-municipal",
+      "total": 19615,
+      "combined": 4109,
+      "communication": 704,
+      "purchase": 1147,
+      "repair": 377,
+      "local": 1652,
+      "special": 229,
+      "transport": 3405,
+      "component_sum": 3405,
+      "transport_share_pct": 17.35916390517461
+    }
+  ],
+  "transport_gap": 657,
+  "share_gap_pp": -1.3089031180717186,
+  "components_gap": {
+    "purchase": 81,
+    "repair": 39,
+    "local": 260,
+    "special": 278
+  },
+  "scope": "municipal/non-municipal administrative areas, 2024 Thai household mean nominal baht/month",
+  "source": "National Statistical Office Thailand, The 2024 Household Socio-Economic Survey, published 2025, Table C.1 Average Monthly Expenditure per Household by Type of Expenditure, Region and Area, pp.126–127, https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260128091234_49296.pdf ; accessed 2026-12-29. Reuse licence unverified; facts/references only."
+}
