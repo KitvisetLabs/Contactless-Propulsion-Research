@@ -1,0 +1,7 @@
+# Civilian ownership composition denominator separation
+
+The same four ownership labels occur in household shares, observed trip shares and adjusted model trip shares. Contrast percentage-point differences, not trip rates: households with both vehicles 37.2% vs observed trips 46.5%; households without 8.9% vs trips 6%. No population-adjusted travel propensity because household size, weights and trips/person are missing. LM028 distinguishes input labels and conditional quantities, not inferred causal effects. No vehicle performance or hardware work.
+
+Source: Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive summary Oct2023 ownership chart PDF23 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=23 and Table4-6 PDF50 same report. Official indexed page, rights not established; selected facts original math.
+
+[Structured result](CIVILIAN_BANGKOK_OWNERSHIP_DENOMINATOR_SHARE_CONTROL_2026-12-29.json). Reproduce: `node scripts/civilian_bangkok_ownership_share_control.mjs`; V8 checked, independent review pending.
