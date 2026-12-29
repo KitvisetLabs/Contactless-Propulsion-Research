@@ -1,0 +1,79 @@
+{
+  "source": "Thailand Office of Transport and Traffic Policy and Planning, Bangkok Travel Demand Survey Executive Summary Report, October 2023, PDF p.24 household income versus vehicle ownership chart, https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=24 ; consultants A21 Consultant, PlanPro Corp., TransConsult. Primary indexed chart verified, direct viewer blocked; public report rights unverified, selected facts only. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "income": "<=5000",
+        "neither": 47,
+        "motorOnly": 32,
+        "carOnly": 13,
+        "both": 9,
+        "anyMotor": 41,
+        "anyCar": 22,
+        "printedSum": 101
+      },
+      {
+        "income": "5001-15000",
+        "neither": 22,
+        "motorOnly": 49,
+        "carOnly": 17,
+        "both": 12,
+        "anyMotor": 61,
+        "anyCar": 29,
+        "printedSum": 100
+      },
+      {
+        "income": "15001-30000",
+        "neither": 10,
+        "motorOnly": 37,
+        "carOnly": 29,
+        "both": 23,
+        "anyMotor": 60,
+        "anyCar": 52,
+        "printedSum": 99
+      },
+      {
+        "income": "30001-50000",
+        "neither": 4,
+        "motorOnly": 18,
+        "carOnly": 30,
+        "both": 47,
+        "anyMotor": 65,
+        "anyCar": 77,
+        "printedSum": 99
+      },
+      {
+        "income": "50001-70000",
+        "neither": 1,
+        "motorOnly": 9,
+        "carOnly": 30,
+        "both": 59,
+        "anyMotor": 68,
+        "anyCar": 89,
+        "printedSum": 99
+      },
+      {
+        "income": "70001-100000",
+        "neither": 1,
+        "motorOnly": 9,
+        "carOnly": 32,
+        "both": 58,
+        "anyMotor": 67,
+        "anyCar": 90,
+        "printedSum": 100
+      },
+      {
+        "income": ">=100001",
+        "neither": 0,
+        "motorOnly": 4,
+        "carOnly": 39,
+        "both": 57,
+        "anyMotor": 61,
+        "anyCar": 96,
+        "printedSum": 100
+      }
+    ],
+    "unknown_group_excluded": true
+  },
+  "evidence": "textual or ideal mathematical controls; civilian survey selected public aggregate facts"
+}
