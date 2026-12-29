@@ -1,0 +1,36 @@
+{
+  "source": "Owner corpus LM-028 A01bสมการเหตุการณ์.pdf p1, undated, variable classes; https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights, method reference only. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 Table4-6 PDF50 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=50 ; official indexed page, reference-only rights; selected source facts, original synthetic perturbations.",
+  "result": {
+    "rows": [
+      {
+        "d": -1,
+        "education": 3.5999999999999996,
+        "otherHome": 7.93,
+        "total": 30,
+        "educationShare": 0.11999999999999998,
+        "otherHomeShare": 0.2643333333333333
+      },
+      {
+        "d": 0,
+        "education": 4.6,
+        "otherHome": 6.93,
+        "total": 30,
+        "educationShare": 0.15333333333333332,
+        "otherHomeShare": 0.23099999999999998
+      },
+      {
+        "d": 1,
+        "education": 5.6,
+        "otherHome": 5.93,
+        "total": 30,
+        "educationShare": 0.18666666666666665,
+        "otherHomeShare": 0.19766666666666666
+      }
+    ],
+    "shareRangeEducation": [
+      0.11999999999999998,
+      0.18666666666666665
+    ],
+    "scope": "synthetic equal-total redistribution, not demand"
+  }
+}

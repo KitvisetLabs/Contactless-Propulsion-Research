@@ -1,0 +1,3 @@
+# 18:25 ICT handoff
+
+I-005 civilian service and I-007 source limitations: [equal aggregate composition](CIVILIAN_LM028_EQUAL_TOTAL_PURPOSE_COMPOSITION_2026-12-29.md). I-001–004/I-006 unchanged, no technical or hardware evidence. LM028 method only; synthetic variable cannot change real demand. Scope personal civilian cars/motorcycles only; legacy I separate from UQPU A–H. Reviewer verify source and equality; continue comparable purpose/access data.

@@ -1,0 +1,7 @@
+# Civilian equal aggregate, different purpose service composition
+
+Using the published adjusted model totals as baseline, move a synthetic ±1m trip/day between education and other-home categories while leaving work/non-home fixed. Total remains 30m in every case, but education service share differs 12%, 15.33%, 18.67%. Not plausible bounds, forecast, observed travel, or recommendation to redistribute real mobility. LM028 variable classification explicitly makes d a hypothetical controlled model parameter; actual behavior and accessibility remain unresolved. A total target by itself is insufficient to infer service mix; source joint purpose rates before comparisons. No hardware work.
+
+Source: Owner corpus LM-028 A01bสมการเหตุการณ์.pdf p1, undated, variable classes; https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights, method reference only. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 Table4-6 PDF50 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=50 ; official indexed page, reference-only rights; selected source facts, original synthetic perturbations.
+
+[Structured result](CIVILIAN_LM028_EQUAL_TOTAL_PURPOSE_COMPOSITION_2026-12-29.json). Reproduce: `node scripts/civilian_lm028_equal_total_purpose_composition.mjs`; V8 checked, independent review pending.
