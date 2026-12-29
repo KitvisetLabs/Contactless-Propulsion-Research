@@ -1,0 +1,62 @@
+{
+  "source": {
+    "creator": "Thailand Office of Transport and Traffic Policy and Planning, consultant team A21 Consultant, PlanPro Corp., TransConsult",
+    "title": "Bangkok Travel Demand Survey Executive Summary Report",
+    "version": "October 2023, §3.1.2 item 8 survey Nov 2021–Mar 2022",
+    "url": "https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=26",
+    "rights": "Public official report; specific redistribution license not located. Individual attributed facts and original calculations only; no source table or graphics reproduced.",
+    "accessed": "2026-12-29"
+  },
+  "reported_means": [
+    {
+      "mode": "car",
+      "mean_trip_km": 15.3,
+      "mean_trip_min": 35,
+      "mean_cost_baht": 55
+    },
+    {
+      "mode": "motorcycle",
+      "mean_trip_km": 8.7,
+      "mean_trip_min": 20,
+      "mean_cost_baht": 12
+    },
+    {
+      "mode": "all modes",
+      "mean_trip_km": 12.2,
+      "mean_trip_min": 29,
+      "mean_cost_baht": 36
+    }
+  ],
+  "derived_ratios": [
+    {
+      "mode": "car",
+      "ratio_of_reported_mean_cost_to_mean_distance_baht_per_km": 3.594771241830065,
+      "ratio_of_reported_mean_time_to_mean_distance_min_per_km": 2.287581699346405
+    },
+    {
+      "mode": "motorcycle",
+      "ratio_of_reported_mean_cost_to_mean_distance_baht_per_km": 1.3793103448275863,
+      "ratio_of_reported_mean_time_to_mean_distance_min_per_km": 2.298850574712644
+    }
+  ],
+  "comparisons": {
+    "car_motorcycle_mean_trip_time_gap": 15,
+    "car_motorcycle_mean_trip_cost_gap": 43,
+    "car_motorcycle_mean_distance_gap_km": 6.600000000000001,
+    "car_motorcycle_cost_ratio": 4.583333333333333,
+    "time_per_distance_ratio": 0.9950980392156861
+  },
+  "validation": {
+    "time_gap": true,
+    "cost_gap": true,
+    "ratio_near_equal_time_per_distance": true,
+    "positive_all": true
+  },
+  "unknown": {
+    "energy_per_passenger_km": null,
+    "occupancy": null,
+    "lifecycle_cost": null,
+    "contactless_demand": null
+  },
+  "runtime": "JavaScript V8"
+}
