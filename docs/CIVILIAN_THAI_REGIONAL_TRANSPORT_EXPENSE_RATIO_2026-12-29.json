@@ -1,0 +1,48 @@
+{
+  "rows": [
+    {
+      "region": "Greater Bangkok",
+      "combined": 6281,
+      "communication": 1218,
+      "total": 30464,
+      "transport": 5063,
+      "share_pct": 16.619616596638654
+    },
+    {
+      "region": "Central",
+      "combined": 4955,
+      "communication": 862,
+      "total": 23047,
+      "transport": 4093,
+      "share_pct": 17.759361305159022
+    },
+    {
+      "region": "North",
+      "combined": 3323,
+      "communication": 642,
+      "total": 17748,
+      "transport": 2681,
+      "share_pct": 15.10592742844264
+    },
+    {
+      "region": "Northeast",
+      "combined": 3407,
+      "communication": 614,
+      "total": 17829,
+      "transport": 2793,
+      "share_pct": 15.665488810365135
+    },
+    {
+      "region": "South",
+      "combined": 4569,
+      "communication": 740,
+      "total": 21429,
+      "transport": 3829,
+      "share_pct": 17.868309300480657
+    }
+  ],
+  "bangkok_minus_central_baht": 970,
+  "bangkok_minus_central_share_pp": -1.139744708520368,
+  "scope": "Thai household monthly 2024 regional means; ratios of means",
+  "source": "National Statistical Office Thailand, The 2024 Household Socio-Economic Survey, published 2025, Table C.1 Average Monthly Expenditure per Household by Type of Expenditure, Region and Area (cont.) p.127, executive summary regional totals pp.xiii–xiv, https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260128091234_49296.pdf ; accessed 2026-12-29. Reuse licence not verified, numerical facts and references only."
+}
