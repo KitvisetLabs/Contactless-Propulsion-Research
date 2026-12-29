@@ -1,0 +1,4 @@
+const rows=[{group:1,food:46.6,housing:22.4,transport:14.1,nonconsumption:9.2,clothing:4.5,education_recreation_religious:2.3,medical:0.9},{group:5,food:28.5,housing:21.6,transport:24.1,nonconsumption:15.2,clothing:5,education_recreation_religious:4,medical:1.6}].map(r=>({...r,food_housing_transport:r.food+r.housing+r.transport,seven_share_sum:Object.entries(r).filter(([k])=>k!=="group").reduce((a,[k,v])=>a+v,0)}));
+const result={rows,transport_Q5_minus_Q1_pp:rows[1].transport-rows[0].transport,food_Q5_minus_Q1_pp:rows[1].food-rows[0].food,scope:"ranked by consumption expenditure per person, not income; reported household expense shares"};
+if(Math.abs(result.transport_Q5_minus_Q1_pp-10)>1e-9||Math.abs(result.food_Q5_minus_Q1_pp+18.1)>1e-9||rows.some(r=>Math.abs(r.seven_share_sum-100)>1e-9))throw Error("quintile ratios");
+if(typeof console!=="undefined")console.log(JSON.stringify(result,null,2));
