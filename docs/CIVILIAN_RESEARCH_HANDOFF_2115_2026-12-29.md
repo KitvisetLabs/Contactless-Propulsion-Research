@@ -1,0 +1,1 @@
+I-005/I-007 civilian source/comparator: exact synthetic joint presence endpoints 0–5968 under hypothetical cap3/4/5. I-001–004/I-006 no technical work. Actual joint presence unknown, no service equivalence/device claim. Review pending.
