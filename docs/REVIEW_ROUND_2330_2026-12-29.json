@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-29",
+  "round": "23:30 ICT",
+  "base": "e47d8c26db2173683b75b8bef41b6b227d517283",
+  "roundHead": "Git commit containing this manifest, pin exact SHA in review",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_2330_2026-12-29.md",
+    "docs/CIVILIAN_THAILAND_HOUSEHOLD_TRANSPORT_SHARE_DIRECTION_2026-12-29.json",
+    "docs/CIVILIAN_THAILAND_HOUSEHOLD_TRANSPORT_SHARE_DIRECTION_2026-12-29.md",
+    "docs/REVIEW_ROUND_2330_2026-12-29.json",
+    "scripts/civilian_thailand_household_transport_share.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
