@@ -1,0 +1,62 @@
+{
+  "source": "Thailand OTP, Bangkok Travel and Transport Information Report in the Form of Annual Report, 2023, PDF pp.14–16, https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=14 and #page=15 (driver licence chart and explanatory text) plus Executive Summary p.25 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=25 . Consultants A21 Consultant, PlanPro Corp., TransConsult. Official primary annual PDF parsed; source license unverified, selected facts only. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "age": "over60",
+        "none": 55,
+        "travel": 49,
+        "m": 8,
+        "c": 22,
+        "b": 15,
+        "printedSum": 100,
+        "no_license_and_travel_bounds": [
+          4,
+          49
+        ]
+      },
+      {
+        "age": "22to60",
+        "none": 18,
+        "travel": 89,
+        "m": 23,
+        "c": 29,
+        "b": 30,
+        "printedSum": 100,
+        "no_license_and_travel_bounds": [
+          7,
+          18
+        ]
+      },
+      {
+        "age": "under22",
+        "none": 82,
+        "travel": 53,
+        "m": 14,
+        "c": 2,
+        "b": 2,
+        "printedSum": 100,
+        "no_license_and_travel_bounds": [
+          35,
+          53
+        ]
+      }
+    ],
+    "income_chart_followup": {
+      "bracket": "50001-70000",
+      "exec_neither": 1,
+      "annual_neither": 2,
+      "other_values": [
+        9,
+        30,
+        59
+      ],
+      "printed_sums": [
+        99,
+        100
+      ],
+      "resolution": null
+    }
+  },
+  "evidence": "textual or ideal mathematical controls; civilian survey public aggregate facts"
+}
