@@ -1,0 +1,1 @@
+I-005/I-007 civilian household/person denominator sensitivity. Actual group sizes missing; I-001–004/I-006 no technical work. Original no-contact mission separate from conventional comparisons. Review pending.
