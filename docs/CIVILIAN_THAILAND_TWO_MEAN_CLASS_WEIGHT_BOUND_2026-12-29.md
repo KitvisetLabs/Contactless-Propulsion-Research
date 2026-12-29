@@ -1,0 +1,7 @@
+# Civilian regular-travel class weight — two aggregate constraints
+
+Historical national household class means, baht/month. Ten socioeconomic classes in displayed order; professional/technical/manager target index4. Conditional exact displayed means: all total spending 23,695 and regular local transportation/travelling 1,770. Household mixture weights nonnegative, sum one; enumerate every 3-class vertex of the feasible polytope (three equality constraints). Verify reconstructed means. Compare prior one-mean bound 30.879%; second mean tightens to 30.5631%, from 36 feasible triples, with 19.5572% fishing/forestry and 49.8797% economically inactive at maximum; zero target feasible. Exact displayed inputs only. These are hypothetical weight bounds ignoring rounding, not population weights or observed individual budgets; no Bangkok extrapolation or engineering. Next incorporate rounding and actual published household counts if available.
+
+Source: Thailand National Statistical Office, 2023 SES [Table D PDF p64](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=64) and [Table7 PDF p90](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_45133.pdf#page=90); official published historical aggregate facts, no report redistribution or blanket permission implied.
+
+[Structured result](CIVILIAN_THAILAND_TWO_MEAN_CLASS_WEIGHT_BOUND_2026-12-29.json), reproduce `node scripts/civilian_thailand_two_mean_class_bound.mjs`; V8 verified, independent review pending.
