@@ -1,0 +1,51 @@
+{
+  "source": "Thailand NSO Household Socio-Economic Survey 2023 [Table D PDF64](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=64), [Table7 PDF90](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_45133.pdf#page=90), accessed official indexed pages 2026-12-29. Selected historical aggregate household category amounts only; original scope calculations.",
+  "result": {
+    "rows": [
+      {
+        "class": "all",
+        "total": 23695,
+        "regular": 1770,
+        "special": 319,
+        "combinedPrinted": 2090,
+        "combinedSum": 2089,
+        "diff": -1,
+        "regularShare": 0.07469930365055918,
+        "combinedPrintedShare": 0.08820426250263769
+      },
+      {
+        "class": "professional technical manager",
+        "total": 41179,
+        "regular": 3610,
+        "special": 898,
+        "combinedPrinted": 4508,
+        "combinedSum": 4508,
+        "diff": 0,
+        "regularShare": 0.08766604337162145,
+        "combinedPrintedShare": 0.10947327521309405
+      },
+      {
+        "class": "logistics transport basic work",
+        "total": 16977,
+        "regular": 1074,
+        "special": 110,
+        "combinedPrinted": 1184,
+        "combinedSum": 1184,
+        "diff": 0,
+        "regularShare": 0.06326206043470578,
+        "combinedPrintedShare": 0.06974141485539259
+      },
+      {
+        "class": "economically inactive",
+        "total": 16664,
+        "regular": 948,
+        "special": 167,
+        "combinedPrinted": 1114,
+        "combinedSum": 1115,
+        "diff": 1,
+        "regularShare": 0.05688910225636102,
+        "combinedPrintedShare": 0.06685069611137782
+      }
+    ]
+  }
+}
