@@ -114,3 +114,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [20:00 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_2000_2026-12-29.md) — source parallel, whole operator, cost coverage; review pending.
 
 - [20:05 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_2005_2026-12-29.md) — submode scope, fourth power and cost rounding; review pending.
+
+- [20:10 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_2010_2026-12-29.md) — direct contextual pairs, sixth power and historical cost basis; review pending.
