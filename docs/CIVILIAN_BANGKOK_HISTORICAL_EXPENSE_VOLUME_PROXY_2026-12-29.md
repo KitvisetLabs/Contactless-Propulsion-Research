@@ -1,0 +1,7 @@
+# Civilian conditional historical aggregate expense proxy
+
+Combine prior published mode trip shares, total trip counts, mean nominal expense only under matched scope assumption. Conditional products yield car expense volume proxy falls and motorcycle rises; no actual paid aggregate or comparable historical trend established because coverage, mode definitions, trip mix and inflation differ. R06 paired denominator method; do not use as market or demand forecast. No vehicle engineering.
+
+Source: KitvisetLabs R06 context_and_operator_path / paired_denominator groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c20c9b1d91e2487bfd1e787de0cae15bbaf5f733/research/integration/CROSS_PROJECT_INTEGRATION_R06.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; Thailand OTP main road traffic relief Bangkok report Fig3-2 PDF58 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project06/07_Summary_Report_Eng_compressed.pdf#page=58 shares ; OTP Bangkok Travel Demand Survey 2022 annual A21 Consultant/PlanPro/TransConsult PDF16 totals https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=16 and PDF28 expense means; historical facts, reference only.
+
+[Structured result](CIVILIAN_BANGKOK_HISTORICAL_EXPENSE_VOLUME_PROXY_2026-12-29.json). Reproduce: `node scripts/civilian_bangkok_historical_expense_volume.mjs`; V8 checked, independent review pending.
