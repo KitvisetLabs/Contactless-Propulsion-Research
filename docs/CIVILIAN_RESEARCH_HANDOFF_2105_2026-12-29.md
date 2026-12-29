@@ -1,0 +1,1 @@
+I-005/I-007 civilian survey design/source denominator: target counts and observed person-days/trips differ, conditional unique bounds and category ambiguity. I-001–004/I-006 no technical work. No actual response rate/weights or current mode shares; review pending.

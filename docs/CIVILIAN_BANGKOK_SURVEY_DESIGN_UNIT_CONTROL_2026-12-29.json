@@ -1,0 +1,32 @@
+{
+  "source": "Thailand OTP / Chulalongkorn / Srinakharinwirot Universities, Innovative Big Data Analytic Systems Development Phase I Bangkok, executive summary indexed 2024 [§3.6 PDF128](https://www.otp.go.th/uploads/tiny_uploads/PDF/2567-10/POTP-01102024-01_Exe%20Sum%20Rep%20eng%20Big%20Data_comp.pdf#page=128), [Table3.6-1 PDF129](https://www.otp.go.th/uploads/tiny_uploads/PDF/2567-10/POTP-01102024-01_Exe%20Sum%20Rep%20eng%20Big%20Data_comp.pdf#page=129), [Table3.6-2 PDF130](https://www.otp.go.th/uploads/tiny_uploads/PDF/2567-10/POTP-01102024-01_Exe%20Sum%20Rep%20eng%20Big%20Data_comp.pdf#page=130), accessed 2026-12-29 official indexed pages. Selected public aggregate facts only, no source redistribution rights established.",
+  "result": {
+    "plan": {
+      "bus": 1000,
+      "metro": 600,
+      "taxi": 200,
+      "train": 50,
+      "ferry": 50,
+      "motorcycleTaxi": 50,
+      "allModes": 50
+    },
+    "sum": 2000,
+    "plannedPercent": {
+      "bus": 0.5,
+      "metro": 0.3,
+      "taxi": 0.1,
+      "train": 0.025,
+      "ferry": 0.025,
+      "motorcycleTaxi": 0.025,
+      "allModes": 0.025
+    },
+    "personDays": 13260,
+    "conditionalUniqueBounds": [
+      1895,
+      13260
+    ],
+    "completeSevenDayRemainder": 2,
+    "allModesVsWalk": true,
+    "observedResponseRate": null
+  }
+}
