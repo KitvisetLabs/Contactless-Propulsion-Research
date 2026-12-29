@@ -1,0 +1,25 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 Tables4-6 PDF50 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=50 and 4-28 PDF68 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=68 ; official indexed pages; reference-only rights, limited numeric facts.",
+  "result": {
+    "rows": [
+      {
+        "case": "raw survey weights",
+        "mean": 12.16420807453416,
+        "published": 12.2,
+        "error": -0.03579192546583876
+      },
+      {
+        "case": "adjusted survey weights",
+        "mean": 11.762399999999998,
+        "published": 12.2,
+        "error": -0.43760000000000154
+      },
+      {
+        "case": "model weights",
+        "mean": 11.27773095623987,
+        "published": 11.3,
+        "error": -0.02226904376013117
+      }
+    ]
+  }
+}
