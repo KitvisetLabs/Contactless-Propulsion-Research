@@ -1,0 +1,41 @@
+{
+  "source": "National Statistical Office Thailand with UNICEF, The 2022 Disability Survey, published 2023, Tables 27 (rehabilitation) and 33 (medical treatment), https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230725162812_14118.pdf ; selected public aggregate estimates only, full report rights not verified; NSO attribution §4.5 https://www.nso.go.th/nsoweb/main/website_policy?set_lang=en ; accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "service": "medical",
+        "unmet": 171453,
+        "fare": 10018,
+        "escort": 57757,
+        "distance": 31426,
+        "shares": [
+          5.843000705732766,
+          33.68678296676057,
+          18.329221419281087
+        ],
+        "any_bounds": [
+          57757,
+          99201
+        ]
+      },
+      {
+        "service": "rehabilitation",
+        "unmet": 384306,
+        "fare": 33784,
+        "escort": 83477,
+        "distance": 65192,
+        "shares": [
+          8.790911409137511,
+          21.72149276878321,
+          16.96356549208183
+        ],
+        "any_bounds": [
+          83477,
+          182453
+        ]
+      }
+    ],
+    "known_overlap": null
+  },
+  "evidence_class": "published aggregate estimates and original conditional comparisons"
+}
