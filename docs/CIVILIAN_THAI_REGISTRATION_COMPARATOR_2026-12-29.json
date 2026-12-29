@@ -1,0 +1,57 @@
+{
+  "source": {
+    "creator": "Department of Land Transport, Ministry of Transport; published by National Statistical Office, Thailand",
+    "title": "Statistical Yearbook Thailand 2026, Table 15.3",
+    "version": "2026 edition, p.421, snapshots 31 December 2024 and 2025",
+    "url": "https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2026_webPage/File_SYB/2026/15/T_15.3_2026.pdf#page=1",
+    "rights": "NSO website policy section 4.5 attribution and Creative Commons terms https://www.nso.go.th/nsoweb/main/website_policy?set_lang=en; table-specific third-party terms not verified; only attributed individual factual counts and original calculations, no source PDF/graphics copied",
+    "accessed": "2026-12-29"
+  },
+  "observations": [
+    {
+      "year": 2024,
+      "motorcycles": 22824766,
+      "private_cars_le7": 12173908,
+      "public_motorcycles": 118724,
+      "motor_vehicle_act_total": 43529684
+    },
+    {
+      "year": 2025,
+      "motorcycles": 23160671,
+      "private_cars_le7": 12522390,
+      "public_motorcycles": 114972,
+      "motor_vehicle_act_total": 44138719
+    }
+  ],
+  "derived": [
+    {
+      "year": 2024,
+      "motorcycle_to_car_ratio": 1.874892269598226,
+      "motorcycle_share_pct": 52.434945312260936,
+      "car_share_pct": 27.966911039372583
+    },
+    {
+      "year": 2025,
+      "motorcycle_to_car_ratio": 1.8495407825502959,
+      "motorcycle_share_pct": 52.472458478008846,
+      "car_share_pct": 28.370533363236028
+    }
+  ],
+  "growth_pct": {
+    "motorcycles": 1.4716689757082284,
+    "private_cars_le7": 2.862531900191787
+  },
+  "validation": {
+    "motorcycles_rounded_matches_source": true,
+    "cars_rounded_matches_source": true,
+    "counts_within_denominator": true,
+    "ratio_above_one": true
+  },
+  "unknown": {
+    "trips": null,
+    "household_ownership": null,
+    "contactless_demand": null,
+    "noise": null,
+    "energy": null
+  }
+}
