@@ -31,3 +31,6 @@ G0 reproducible dimensional upper bounds; G1 validated force/energy simulations;
 
 ## Agent autonomy and safety
 Autonomous reading, modeling, drafting, unit tests and PRs permitted within repository permissions. No paid compute/QPU jobs, procurement, outdoor powered tests, occupied vehicle tests, high-energy magnet systems or human-subject experiments without explicit human authorization and safety approval. Require reproducible sources, budgets and human review before merging safety-critical claims.
+
+## 2026-12-29 — Civilian passenger source audit
+- [Operating-evidence register](docs/CIVILIAN_PASSENGER_SOURCE_REGISTER_2026-12-29.md) (machine-readable companion): distinguishes three documented civilian operating services in particular transport settings from one dated test/development case. This is a source audit only, not physical or engineering validation. Next: independently published passenger-service/accessibility/ridership and lifecycle evidence, with source versions and reuse terms; retain unavailable fields as null.

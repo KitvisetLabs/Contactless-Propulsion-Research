@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "status": "OPEN",
+  "purpose": "high-level operational civilian claim audit",
+  "accessed": "2026-12-29",
+  "sample_classification": {
+    "operating_service": 3,
+    "test_development": 1,
+    "not_statistically_representative": true
+  },
+  "records": [
+    {
+      "id": "CIV-001",
+      "system": "Linimo / Tobu Kyuryo Line",
+      "civilian_use": "guided passenger railway",
+      "evidence_class": "operator_documented_operating_service",
+      "creator": "Aichi Rapid Transit Co., Ltd.",
+      "title": "Company Outline",
+      "url": "https://www.linimo.jp/language/en/company/",
+      "version_date": null,
+      "accessed": "2026-12-29",
+      "rights_status": "reuse terms not verified; factual summary only",
+      "claim": {
+        "opening_year": 2005,
+        "route_length_km": 8.9,
+        "stations": 9
+      },
+      "alternative_energy_or_cost_claim": false,
+      "claim_limits": [
+        "no evidence of arbitrary-terrain vehicle",
+        "no new gravity mechanism validated",
+        "no matched lifecycle performance comparison"
+      ],
+      "missing_metrics": {
+        "passenger_km": null,
+        "lifecycle_energy": null,
+        "lifecycle_cost": null,
+        "noise": null,
+        "safety_incident_rate": null
+      }
+    },
+    {
+      "id": "CIV-002",
+      "system": "Shanghai Maglev",
+      "civilian_use": "guided airport passenger railway",
+      "evidence_class": "government_documented_operating_service",
+      "creator": "Shanghai Municipal Government; credited sources Shanghai Metro and Shanghai Municipal Development and Reform Commission",
+      "title": "Getting around Shanghai: Transport options and fares",
+      "url": "https://english.shanghai.gov.cn/en-Transportation/20240102/44f499a17b324b25996f2d58fcbf5f23.html",
+      "version_date": "2026-06-30",
+      "accessed": "2026-12-29",
+      "rights_status": "reuse terms not verified; factual summary only",
+      "claim": {
+        "civilian_route": "Pudong Airport — Longyang Road"
+      },
+      "alternative_energy_or_cost_claim": false,
+      "claim_limits": [
+        "no evidence of arbitrary-terrain vehicle",
+        "no new gravity mechanism validated",
+        "no matched lifecycle performance comparison"
+      ],
+      "missing_metrics": {
+        "passenger_km": null,
+        "lifecycle_energy": null,
+        "lifecycle_cost": null,
+        "noise": null,
+        "safety_incident_rate": null
+      }
+    },
+    {
+      "id": "CIV-003",
+      "system": "JR Central SCMAGLEV / Yamanashi",
+      "civilian_use": "guided passenger railway development",
+      "evidence_class": "corporate_reported_test_development_as_of_source_date",
+      "creator": "Central Japan Railway Company",
+      "title": "Integrated Report 2025",
+      "url": "https://global.jr-central.co.jp/en/company/ir/annualreport/_pdf/annualreport2025.pdf#page=23",
+      "version_date": "2025",
+      "accessed": "2026-12-29",
+      "rights_status": "reuse terms not verified; factual summary only",
+      "claim": {
+        "status_at_source_date": "running tests and test rides; future Chuo Shinkansen opening"
+      },
+      "alternative_energy_or_cost_claim": false,
+      "claim_limits": [
+        "no evidence of arbitrary-terrain vehicle",
+        "no new gravity mechanism validated",
+        "no matched lifecycle performance comparison"
+      ],
+      "missing_metrics": {
+        "passenger_km": null,
+        "lifecycle_energy": null,
+        "lifecycle_cost": null,
+        "noise": null,
+        "safety_incident_rate": null
+      }
+    },
+    {
+      "id": "CIV-004",
+      "system": "Hovertravel Southsea–Ryde",
+      "civilian_use": "air-cushion passenger maritime/shore route",
+      "evidence_class": "government_and_operator_documented_operating_service",
+      "creator": "Portsmouth City Council",
+      "title": "Portsmouth ferries and hovercrafts",
+      "url": "https://www.portsmouth.gov.uk/services/parking-roads-and-travel/travel/public-transport-information/portsmouth-ferries-and-hovercrafts",
+      "version_date": null,
+      "accessed": "2026-12-29",
+      "rights_status": "reuse terms not verified; factual summary only",
+      "claim": {
+        "civilian_route": "Southsea — Ryde"
+      },
+      "corroboration": {
+        "creator": "Hovertravel",
+        "title": "About Hovertravel",
+        "url": "https://www.hovertravel.co.uk/company/about-hovertravel/",
+        "accessed": "2026-12-29",
+        "version_date": null,
+        "rights_status": "not verified"
+      },
+      "alternative_energy_or_cost_claim": false,
+      "claim_limits": [
+        "no evidence of arbitrary-terrain vehicle",
+        "no new gravity mechanism validated",
+        "no matched lifecycle performance comparison"
+      ],
+      "missing_metrics": {
+        "passenger_km": null,
+        "lifecycle_energy": null,
+        "lifecycle_cost": null,
+        "noise": null,
+        "safety_incident_rate": null
+      }
+    }
+  ]
+}
