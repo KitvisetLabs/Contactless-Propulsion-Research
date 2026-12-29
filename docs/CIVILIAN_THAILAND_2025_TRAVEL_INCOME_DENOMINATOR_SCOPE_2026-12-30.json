@@ -1,0 +1,28 @@
+{
+  "source": "Thailand NSO 2025 SES [summary PDF p10](https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260505141117_55523.pdf#page=10), direct source aggregate national income category means; 2023 [Figure15 p58](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=58) and [summary p52](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_75928.pdf#page=52), prior verified. Historical aggregate facts only.",
+  "result": {
+    "v": {
+      "income": 28308,
+      "work": 19486,
+      "noncash": 4122,
+      "other": 4216,
+      "irregularProperty": 484,
+      "travel": 3430,
+      "total": 22420
+    },
+    "prior": {
+      "year": 2023,
+      "income": 29030,
+      "travel": 3803
+    },
+    "sum": 28308,
+    "ratios": {
+      "totalIncome": 0.1211671612265084,
+      "excludingNoncash": 0.14181758041842388,
+      "workOnly": 0.17602381196756645,
+      "expenditure": 0.15298840321141838,
+      "priorTotalIncome": 0.13100241129865656
+    },
+    "conditional": "denominator sensitivity only; not individual travel burden or actual cash flow"
+  }
+}
