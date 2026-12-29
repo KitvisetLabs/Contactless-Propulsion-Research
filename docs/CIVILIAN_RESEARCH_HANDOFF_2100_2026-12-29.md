@@ -1,0 +1,1 @@
+I-005/I-007 historical civilian comparator: separate survey app main trip denominator reconciles, weights/date unresolved. I-001–004/I-006 no new technical evidence; no vehicle design/testing. Original civilian mission separate from conventional comparison. Review pending.
