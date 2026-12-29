@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "purpose": "employment",
+      "population": "working age 16–64",
+      "remote_pct": 22,
+      "near_major_pct": 1,
+      "within_purpose_gap_pp": 21
+    },
+    {
+      "purpose": "education",
+      "population": "ages 4–21",
+      "remote_pct": 26,
+      "near_major_pct": 6,
+      "within_purpose_gap_pp": 20
+    },
+    {
+      "purpose": "healthcare",
+      "population": "all ages",
+      "remote_pct": 46,
+      "near_major_pct": 18,
+      "within_purpose_gap_pp": 28
+    }
+  ],
+  "score_threshold_less_than": 10,
+  "mode": "walking cycling public transport composite excludes driving",
+  "time": "2024 Q4",
+  "cross_purpose_ranking_allowed": false,
+  "cross_mode_ranking_allowed": false,
+  "aggregate_all_rural_rate": false,
+  "source": "Defra, Statistical Digest of Rural England: 5 – Connectivity and Accessibility, July 2026, pp.66 and 74–76, Figure E-5, E-6, E-7, Q4 2024 data, https://assets.publishing.service.gov.uk/media/6a5f77f7712f1615191a2373/5_Connectivity_and_Accessibility_22_07_26.pdf#page=74 ; Crown copyright 2026, OGL v3.0 p.2 https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ ; accessed 2026-12-29."
+}

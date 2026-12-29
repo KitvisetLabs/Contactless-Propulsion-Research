@@ -1,0 +1,4 @@
+const rows=[{purpose:"employment",population:"working age 16–64",remote_pct:22,near_major_pct:1},{purpose:"education",population:"ages 4–21",remote_pct:26,near_major_pct:6},{purpose:"healthcare",population:"all ages",remote_pct:46,near_major_pct:18}].map(x=>({...x,within_purpose_gap_pp:x.remote_pct-x.near_major_pct}));
+const result={rows,score_threshold_less_than:10,mode:"walking cycling public transport composite excludes driving",time:"2024 Q4",cross_purpose_ranking_allowed:false,cross_mode_ranking_allowed:false,aggregate_all_rural_rate:false};
+if(rows.map(r=>r.within_purpose_gap_pp).join()!=="21,20,28"||result.cross_purpose_ranking_allowed||result.cross_mode_ranking_allowed)throw Error("conditional comparison");
+if(typeof console!=="undefined")console.log(JSON.stringify(result,null,2));
