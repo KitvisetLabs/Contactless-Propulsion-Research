@@ -1,0 +1,66 @@
+{
+  "rows": [
+    {
+      "name": "all",
+      "combined": 4539,
+      "purchase": 1185,
+      "repair": 395,
+      "local": 1774,
+      "special": 359,
+      "communication": 826,
+      "vehicle_transport": 3713,
+      "component_sum": 3713,
+      "local_share_of_vehicle_transport_pct": 47.77807702666308
+    },
+    {
+      "name": "1–2",
+      "combined": 3163,
+      "purchase": 731,
+      "repair": 274,
+      "local": 1252,
+      "special": 324,
+      "communication": 582,
+      "vehicle_transport": 2581,
+      "component_sum": 2581,
+      "local_share_of_vehicle_transport_pct": 48.508330104610614
+    },
+    {
+      "name": "3–4",
+      "combined": 5840,
+      "purchase": 1580,
+      "repair": 515,
+      "local": 2291,
+      "special": 393,
+      "communication": 1061,
+      "vehicle_transport": 4779,
+      "component_sum": 4779,
+      "local_share_of_vehicle_transport_pct": 47.93889935132873
+    },
+    {
+      "name": "5–7",
+      "combined": 7920,
+      "purchase": 2387,
+      "repair": 682,
+      "local": 2992,
+      "special": 443,
+      "communication": 1416,
+      "vehicle_transport": 6504,
+      "component_sum": 6504,
+      "local_share_of_vehicle_transport_pct": 46.002460024600246
+    },
+    {
+      "name": "8+",
+      "combined": 10055,
+      "purchase": 3472,
+      "repair": 799,
+      "local": 3595,
+      "special": 426,
+      "communication": 1763,
+      "vehicle_transport": 8292,
+      "component_sum": 8292,
+      "local_share_of_vehicle_transport_pct": 43.35504100337675
+    }
+  ],
+  "scope": "national household size strata, nominal THB/month household means; no person or vehicle-specific interpretation",
+  "source": "National Statistical Office of Thailand, 2024 Household Socio-Economic Survey, Table 2 Average Monthly Expenditure per Household by Type of Expenditure and Household Size, continued pp.129–131; https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260128091234_49296.pdf ; accessed 2026-12-29. Exact reuse licence not verified, numerical facts and references only."
+}
