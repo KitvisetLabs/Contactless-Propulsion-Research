@@ -1,0 +1,78 @@
+{
+  "source": "National Statistical Office Thailand, Social Statistics Division, with UNICEF, The 2022 Disability Survey, published 2023, Table 31 'Number of persons with disabilities aged 5 years and over by difficulties or restrictions in carrying out domestic tasks and community activity participation', https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230725162812_14118.pdf ; survey October–December 2022. NSO website attribution policy https://www.nso.go.th/nsoweb/main/website_policy?set_lang=en §4.5; source rights not established for full report; selected public facts only. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "group": "Total",
+        "base": 4182036,
+        "limited": 2050034,
+        "transport": 515109,
+        "escort": 74125,
+        "transport_pct_all": 12.31718234850202,
+        "transport_pct_limited": 25.126851554657144,
+        "escort_pct_limited": 3.6157936892753972,
+        "any_transport_or_escort_bounds": [
+          515109,
+          589234
+        ]
+      },
+      {
+        "group": "Male",
+        "base": 1862363,
+        "limited": 866820,
+        "transport": 154536,
+        "escort": 16378,
+        "transport_pct_all": 8.297845264322799,
+        "transport_pct_limited": 17.82792275212847,
+        "escort_pct_limited": 1.8894349461249165,
+        "any_transport_or_escort_bounds": [
+          154536,
+          170914
+        ]
+      },
+      {
+        "group": "Female",
+        "base": 2319673,
+        "limited": 1183213,
+        "transport": 360573,
+        "escort": 57747,
+        "transport_pct_all": 15.544130573576535,
+        "transport_pct_limited": 30.474056657592506,
+        "escort_pct_limited": 4.88052447023486,
+        "any_transport_or_escort_bounds": [
+          360573,
+          418320
+        ]
+      },
+      {
+        "group": "Municipal",
+        "base": 1601429,
+        "limited": 785587,
+        "transport": 214631,
+        "escort": 39682,
+        "transport_pct_all": 13.402467421284365,
+        "transport_pct_limited": 27.32109874526946,
+        "escort_pct_limited": 5.0512546668924,
+        "any_transport_or_escort_bounds": [
+          214631,
+          254313
+        ]
+      },
+      {
+        "group": "Non-municipal",
+        "base": 2580607,
+        "limited": 1264447,
+        "transport": 300478,
+        "escort": 34443,
+        "transport_pct_all": 11.643694681135097,
+        "transport_pct_limited": 23.76358993299047,
+        "escort_pct_limited": 2.7239575877834343,
+        "any_transport_or_escort_bounds": [
+          300478,
+          334921
+        ]
+      }
+    ]
+  },
+  "evidence_class": "published aggregate estimates and independent denominator calculations"
+}
