@@ -1,0 +1,64 @@
+{
+  "series": {
+    "older": {
+      "source": "UK Energy in Brief 2026, July 30",
+      "year2000": 38.8,
+      "year2024": 30.4,
+      "year2025p": 31.2
+    },
+    "newer": {
+      "source": "ECUK 2026, September 24",
+      "year2000": 42,
+      "year2024": 34,
+      "year2025": null,
+      "consumption2024_mtoe": 24.7,
+      "passenger2024_billion_km": 727
+    }
+  },
+  "comparison": {
+    "same_unit": true,
+    "year2024_revised_minus_old": 3.6000000000000014,
+    "year2024_relative_difference_pct": 11.842105263157897,
+    "ratio_from_rounded_2024_inputs": 33.97524071526823,
+    "newer_2024_MJ_per_pkm": 1.423512,
+    "old_2024_MJ_per_pkm": 1.2727872,
+    "newer_2000_2024_change_pct": -19.047619047619047
+  },
+  "checks": {
+    "unit_identity": true,
+    "reproduces_rounded_source": true,
+    "new_2025_unknown": true,
+    "series_differ": true
+  },
+  "runtime": "JavaScript V8",
+  "sources": [
+    {
+      "creator": "DESNZ",
+      "edition": "July 30 2026",
+      "url": "https://assets.publishing.service.gov.uk/media/6a6cb5f00c36759b5ccaa2f5/UK_Energy_in_Brief_2026.pdf#page=38"
+    },
+    {
+      "creator": "DESNZ",
+      "edition": "September 24 2026",
+      "url": "https://www.gov.uk/government/statistics/energy-consumption-in-the-uk-2026/energy-consumption-in-the-uk-ecuk-2026"
+    },
+    {
+      "creator": "Gee Adnan/DESNZ",
+      "edition": "June 30 2026",
+      "url": "https://assets.publishing.service.gov.uk/media/6a3ea4b1da47783d87723bf7/Update_to_transport_energy_intensity_estimates_within_ECUK.pdf"
+    },
+    {
+      "creator": "DESNZ",
+      "edition": "2026",
+      "url": "https://assets.publishing.service.gov.uk/media/6ab0fb1ace3f006bd4346d4c/Energy_Consumption_in_the_UK_2026_Methodology_Note.pdf#page=4"
+    }
+  ],
+  "rights": "Crown copyright 2026 OGL v3 https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ except third-party content",
+  "accessed": "2026-12-29",
+  "policy": "retain separately versioned series; revised through 2024 preferred; no splice",
+  "unknown": {
+    "mode_specific_intensity": null,
+    "exact_discrepancy_decomposition": null,
+    "contactless_performance": null
+  }
+}
