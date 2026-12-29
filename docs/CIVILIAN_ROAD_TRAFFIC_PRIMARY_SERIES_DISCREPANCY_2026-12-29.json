@@ -1,0 +1,24 @@
+{
+  "data": {
+    "total_motor_vehicle_miles_billion": 342.6,
+    "car_taxi_miles_billion": 262.4,
+    "motorcycle_scooter_miles_billion": 3,
+    "car_taxi_change_percent": 2.5,
+    "motorcycle_scooter_change_percent": 2.3
+  },
+  "earlier_reported": {
+    "car_taxi_change_percent": 2,
+    "motorcycle_change_percent": 0
+  },
+  "source_discrepancy_pp": {
+    "car_taxi": 0.5,
+    "motorcycle": 2.3
+  },
+  "shares_percent": {
+    "car_taxi": 76.59077641564505,
+    "motorcycle_scooter": 0.8756567425569176
+  },
+  "revision_cause": "unresolved",
+  "preference_inference_allowed": false,
+  "source": "Department for Transport, Road traffic estimates in Great Britain, 2025: Headline figures, updated 30 September 2026, table 1 under Traffic in Great Britain by vehicle type; https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025/road-traffic-estimates-in-great-britain-2025-headline-figures . DfT NTS 2025 Quality report, updated 3 December 2026, section 3 road traffic statistics: https://www.gov.uk/government/statistics/national-travel-survey-2025/nts-2025-quality-report . Both Crown copyright 2026, OGL v3.0 https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ ; accessed 2026-12-29."
+}
