@@ -1,0 +1,7 @@
+# Civilian regular versus latest main mode marginal bounds
+
+Under a common-person and common-weight hypothetical sample, Fréchet overlap bounds for regular car use and latest main car trip are 0.6–49.6%; binary label mismatch 1.4–99.4%. Motorcycle bounds differ. Neither marginal chart alone identifies actual switching, though report also describes a matched radar comparison. Do not claim these are observed switching rates. Latest trip mode uses longest-distance classification on multimodal journeys, so unit equivalence must be checked. Need actual matched contingency table before service retention claims. No hardware or engineering.
+
+Source: Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 annual report Oct2023 PDF22 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=22 ; selected public numeric chart facts, reference-only rights.
+
+[Structured result](CIVILIAN_BANGKOK_REGULAR_LATEST_MODE_OVERLAP_BOUNDS_2026-12-29.json). Reproduce: `node scripts/civilian_bangkok_regular_latest_bounds.mjs`; V8 checked, independent review pending.
