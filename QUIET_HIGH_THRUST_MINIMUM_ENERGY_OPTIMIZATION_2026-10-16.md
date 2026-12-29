@@ -30,3 +30,6 @@ I-015: cross-lane A/C/D/E/F/G/H integration for controls, power electronics, mat
 
 ## Evidence and safety
 Plan does not prove practical EHD lift, fusion propulsion or antigravity. High-voltage EHD, intense fields, fusion devices, occupied vehicles and outdoor powered tests require explicit human authorization and safety review. No paid services without approval.
+
+## Scope and migration clarification (2026-12-29; review pending)
+See [the standalone research scope and continuation audit](RESEARCH_SCOPE_AND_HANDOFF_2026-12-29.md) for the owner-defined civilian automobile/motorcycle objective, comparative-only evidence from existing passenger transport services, and the distinction between historical Lane I and current UQPU A–H. The dated program text remains intact as history. This note adds no technical method, mechanism claim, design or performance result.
