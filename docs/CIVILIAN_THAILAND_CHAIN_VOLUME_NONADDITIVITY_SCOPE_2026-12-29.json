@@ -1,0 +1,31 @@
+{
+  "source": "Thailand National Statistical Office Statistical Yearbook Thailand 2025, NESDC national account source [Table10.8 current prices p273](https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2025/335/), [Table10.9 chain volume reference year2002 p275](https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2025/337/), accessed 2026-12-29. Historical selected public transport aggregate components, no vehicle technical data.",
+  "result": {
+    "rows": [
+      {
+        "year": 2021,
+        "nominalSum": 1068805,
+        "nominalDiff": 0,
+        "volumeSum": 688761,
+        "volumeDiff": -8161,
+        "volumeRelative": -0.011710062245129297
+      },
+      {
+        "year": 2022,
+        "nominalSum": 1279760,
+        "nominalDiff": 0,
+        "volumeSum": 757453,
+        "volumeDiff": -641,
+        "volumeRelative": -0.0008455415819146439
+      },
+      {
+        "year": 2023,
+        "nominalSum": 1334453,
+        "nominalDiff": 0,
+        "volumeSum": 797574,
+        "volumeDiff": 6447,
+        "volumeRelative": 0.008149134083402539
+      }
+    ]
+  }
+}
