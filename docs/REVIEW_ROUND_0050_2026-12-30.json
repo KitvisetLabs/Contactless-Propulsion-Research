@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "00:50 ICT",
+  "base": "5140f26bd2bb5c5690c36f894241a6ded8e86708",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_0050_2026-12-30.md",
+    "docs/CIVILIAN_THAILAND_ALL_CLASS_TRAVEL_SHARE_EXACT_BOUNDS_2026-12-30.json",
+    "docs/CIVILIAN_THAILAND_ALL_CLASS_TRAVEL_SHARE_EXACT_BOUNDS_2026-12-30.md",
+    "docs/REVIEW_ROUND_0050_2026-12-30.json",
+    "scripts/civilian_thailand_all_class_travel_share_bounds.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

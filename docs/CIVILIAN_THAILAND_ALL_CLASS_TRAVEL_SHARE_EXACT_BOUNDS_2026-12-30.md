@@ -1,0 +1,7 @@
+# Civilian historical household class travel contribution bounds
+
+Use four exact displayed national aggregate means, independently enumerate 252 five-support systems by exact BigInt determinants. Verify each nonnegative feasible weight reconstructs all means exactly. For every ten class labels, bound household weight and share of aggregate regular travel expense (class weight × class travel mean / 1770). 24 exact feasible vertices; non-farm entrepreneur only class with positive minimum weight (5.8888%, corresponding travel contribution 6.9068%). Professional maximum household weight 24.5496% but aggregate travel contribution 50.0700%. Production/mining maximum contribution 59.5698%. Distinct denominators; maxima separately optimized cannot co-occur generally. No actual distribution, observed individual affordability, or technical vehicle work. Official counts unverified. Next direct survey weight access.
+
+Source: Thailand NSO 2023 SES [Figure15 p58](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=58) and [Table7 p90](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_45133.pdf#page=90); historical facts only, no redistribution asserted.
+
+[Structured result](CIVILIAN_THAILAND_ALL_CLASS_TRAVEL_SHARE_EXACT_BOUNDS_2026-12-30.json), reproduce `node scripts/civilian_thailand_all_class_travel_share_bounds.mjs`; V8 verified, independent review pending.
