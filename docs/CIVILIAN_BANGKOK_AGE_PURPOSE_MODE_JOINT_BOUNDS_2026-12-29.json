@@ -1,0 +1,31 @@
+{
+  "source": "KitvisetLabs R03 matched-conditions group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2973cf100f65356aa91fa7a0c800a04bc883f63b/research/integration/CROSS_PROJECT_INTEGRATION_R03.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. Methods only. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 population PDF21, age purpose/participation and main mode PDF25 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=25 ; selected public facts, reference-only rights.",
+  "result": [
+    {
+      "name": "working-age work and car",
+      "a": 0.5238554289966134,
+      "b": 0.496,
+      "joint": [
+        0.019855428996613522,
+        0.496
+      ],
+      "conditionalModeWithinGroup": [
+        0.03790249732573046,
+        0.9468261137429321
+      ]
+    },
+    {
+      "name": "youth study and motorcycle",
+      "a": 0.03454547905934975,
+      "b": 0.319,
+      "joint": [
+        0,
+        0.03454547905934975
+      ],
+      "conditionalModeWithinGroup": [
+        0,
+        1
+      ]
+    }
+  ]
+}
