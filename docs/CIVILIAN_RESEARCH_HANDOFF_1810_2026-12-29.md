@@ -1,0 +1,3 @@
+# 18:10 ICT research handoff
+
+I-005 service access and I-007 evidence provenance advance via [model/survey convex control](CIVILIAN_BANGKOK_AGE_MODEL_SURVEY_CONVEX_CONTROL_2026-12-29.md). I-001–004 and I-006 no new technical evidence; no hardware work. Scope remains civilian personal automobile/motorcycle mobility, conventional service comparator only. Legacy I independent of UQPU A–H. Conditional method: test adverse denominator assumption explicitly, don't force reconciliation. Next request compatible joint survey weights and source purpose definition; reviewer reproduce and verify table before merge.
