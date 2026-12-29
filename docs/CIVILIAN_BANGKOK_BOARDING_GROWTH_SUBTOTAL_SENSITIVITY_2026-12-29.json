@@ -1,0 +1,23 @@
+{
+  "source": "Thailand OTP, Bangkok Travel Demand Survey 2022 executive summary Oct2023 [Table4-34 PDF71](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=71), accessed official indexed page 2026-12-29. DRT/BDTM source historical aggregate boardings; original consistency control.",
+  "result": {
+    "old": {
+      "total": 4710000,
+      "rail": 1306000,
+      "bus": 2993000
+    },
+    "now": {
+      "total": 4953900,
+      "railPrinted": 1306000,
+      "railSum": 1516200,
+      "bus": 3003000
+    },
+    "total": 243900,
+    "railUsingPrinted": 0,
+    "railUsingSum": 210200,
+    "bus": 10000,
+    "residualPrinted": 233900,
+    "residualSum": 23700,
+    "railShareOfTotalUsingSum": 0.8618286182861828
+  }
+}
