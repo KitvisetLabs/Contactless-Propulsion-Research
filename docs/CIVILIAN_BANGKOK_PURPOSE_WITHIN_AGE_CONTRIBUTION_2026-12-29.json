@@ -1,0 +1,65 @@
+{
+  "source": "KitvisetLabs R03 matched-conditions group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2973cf100f65356aa91fa7a0c800a04bc883f63b/research/integration/CROSS_PROJECT_INTEGRATION_R03.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. Methods only. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 population PDF21, purpose/participation PDF25 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=25 ; selected public facts, reference-only rights.",
+  "result": {
+    "rows": [
+      {
+        "name": "work",
+        "contribution": [
+          0.009646000000000002,
+          0.8703310000000001,
+          0.014984200000000001
+        ],
+        "shares": [
+          0.010778120883899771,
+          0.9724790303758419,
+          0.016742848740258238
+        ]
+      },
+      {
+        "name": "study",
+        "contribution": [
+          0.0573937,
+          0.020559,
+          0.0006811
+        ],
+        "shares": [
+          0.7298858760482133,
+          0.2614524542881051,
+          0.008661669663681522
+        ]
+      },
+      {
+        "name": "shopping",
+        "contribution": [
+          0.019774299999999998,
+          0.308385,
+          0.058574600000000004
+        ],
+        "shares": [
+          0.05113154031751547,
+          0.7974087609076937,
+          0.1514596987747906
+        ]
+      },
+      {
+        "name": "errand",
+        "contribution": [
+          0.0115752,
+          0.22614900000000002,
+          0.0633423
+        ],
+        "shares": [
+          0.03844731977818854,
+          0.7511596275241517,
+          0.21039305269765982
+        ]
+      }
+    ],
+    "ageOrder": [
+      "under22",
+      "22-60",
+      "over60"
+    ],
+    "scope": "conditional rounded source products, not unmet demand or individual allocation"
+  }
+}

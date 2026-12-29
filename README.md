@@ -102,3 +102,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [19:30 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_1930_2026-12-29.md) — direct Bilara source, matched curvature and missing-row bounds; review pending.
 
 - [19:35 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_1935_2026-12-29.md) — subtype, quantum moment and purpose weights; review pending.
+
+- [19:40 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_1940_2026-12-29.md) — conditional scope, matched moments and age composition; review pending.
