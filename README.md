@@ -80,3 +80,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [18:35 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_1835_2026-12-29.md) — source abbreviation and independent numerical controls; review pending.
 
 - [18:40 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_1840_2026-12-29.md) — source replication and distinction controls; review pending.
+
+- [18:45 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_1845_2026-12-29.md) — partial source and numerical controls; review pending.
