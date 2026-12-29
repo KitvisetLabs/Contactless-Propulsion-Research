@@ -1,0 +1,27 @@
+{
+  "source": "# Historical Bangkok survey: relative vs percentage-point denominator audit\n\nAnnual source reports 2017 neither22.6%, 2022 neither8.9%, so any household vehicle77.4→91.1% =13.7 percentage points or17.70% relative. Source text approx14% higher likely percentage-point shorthand, not an exact relative percentage. Annual p.29 states 32.65→25.80 million trips/day and describes 26% reduction; actual forward reduction20.98%, reverse gap26.55%, discrepancy retained without asserting source intention. Source describes changed study area and pandemic conditions, so not a comparable causal trend or contactless demand. Conditional research method (Ancient anonymous Paṭṭhāna, SuttaCentral archive 2016 (Dhamma Society Fund World Tipiṭaka 2005, VRI/CST lineage; Blake Walshe/Bhikkhu Sujato), Vipākattika 1.4.7.1 Hetusabhāga line819 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.4.html ; Kusalattika matching line2429 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29.) distinguishes baseline and scope. Civilian comparison only.",
+  "result": {
+    "old": {
+      "neither": 22.6,
+      "motor": 22,
+      "car": 29.4,
+      "both": 26,
+      "totalTrips": 32.65
+    },
+    "now": {
+      "neither": 8.9,
+      "motor": 25.5,
+      "car": 28.4,
+      "both": 37.2,
+      "totalTrips": 25.8
+    },
+    "anyOld": 77.4,
+    "anyNow": 91.1,
+    "ownership_pp": 13.699999999999989,
+    "ownership_relative_pct": 17.7002583979328,
+    "forward_trip_decline_pct": 20.980091883614083,
+    "reverse_trip_gap_pct": 26.550387596899217,
+    "source_reported_decline_pct": 26
+  },
+  "evidence": "source textual or ideal mathematical controls; civilian official aggregate facts"
+}
