@@ -54,3 +54,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [17:30 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_1730_2026-12-29.md) — new source and independent bounded checks; review pending.
 
 - [17:35 ICT second research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_1735_2026-12-29.md) — new source and independent bounded checks; review pending.
+
+- [17:40 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_1740_2026-12-29.md) — new source and independent bounded checks; review pending.
