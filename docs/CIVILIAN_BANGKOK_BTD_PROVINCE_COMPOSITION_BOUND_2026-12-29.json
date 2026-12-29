@@ -1,0 +1,76 @@
+{
+  "source": "Thailand OTP, A21 Consultant / PlanPro / TransConsult, Bangkok Travel Demand Survey 2022 executive summary Oct 2023, [§3.1.1 PDF17](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=17), [Table3-2 PDF20](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=20), accessed 2026-12-29 official indexed primary pages. Public numeric facts only, rights not established; original analysis.",
+  "result": {
+    "rows": [
+      {
+        "name": "Bangkok",
+        "frame": 3103483,
+        "sample": 39711,
+        "frameShare": 0.5274853944298529,
+        "sampleShare": 0.5315779610194903,
+        "diff": 0.004092566589637414
+      },
+      {
+        "name": "Nonthaburi",
+        "frame": 688670,
+        "sample": 8776,
+        "frameShare": 0.11705021957007877,
+        "sampleShare": 0.11747697579781538,
+        "diff": 0.0004267562277366077
+      },
+      {
+        "name": "Pathum Thani",
+        "frame": 606447,
+        "sample": 7682,
+        "frameShare": 0.10307513686906002,
+        "sampleShare": 0.10283251231527094,
+        "diff": -0.00024262455378908088
+      },
+      {
+        "name": "Samut Prakan",
+        "frame": 711804,
+        "sample": 8666,
+        "frameShare": 0.1209822040902905,
+        "sampleShare": 0.11600449775112444,
+        "diff": -0.004977706339166055
+      },
+      {
+        "name": "Samut Sakhon",
+        "frame": 263992,
+        "sample": 3275,
+        "frameShare": 0.044869562438823,
+        "sampleShare": 0.043839687299207536,
+        "diff": -0.0010298751396154646
+      },
+      {
+        "name": "Nakhon Pathom",
+        "frame": 317942,
+        "sample": 4089,
+        "frameShare": 0.05403920732796548,
+        "sampleShare": 0.054736024844720496,
+        "diff": 0.0006968175167550161
+      },
+      {
+        "name": "Chachoengsao",
+        "frame": 73702,
+        "sample": 1035,
+        "frameShare": 0.012526805701938442,
+        "sampleShare": 0.013854679802955665,
+        "diff": 0.0013278741010172238
+      },
+      {
+        "name": "Phra Nakhon Si Ayutthaya",
+        "frame": 117503,
+        "sample": 1470,
+        "frameShare": 0.01997146957199089,
+        "sampleShare": 0.019677661169415293,
+        "diff": -0.00029380840257559743
+      }
+    ],
+    "F": 5883543,
+    "S": 74704,
+    "tv": 0.00654401443514623,
+    "extreme": 0.006544014435146262,
+    "actualOutcomeWeights": null
+  }
+}

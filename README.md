@@ -144,3 +144,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [21:15 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_2115_2026-12-29.md) — independent variant and closure controls; review pending.
 
 - [21:20 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_2120_2026-12-29.md) — source and bounded controls; review pending.
+
+- [21:25 ICT research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_2125_2026-12-29.md) — independent scope and composition controls; review pending.

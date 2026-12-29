@@ -1,0 +1,7 @@
+# Civilian Bangkok — household frame versus quota-sample composition
+
+Independent BTDS official source describes quota sampling, 74,704 households in eight provinces/district aggregates, 5,883,543 frame households and survey Nov 2021–Mar 2022. Counts sum exactly. Province-level share total variation 0.006544: for any hypothetical bounded province mean Y∈[0,1] unchanged between frame and sample, composition-only signed difference cannot exceed 0.6544 percentage points, attained assigning 1 to provinces with positive sample-share deviation and 0 elsewhere. This is not sampling uncertainty or actual weighting, no calibration/within-province bias, person-day/linkage, current preferences or technical vehicle inference. Distinct from one-operator and survey-app report. Next obtain actual weighting methodology.
+
+Source: Thailand OTP, A21 Consultant / PlanPro / TransConsult, Bangkok Travel Demand Survey 2022 executive summary Oct 2023, [§3.1.1 PDF17](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=17), [Table3-2 PDF20](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=20), accessed 2026-12-29 official indexed primary pages. Public numeric facts only, rights not established; original analysis.
+
+[Structured result](CIVILIAN_BANGKOK_BTD_PROVINCE_COMPOSITION_BOUND_2026-12-29.json), reproduce `node scripts/civilian_bangkok_btd_province_composition.mjs`; V8 verified, independent review pending.

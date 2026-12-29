@@ -1,0 +1,1 @@
+I-005/I-007 civilian source and service: independent BTDS quota household province composition sharp bound, no actual calibration/individual preference. I-001–004/I-006 technical evidence unchanged, no design/testing. Review pending.
