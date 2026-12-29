@@ -1,0 +1,7 @@
+# Civilian weighted historical expense coverage
+
+Multiply matching main-mode trip shares by reported mean out-of-pocket expenses and sum only modes with stated expense. Known contribution near published overall36 baht/trip, but some modes not covered; no zero assumption for walk/bike/train/boat or rounding residual. Service accounting completeness depends on omitted category costs, matching denominators, survey weights and dates. R05 service-cost context; no hardware or engineering advice.
+
+Source: KitvisetLabs R05 context-and-state/cost-service groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/cac198d9ae83e3177dd28c37276ab8e505702d34/research/integration/CROSS_PROJECT_INTEGRATION_R05.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 mode share PDF25 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=25 ; annual out-of-pocket expenses PDF28 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=28 ; selected public numeric facts, reference only.
+
+[Structured result](CIVILIAN_BANGKOK_WEIGHTED_COST_COMPONENT_COVERAGE_2026-12-29.json). Reproduce: `node scripts/civilian_bangkok_weighted_cost_coverage.mjs`; V8 checked, independent review pending.

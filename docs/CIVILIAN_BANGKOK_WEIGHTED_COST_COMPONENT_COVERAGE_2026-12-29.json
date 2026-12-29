@@ -1,0 +1,70 @@
+{
+  "source": "KitvisetLabs R05 context-and-state/cost-service groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/cac198d9ae83e3177dd28c37276ab8e505702d34/research/integration/CROSS_PROJECT_INTEGRATION_R05.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 mode share PDF25 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=25 ; annual out-of-pocket expenses PDF28 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=28 ; selected public numeric facts, reference only.",
+  "result": {
+    "rows": [
+      {
+        "name": "car",
+        "p": 49.6,
+        "c": 55,
+        "contribution": 27.28
+      },
+      {
+        "name": "motorcycle",
+        "p": 31.9,
+        "c": 12,
+        "contribution": 3.8279999999999994
+      },
+      {
+        "name": "taxi",
+        "p": 2,
+        "c": 97,
+        "contribution": 1.94
+      },
+      {
+        "name": "motorbike taxi",
+        "p": 2.5,
+        "c": 27,
+        "contribution": 0.675
+      },
+      {
+        "name": "MRT",
+        "p": 2.1,
+        "c": 45,
+        "contribution": 0.945
+      },
+      {
+        "name": "bus",
+        "p": 4.4,
+        "c": 18,
+        "contribution": 0.792
+      },
+      {
+        "name": "songthaew",
+        "p": 2.7,
+        "c": 9,
+        "contribution": 0.243
+      },
+      {
+        "name": "van",
+        "p": 0.9,
+        "c": 30,
+        "contribution": 0.27
+      },
+      {
+        "name": "school",
+        "p": 1.2,
+        "c": 3,
+        "contribution": 0.036
+      }
+    ],
+    "knownShare": 97.30000000000001,
+    "knownContribution": 36.00900000000001,
+    "publishedOverall": 36,
+    "unknownModeCosts": [
+      "walk/bike",
+      "train",
+      "boat"
+    ],
+    "scope": "conditional weighted sum of rounded main-mode shares and historical cost means"
+  }
+}
