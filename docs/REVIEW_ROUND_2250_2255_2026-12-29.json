@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-29",
+  "round": "22:50–22:55 ICT",
+  "base": "d6eb7d58b1c017d73b4ad90f01bd7f1b8d329bf0",
+  "firstHead": "440035ffdd539c4bcbe306f6e04d038518f60d86",
+  "firstCompare": "https://github.com/KitvisetLabs/Contactless-Propulsion-Research/compare/d6eb7d58b1c017d73b4ad90f01bd7f1b8d329bf0...440035ffdd539c4bcbe306f6e04d038518f60d86",
+  "roundHead": "Git commit containing this manifest; pin exact SHA when reviewing",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_BANGKOK_MODE_SHARE_VOLUME_DIRECTION_SCOPE_2026-12-29.json",
+    "docs/CIVILIAN_BANGKOK_MODE_SHARE_VOLUME_DIRECTION_SCOPE_2026-12-29.md",
+    "docs/CIVILIAN_BANGKOK_TOURIST_SCOPE_MODE_SHARE_BOUND_2026-12-29.json",
+    "docs/CIVILIAN_BANGKOK_TOURIST_SCOPE_MODE_SHARE_BOUND_2026-12-29.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_2250_2026-12-29.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_2255_2026-12-29.md",
+    "docs/REVIEW_ROUND_2250_2255_2026-12-29.json",
+    "scripts/civilian_bangkok_mode_share_volume_direction.mjs",
+    "scripts/civilian_bangkok_tourist_scope_mode_share.mjs"
+  ],
+  "expectedCount": 10,
+  "review": "Two non-force commits on existing open PR; no merge. Full PR diff may exceed GitHub UI limit; use bounded compare base to manifest commit."
+}
