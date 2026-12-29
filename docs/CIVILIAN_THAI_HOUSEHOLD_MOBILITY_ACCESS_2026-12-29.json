@@ -1,0 +1,68 @@
+{
+  "sources": [
+    {
+      "creator": "National Statistical Office, Thailand",
+      "version": "2022 analysis, §3.1.5 p. and Table 3.5",
+      "url": "https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240503081215_23463.pdf#page=46",
+      "accessed": "2026-12-29",
+      "rights": "NSO website policy §4.5 attribution; https://www.nso.go.th/nsoweb/main/website_policy?set_lang=en; no source PDF or charts reproduced"
+    },
+    {
+      "creator": "National Statistical Office, Thailand",
+      "version": "2023 edition §3.1.5 printed p.36, e-book page 68",
+      "url": "https://www.nso.go.th/public/e-book/Analytical-Reports/Poverty_2023/68/",
+      "accessed": "2026-12-29",
+      "rights": "Same NSO policy; only selected facts and original arithmetic; full PDF/sample design not verified; search-indexed narrative accessible, direct rendering unavailable"
+    }
+  ],
+  "observations": [
+    {
+      "year": 2022,
+      "source": "NSO 2022 §3.1.5, unweighted sample n=50277",
+      "type3_cars": 0.02,
+      "type4_cars": 0.35,
+      "type3_motorcycles": 0.97,
+      "reported_food_to_nonfood_motorcycle_ratio": 1.8
+    },
+    {
+      "year": 2023,
+      "source": "NSO 2023 §3.1.5, search-indexed page; sample design not confirmed",
+      "type3_cars": 0.005,
+      "type4_cars": 0.28,
+      "type3_motorcycles": 0.71,
+      "reported_food_to_nonfood_motorcycle_ratio": 2.2
+    }
+  ],
+  "derived": [
+    {
+      "year": 2022,
+      "type3_cars_per_1000_households": 20,
+      "type4_cars_per_1000_households": 350,
+      "car_absolute_gap_per_1000": 329.99999999999994,
+      "type3_motorcycles_per_1000_households": 970,
+      "approx_car_mean_ratio": 17.5
+    },
+    {
+      "year": 2023,
+      "type3_cars_per_1000_households": 5,
+      "type4_cars_per_1000_households": 280,
+      "car_absolute_gap_per_1000": 275,
+      "type3_motorcycles_per_1000_households": 710,
+      "approx_car_mean_ratio": 56.00000000000001
+    }
+  ],
+  "checks": {
+    "all_years_cars_gap_positive": true,
+    "means_not_probabilities": true,
+    "scale2022_exact": true,
+    "scale2023_exact": true
+  },
+  "runtime": "JavaScript V8",
+  "unknown": {
+    "households_with_vehicle_pct": null,
+    "trip_counts": null,
+    "disability_specific_access": null,
+    "contactless_demand": null,
+    "energy_noise": null
+  }
+}
