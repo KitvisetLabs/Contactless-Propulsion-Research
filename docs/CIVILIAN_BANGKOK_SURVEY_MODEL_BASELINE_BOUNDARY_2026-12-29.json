@@ -1,0 +1,49 @@
+{
+  "source": "Thailand Office of Transport and Traffic Policy and Planning (OTP), Bangkok Travel Demand Survey Executive Summary Report, October 2023, PDF pp.24–25, Table4-36 PDF p.74, https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=24 and #page=74; A21 Consultant, PlanPro, TransConsult. Official search-indexed primary report verified (direct viewer blocked); companion annual report p.16 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=16 confirms age chart. Rights not located, selected facts and original calculations only. Accessed 2026-12-29.",
+  "result": {
+    "age": [
+      {
+        "age": "overall",
+        "derived": 1.664,
+        "published": 1.66,
+        "delta": 0.0040000000000000036
+      },
+      {
+        "age": "over60",
+        "derived": 0.9898,
+        "published": 1,
+        "delta": -0.010199999999999987
+      },
+      {
+        "age": "22to60",
+        "derived": 1.8512,
+        "published": 1.85,
+        "delta": 0.0011999999999998678
+      },
+      {
+        "age": "under22",
+        "derived": 1.0865,
+        "published": 1.09,
+        "delta": -0.0035000000000000586
+      }
+    ],
+    "survey": 25.8,
+    "model": {
+      "year": 2022,
+      "total": 30.85,
+      "car": 14.96,
+      "motorcycle": 9.48
+    },
+    "projected": {
+      "year": 2027,
+      "total": 33.46,
+      "car": 16.92,
+      "motorcycle": 9.57
+    },
+    "baseline_gap": 5.050000000000001,
+    "model_vs_survey_percent": 19.573643410852714,
+    "modeled_growth_percent": 8.460291734197728,
+    "wrong_cross_series_growth_percent": 29.689922480620154
+  },
+  "evidence": "textual or ideal mathematical controls; survey/model source separate"
+}
