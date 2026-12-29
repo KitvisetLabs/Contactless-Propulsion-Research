@@ -1,0 +1,1 @@
+I-005/I-007 civilian historical aggregate: rounded Table4-6 margin synthetic witness. Restore exact generated 22:00 factor JSON from V8 script; links resolved. I-001–004/I-006 no technical work. Review pending.
