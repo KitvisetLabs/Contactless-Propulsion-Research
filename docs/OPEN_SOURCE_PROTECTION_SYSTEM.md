@@ -49,7 +49,7 @@ For original project contributions, retain pull requests, commit history, contri
 
 ## 5. Automated repository guard
 
-The workflow in .github/workflows/open-source-compliance.yml runs a deterministic, local Python check. It verifies the presence and consistency of core policy, license-history, and provenance records. It is a documentation-integrity gate, not a legal opinion, a complete license scanner, an AI-user detector, or proof of misconduct.
+The workflow in .github/workflows/open-source-records.yml runs a deterministic, local Python check. It verifies the presence and consistency of core policy, license-history, and provenance records. It is a documentation-integrity gate, not a legal opinion, a complete license scanner, an AI-user detector, or proof of misconduct.
 
 A failing check should identify a missing or inconsistent project record. Maintainers should fix the record or document an approved exception; the check must not automatically accuse or blacklist a person.
 
@@ -82,3 +82,14 @@ A custom use-restricted license such as MITNC-1.1 is not OSI Open Source. A publ
 - [ ] Test the compliance workflow with a deliberate missing-record test in a branch.
 - [ ] Publish reporting and appeal contacts.
 - [ ] Review the controls at least every six months and after a material incident.
+
+## Maintenance handoff — 2026-12-29
+
+**Work ID:** GOV-20261229-APACHE; governance maintenance, not scientific evidence.
+
+- Inputs: parent commit `3cfc955f77d051334ccb3e4c3ede5f5c9e6c5b87`, root license adoption [f72cbc0dc908](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/commit/f72cbc0dc9083439664d5ec6bb0710abd6b94636), original migration record, notice, principles and provenance template.
+- Change: align the deterministic record guard with the already-adopted Apache-2.0 text; preserve historical MITNC-1.1 wording; correct the copied NOTICE heading and workflow path. Root LICENSE and ownership/provenance assertions remain unchanged.
+- Reproduce: from a checkout, run `python scripts/open_source_guard.py`. Expect PASS and five rejected negative fixtures (including missing NOTICE, modified LICENSE, missing current/historical migration markers and copied NOTICE title). The workflow runs the same entry point. Inspect its commit-associated job result, not merely the existence of a commit.
+- Limitations: this checks records and the recorded root license Git blob, not ownership, licence applicability for every asset, legal compliance, or scientific validity. The provenance and third-party inventory remain templates; no complete audit is asserted. Review component-specific terms before release.
+- Next research action (**I-001–I-007 evidence catalog**, OPEN): Start with the [existing research program](../RESEARCH_PROGRAM_2026-10-16.md) and [integration bridge](../integration/QUANTUM_GRAVITY_PROPULSION_BRIDGE.md). Create an inventory of publicly documented civilian passenger-transport claims, their source dates, evidence classifications (proposal/model/measurement), publication rights and negative evidence. Acceptance: source and exact claim are independently traceable; no duplication or unjustified novel-physics inference. Blocker: missing primary-source provenance and independent evidence; hazardous physical trials remain outside scope. This governance handoff contains no design, performance optimization or test instructions.
+- Handoff: resume from the source links above, use a new dated artifact with task ID, inputs, provenance, evidence and remaining questions, and update the existing task/status/worklog records. Do not label proposed research as complete.
