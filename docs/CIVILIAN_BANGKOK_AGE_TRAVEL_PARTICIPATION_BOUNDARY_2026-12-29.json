@@ -1,0 +1,65 @@
+{
+  "source": "Thailand Office of Transport and Traffic Policy and Planning (OTP), Bangkok Travel Demand Survey Executive Summary Report, October 2023, §3.1.2 item 6, PDF p.25, https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=25 ; A21 Consultant, PlanPro Corp., TransConsult. Survey Nov 2021–Mar 2022. Official search-indexed primary report section verified; full page fetch unavailable in this pass. Redistribution rights not located; selected factual values and original calculation only. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "age": "overall",
+        "travelPct": 80,
+        "tripsTravel": 2.08,
+        "purpose": [
+          1.11,
+          0.1,
+          0.48,
+          0.38
+        ],
+        "conditional_to_all": 1.6640000000000001,
+        "purpose_sum": 2.0700000000000003,
+        "errand_share": 0.18269230769230768
+      },
+      {
+        "age": "over60",
+        "travelPct": 49,
+        "tripsTravel": 2.02,
+        "purpose": [
+          0.22,
+          0.01,
+          0.86,
+          0.93
+        ],
+        "conditional_to_all": 0.9898,
+        "purpose_sum": 2.02,
+        "errand_share": 0.4603960396039604
+      },
+      {
+        "age": "22to60",
+        "travelPct": 89,
+        "tripsTravel": 2.08,
+        "purpose": [
+          1.27,
+          0.03,
+          0.45,
+          0.33
+        ],
+        "conditional_to_all": 1.8512,
+        "purpose_sum": 2.08,
+        "errand_share": 0.15865384615384615
+      },
+      {
+        "age": "under22",
+        "travelPct": 53,
+        "tripsTravel": 2.05,
+        "purpose": [
+          0.2,
+          1.19,
+          0.41,
+          0.24
+        ],
+        "conditional_to_all": 1.0865,
+        "purpose_sum": 2.04,
+        "errand_share": 0.11707317073170732
+      }
+    ],
+    "interpretation": "conditional traveler-rate reading, all-person equivalents derived not source age estimates"
+  },
+  "evidence_class": "published aggregate values and conditional original arithmetic"
+}
