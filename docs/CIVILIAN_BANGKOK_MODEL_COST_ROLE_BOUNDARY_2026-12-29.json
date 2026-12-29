@@ -1,0 +1,23 @@
+{
+  "source": "KitvisetLabs R04 matched-conditions-and-marginals group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0c3442f9d519aa532b3b10667f28ffc9db4a4466/research/integration/CROSS_PROJECT_INTEGRATION_R04.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 annual report Oct2023 main mode distance PDF23 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=23 and out-of-pocket expenses PDF28 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=28 ; executive model fuel-only cost PDF56 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=56 ; selected historical public numeric facts, reference-only rights.",
+  "result": [
+    {
+      "mode": "car",
+      "observedTripCost": 55,
+      "observedMainTripKm": 15.3,
+      "modelFuelOnlyBPerVehicleKm": 3.5,
+      "conditionalModelTripCost": 53.550000000000004,
+      "arithmeticDifference": 1.4499999999999957,
+      "roleMatches": false
+    },
+    {
+      "mode": "motorcycle",
+      "observedTripCost": 12,
+      "observedMainTripKm": 8.7,
+      "modelFuelOnlyBPerVehicleKm": 1.37,
+      "conditionalModelTripCost": 11.919,
+      "arithmeticDifference": 0.08099999999999952,
+      "roleMatches": false
+    }
+  ]
+}
