@@ -1,0 +1,46 @@
+{
+  "source": {
+    "creator": "UK Department for Transport",
+    "version": "4 December 2026 update; experimental journey methodology table 2",
+    "url": "https://www.gov.uk/government/publications/transport-energy-and-environment-statistics-notes-and-definitions/journey-emissions-comparisons-methodology-and-guidance",
+    "rights": "Crown copyright 2026 OGL v3 https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "accessed": "2026-12-29"
+  },
+  "units": "rounded kg CO2e for published illustrative journey, not energy",
+  "data": [
+    {
+      "mode": "motorbike",
+      "direct": 73,
+      "indirect": 19,
+      "total_rounded_kg_co2e": 92,
+      "upstream_share_pct": 20.652173913043477
+    },
+    {
+      "mode": "average diesel car",
+      "direct": 73,
+      "indirect": 18,
+      "total_rounded_kg_co2e": 91,
+      "upstream_share_pct": 19.78021978021978
+    },
+    {
+      "mode": "average petrol car",
+      "direct": 70,
+      "indirect": 20,
+      "total_rounded_kg_co2e": 90,
+      "upstream_share_pct": 22.22222222222222
+    }
+  ],
+  "checks": {
+    "all_positive": true,
+    "all_within2": true,
+    "totals_match": true,
+    "no_energy_conversion": true
+  },
+  "runtime": "JavaScript V8",
+  "unknown": {
+    "individual_mode_energy": null,
+    "full_lifecycle_emissions": null,
+    "contactless_emissions": null,
+    "table_specific_occupancy_adjustment": null
+  }
+}
