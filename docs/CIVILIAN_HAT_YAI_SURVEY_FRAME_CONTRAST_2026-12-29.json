@@ -1,0 +1,25 @@
+{
+  "his": {
+    "sample": 1724,
+    "population_study_subdistricts": 404000,
+    "model_total": 626154,
+    "car": 313077,
+    "motorcycle": 306064,
+    "public": 7013,
+    "reported_car_pct": 50,
+    "reported_mc_pct": 48.9,
+    "reported_pt_pct": 1.1
+  },
+  "od": {
+    "private_mixed_pct": 81.99,
+    "motorcycle_pct": 17.64,
+    "semi_public_pct": 0.37,
+    "public_pct": null
+  },
+  "model_volume_sum": 626154,
+  "computed_his_mc_pct": 48.87998799017494,
+  "motorcycle_descriptive_pp_difference": 31.259999999999998,
+  "mode_share_sum_od_listed": 100,
+  "source_scope": "Hat Yai study area, distinct HIS/model and OD survey",
+  "source": "Transconsult Co., Ltd. and Chotichinda Consultants Co., Ltd. for OTP (Office of Transport and Traffic Policy and Planning), The Study of Travel Data Analytics on Provincial Public Transportation, Executive Summary Report, April 2025, §4.11 Songkhla Province (Hat Yai District), tables 4.11-1/2 pp.4-65–4-66, https://www.otp.go.th/uploads/tiny_uploads/OTP%20Report/TTIC/2566_A%20Study%20and%20Analysis%20of%20Public%20Transport%20%2820260313%29/Ex%20Sum/OTP-PTD_EXSUM%20EN_FULL%20REPORT.pdf#page=176 ; accessed 2026-12-29. Reuse licence not verified, cite reference and numerical facts only, no copied table/prose/images."
+}
