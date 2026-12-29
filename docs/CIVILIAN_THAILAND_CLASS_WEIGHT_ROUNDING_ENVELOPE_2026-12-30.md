@@ -1,0 +1,7 @@
+# Civilian regular-travel class weight rounding sensitivity
+
+If every displayed mean is rounded to nearest one baht, each class mean and national mean may differ by ±0.5 baht; weighted displayed means therefore must lie within ±1 baht of the national displayed mean. This is a conservative outer envelope, not proof a common source rounding model. Enumerate polytope vertices with one support class, two with one active rectangle edge, or three with two edges active; verify reconstructed means. Target professional/technical/manager class. Compare exact-display previous max 30.5631%; uncertainty expands bound slightly to 30.59588%, with 144 enumerated feasible candidate vertices; minimum zero. These use displayed means and hypothetical rounding only. No estimate actual class composition, observed individual burden, Bangkok extrapolation, or engineering. Next actual household counts and publication rounding convention.
+
+Source: Thailand National Statistical Office, 2023 SES [Table D PDF p64](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=64) and [Table7 PDF p90](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_45133.pdf#page=90); historical published aggregate facts, no report redistribution license asserted. Prior 23:50 two-mean control.
+
+[Structured result](CIVILIAN_THAILAND_CLASS_WEIGHT_ROUNDING_ENVELOPE_2026-12-30.json), reproduce `node scripts/civilian_thailand_class_weight_rounding_envelope.mjs`; V8 verified, independent review pending.
