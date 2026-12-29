@@ -1,0 +1,49 @@
+{
+  "source": "Thailand NSO 2023 SES [Figure15 p58](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=58) and [Table7 p90](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_45133.pdf#page=90), historical official aggregates; prior R33 rounded-envelope result. No report redistribution.",
+  "result": {
+    "ids": [
+      0,
+      3,
+      4,
+      6,
+      9
+    ],
+    "coeffNumerators": [
+      "-74612991340146",
+      "-264673620690",
+      "264889949176",
+      "76671548702",
+      "8122253144"
+    ],
+    "denominator": "1044184730734202",
+    "residualNumerators": [
+      "0",
+      "469877441308708",
+      "190833259084696",
+      "0",
+      "0",
+      "225739198386922",
+      "0",
+      "481370159313974",
+      "311620481533944",
+      "0"
+    ],
+    "activeMeans": [
+      "1",
+      "29029",
+      "23696",
+      "1771",
+      "197256"
+    ],
+    "upperNumerator": "256957188248446",
+    "upper": 0.2460840315753043,
+    "weights": [
+      0.0756819309123302,
+      0.05739589694267298,
+      0.2460840315753043,
+      0.3317753192484522,
+      0.2890628213212403
+    ],
+    "exactPrimalDualGap": 0
+  }
+}
