@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "01:10 ICT",
+  "base": "f6395cd8272ea226d721658d8ed6db21b2e1562b",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_0110_2026-12-30.md",
+    "docs/CIVILIAN_THAILAND_GROUP_TRAVEL_INCOME_RATIO_BOUNDS_2026-12-30.json",
+    "docs/CIVILIAN_THAILAND_GROUP_TRAVEL_INCOME_RATIO_BOUNDS_2026-12-30.md",
+    "docs/REVIEW_ROUND_0110_2026-12-30.json",
+    "scripts/civilian_thailand_group_travel_income_ratio_bounds.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

@@ -1,0 +1,80 @@
+{
+  "source": "Thailand NSO 2023 SES [Figure15 p58](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=58), [Table7 p90](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_45133.pdf#page=90), historical aggregate facts, no report redistribution; prior joint share control.",
+  "result": {
+    "vertices": 24,
+    "rows": [
+      {
+        "group": [
+          4,
+          8
+        ],
+        "undefinedVertices": 4,
+        "min": 0.06363705275924803,
+        "max": 0.06791331176160734,
+        "minWitness": [
+          0,
+          1,
+          3,
+          7,
+          8
+        ],
+        "maxWitness": [
+          3,
+          4,
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "group": [
+          3,
+          4
+        ],
+        "undefinedVertices": 0,
+        "min": 0.05638393220891387,
+        "max": 0.06627063248493434,
+        "minWitness": [
+          0,
+          1,
+          3,
+          7,
+          9
+        ],
+        "maxWitness": [
+          0,
+          3,
+          4,
+          6,
+          9
+        ]
+      },
+      {
+        "group": [
+          2,
+          5,
+          6,
+          9
+        ],
+        "undefinedVertices": 2,
+        "min": 0.04880811409154096,
+        "max": 0.06859815512537352,
+        "minWitness": [
+          0,
+          3,
+          4,
+          8,
+          9
+        ],
+        "maxWitness": [
+          1,
+          3,
+          4,
+          5,
+          8
+        ]
+      }
+    ],
+    "nationalRatio": 0.06097140888735791
+  }
+}
