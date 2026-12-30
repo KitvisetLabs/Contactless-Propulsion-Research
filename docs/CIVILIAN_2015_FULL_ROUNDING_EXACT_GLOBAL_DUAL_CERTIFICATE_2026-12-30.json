@@ -1,0 +1,37 @@
+{
+  "source": "Thailand NSO [Table I 2015/2017/2019 PDF page9](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), R105 official indexed source printed32. R98 global dual method, R106 solver; selective historical numeric facts.",
+  "result": {
+    "period": "2015FY",
+    "certificates": [
+      {
+        "pivot": 14735,
+        "choices": [
+          "upper radius",
+          "upper radius",
+          "pivot",
+          "lower radius",
+          "income kink"
+        ],
+        "minimumPP": "6695033/459587664",
+        "value": 0.01456747759878951,
+        "constant": "25063100/1",
+        "mCoeff": "33489126/52321",
+        "slope": "-21960",
+        "exact": {
+          "feasible": true,
+          "bounds": [
+            "36850000/1",
+            "2119069828729177/57448458"
+          ]
+        },
+        "below": {
+          "feasible": false,
+          "bounds": [
+            "921250000549/25000",
+            "529767456327087779983/14362114500000"
+          ]
+        }
+      }
+    ]
+  }
+}
