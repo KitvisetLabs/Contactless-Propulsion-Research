@@ -1,0 +1,16 @@
+{
+  "source": "Thailand NSO 2023 Household Socio-Economic Survey [Table3 p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/), household size and per-person income; [Table6 p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/), [Appendix Table6 p146](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/146/), R58 [Table2](https://nso.go.th/nsoweb/storage/survey_detail/2024/20240508083032_89794.pdf#page=31). No redistribution license established.",
+  "result": {
+    "conditionalSize": 2.366702311731551,
+    "exactNumerator": "53088331068071987161649929950488160245820723192926549823048974838734589631084715289889751134447337472",
+    "denominator": "2243135133849214983202784279504879265173028725624446656093585631225470692947761780590707476629815296",
+    "publishedSize": 2.4,
+    "exactMatch": false,
+    "roundingCompatible": true,
+    "perCapitaProxyUsingDisplayedSize": 16286.25,
+    "publishedPerCapitaIncome": 16503,
+    "impliedSizeIfRatioOfMeans": 2.3684784584620977,
+    "conditionalRatioOfMeans": 16515.385059730124,
+    "definitionNotEstablished": true
+  }
+}
