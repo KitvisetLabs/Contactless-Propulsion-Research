@@ -1,0 +1,83 @@
+{
+  "source": "Thailand NSO [2023 Household Socio-Economic Survey Table I, PDF page69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), official indexed table observed R85; exact transcription reused; rights not asserted for complete report.",
+  "result": [
+    {
+      "period": "2019FY lower",
+      "feasible": true,
+      "weightedSumBounds": [
+        "1098607990581203097/29076618593",
+        "11452944488364869/302674966"
+      ],
+      "meanBounds": [
+        9445.80253604253,
+        9459.771846777765
+      ],
+      "target": 9449.5
+    },
+    {
+      "period": "2019FY upper",
+      "feasible": true,
+      "weightedSumBounds": [
+        "1098647111189571775/29076618593",
+        "11453502243147323/302674966"
+      ],
+      "meanBounds": [
+        9446.138894001791,
+        9460.232534681547
+      ],
+      "target": 9450.5
+    },
+    {
+      "period": "2021FY lower",
+      "feasible": true,
+      "weightedSumBounds": [
+        "1074979024274/27399",
+        "475640663629/12109"
+      ],
+      "meanBounds": [
+        9808.560752892443,
+        9819.982319535056
+      ],
+      "target": 9816.5
+    },
+    {
+      "period": "2021FY upper",
+      "feasible": true,
+      "weightedSumBounds": [
+        "358338717858/9133",
+        "2582256925238926/65739761"
+      ],
+      "meanBounds": [
+        9808.899536242197,
+        9819.996627455514
+      ],
+      "target": 9817.5
+    },
+    {
+      "period": "2023FY lower",
+      "feasible": true,
+      "weightedSumBounds": [
+        "11705964468660513/272117062",
+        "5795581164695988/134522815"
+      ],
+      "meanBounds": [
+        10754.530038124283,
+        10770.62869353423
+      ],
+      "target": 10764.5
+    },
+    {
+      "period": "2023FY upper",
+      "feasible": true,
+      "weightedSumBounds": [
+        "11706368130317003/272117062",
+        "5795814370618452/134522815"
+      ],
+      "meanBounds": [
+        10754.900891070369,
+        10771.062088275607
+      ],
+      "target": 10765.5
+    }
+  ]
+}
