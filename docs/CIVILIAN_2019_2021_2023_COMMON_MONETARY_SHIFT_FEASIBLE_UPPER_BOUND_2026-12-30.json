@@ -1,0 +1,290 @@
+{
+  "source": "Thailand NSO [2023 Household Socio-Economic Survey Table I PDF p69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), R85 official table transcription reused. Historical numerical facts only.",
+  "result": [
+    {
+      "period": "2019FY",
+      "candidates": [
+        {
+          "dm": -0.5,
+          "dg": -0.5,
+          "feasible": true,
+          "bracket": [
+            0.0251,
+            0.02515
+          ]
+        },
+        {
+          "dm": -0.5,
+          "dg": 0,
+          "feasible": true,
+          "bracket": [
+            0.0267,
+            0.02675
+          ]
+        },
+        {
+          "dm": -0.5,
+          "dg": 0.5,
+          "feasible": true,
+          "bracket": [
+            0.0283,
+            0.02835
+          ]
+        },
+        {
+          "dm": 0,
+          "dg": -0.5,
+          "feasible": true,
+          "bracket": [
+            0.0235,
+            0.02355
+          ]
+        },
+        {
+          "dm": 0,
+          "dg": 0,
+          "feasible": true,
+          "bracket": [
+            0.0251,
+            0.02515
+          ]
+        },
+        {
+          "dm": 0,
+          "dg": 0.5,
+          "feasible": true,
+          "bracket": [
+            0.0267,
+            0.02675
+          ]
+        },
+        {
+          "dm": 0.5,
+          "dg": -0.5,
+          "feasible": true,
+          "bracket": [
+            0.0219,
+            0.02195
+          ]
+        },
+        {
+          "dm": 0.5,
+          "dg": 0,
+          "feasible": true,
+          "bracket": [
+            0.0235,
+            0.02355
+          ]
+        },
+        {
+          "dm": 0.5,
+          "dg": 0.5,
+          "feasible": true,
+          "bracket": [
+            0.0251,
+            0.02515
+          ]
+        }
+      ],
+      "best": {
+        "dm": 0.5,
+        "dg": -0.5,
+        "feasible": true,
+        "bracket": [
+          0.0219,
+          0.02195
+        ]
+      }
+    },
+    {
+      "period": "2021FY",
+      "candidates": [
+        {
+          "dm": -0.5,
+          "dg": -0.5,
+          "feasible": true,
+          "bracket": [
+            0.0388,
+            0.03885
+          ]
+        },
+        {
+          "dm": -0.5,
+          "dg": 0,
+          "feasible": true,
+          "bracket": [
+            0.0373,
+            0.03735
+          ]
+        },
+        {
+          "dm": -0.5,
+          "dg": 0.5,
+          "feasible": true,
+          "bracket": [
+            0.037,
+            0.03705
+          ]
+        },
+        {
+          "dm": 0,
+          "dg": -0.5,
+          "feasible": true,
+          "bracket": [
+            0.0405,
+            0.04055
+          ]
+        },
+        {
+          "dm": 0,
+          "dg": 0,
+          "feasible": true,
+          "bracket": [
+            0.03875,
+            0.0388
+          ]
+        },
+        {
+          "dm": 0,
+          "dg": 0.5,
+          "feasible": true,
+          "bracket": [
+            0.0378,
+            0.03785
+          ]
+        },
+        {
+          "dm": 0.5,
+          "dg": -0.5,
+          "feasible": true,
+          "bracket": [
+            0.04225,
+            0.0423
+          ]
+        },
+        {
+          "dm": 0.5,
+          "dg": 0,
+          "feasible": true,
+          "bracket": [
+            0.0405,
+            0.04055
+          ]
+        },
+        {
+          "dm": 0.5,
+          "dg": 0.5,
+          "feasible": true,
+          "bracket": [
+            0.03875,
+            0.0388
+          ]
+        }
+      ],
+      "best": {
+        "dm": -0.5,
+        "dg": 0.5,
+        "feasible": true,
+        "bracket": [
+          0.037,
+          0.03705
+        ]
+      }
+    },
+    {
+      "period": "2023FY",
+      "candidates": [
+        {
+          "dm": -0.5,
+          "dg": -0.5,
+          "feasible": true,
+          "bracket": [
+            0.0108,
+            0.01085
+          ]
+        },
+        {
+          "dm": -0.5,
+          "dg": 0,
+          "feasible": true,
+          "bracket": [
+            0.0122,
+            0.01225
+          ]
+        },
+        {
+          "dm": -0.5,
+          "dg": 0.5,
+          "feasible": true,
+          "bracket": [
+            0.0136,
+            0.01365
+          ]
+        },
+        {
+          "dm": 0,
+          "dg": -0.5,
+          "feasible": true,
+          "bracket": [
+            0.0094,
+            0.00945
+          ]
+        },
+        {
+          "dm": 0,
+          "dg": 0,
+          "feasible": true,
+          "bracket": [
+            0.0108,
+            0.01085
+          ]
+        },
+        {
+          "dm": 0,
+          "dg": 0.5,
+          "feasible": true,
+          "bracket": [
+            0.0122,
+            0.01225
+          ]
+        },
+        {
+          "dm": 0.5,
+          "dg": -0.5,
+          "feasible": true,
+          "bracket": [
+            0.008,
+            0.00805
+          ]
+        },
+        {
+          "dm": 0.5,
+          "dg": 0,
+          "feasible": true,
+          "bracket": [
+            0.0094,
+            0.00945
+          ]
+        },
+        {
+          "dm": 0.5,
+          "dg": 0.5,
+          "feasible": true,
+          "bracket": [
+            0.0108,
+            0.01085
+          ]
+        }
+      ],
+      "best": {
+        "dm": 0.5,
+        "dg": -0.5,
+        "feasible": true,
+        "bracket": [
+          0.008,
+          0.00805
+        ]
+      }
+    }
+  ]
+}

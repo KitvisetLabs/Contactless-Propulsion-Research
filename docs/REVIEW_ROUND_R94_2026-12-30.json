@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R94",
+  "base": "2db974447c3d1fadc1cfc6627637e7bd625bbac8",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2019_2021_2023_COMMON_MONETARY_SHIFT_FEASIBLE_UPPER_BOUND_2026-12-30.json",
+    "docs/CIVILIAN_2019_2021_2023_COMMON_MONETARY_SHIFT_FEASIBLE_UPPER_BOUND_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R94_2026-12-30.md",
+    "docs/REVIEW_ROUND_R94_2026-12-30.json",
+    "scripts/civilian_r94_annual_common_money_shift.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
