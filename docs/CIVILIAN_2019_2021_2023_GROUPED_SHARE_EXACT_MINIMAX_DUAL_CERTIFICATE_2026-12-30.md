@@ -1,0 +1,7 @@
+# Civilian historical exact minimax certificate
+
+R91 candidates were feasible upper bounds. For each, take pivot group mean g*, write Σg_i p_i=2000g*+Σ(g_i−g*)p_i. For minimizing weighted mean, bound positive coefficients by selected lower bound, negative coefficients by selected upper bound; reverse for maximizing. At candidate choose active radius or fixed income bound, each remains a valid one-sided constraint at any radius. Affine weighted-mean bound equals target at candidate and has strictly negative slope (min) or positive slope (max), making every tighter radius infeasible. Exact primal solver verifies candidate itself feasible. Therefore exact optimal max adjustment under point-money assumptions: 2019FY 57680173/2295553400 pp; 2021FY 253095561/6523844840 pp; 2023FY 66643697/6161401800 pp. No actual survey weights or correction; no technical or policy claims. Next alternate rounding model, not further minimax on same assumptions.
+
+Source: Thailand NSO [2023 Household Socio-Economic Survey Table I PDF p69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), R85 official table transcription reused. Historical numerical facts only.
+
+[Structured result](CIVILIAN_2019_2021_2023_GROUPED_SHARE_EXACT_MINIMAX_DUAL_CERTIFICATE_2026-12-30.json), reproduce `node scripts/civilian_r92_annual_minimax_dual.mjs`; V8 independently evaluated, independent review pending.

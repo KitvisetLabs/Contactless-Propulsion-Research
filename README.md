@@ -329,3 +329,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R90 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R90_2026-12-30.md) and [bounded review](docs/REVIEW_ROUND_R90_2026-12-30.json) — source and adverse controls; review pending.
 
 - [R91 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R91_2026-12-30.md) and [bounded review](docs/REVIEW_ROUND_R91_2026-12-30.json) — source and adverse controls; review pending.
+
+- [R92 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R92_2026-12-30.md) and [bounded review](docs/REVIEW_ROUND_R92_2026-12-30.json) — source and adverse controls; review pending.
