@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R45",
+  "base": "a7f88469faf0e0faec83665a68c2a50a285537a5",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R45_2026-12-30.md",
+    "docs/CIVILIAN_THAILAND_2025_H1_EXACT_JOINT_MEAN_INFEASIBILITY_2026-12-30.json",
+    "docs/CIVILIAN_THAILAND_2025_H1_EXACT_JOINT_MEAN_INFEASIBILITY_2026-12-30.md",
+    "docs/REVIEW_ROUND_R45_2026-12-30.json",
+    "scripts/civilian_thailand_2025_h1_exact_joint_mean_infeasibility.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
