@@ -1,0 +1,23 @@
+{
+  "source": "Thailand NSO, 2023 Household Socio-Economic Survey analytical report [Appendix Table6 p146](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/146/), fresh official debt averages; R58 [Table2](https://nso.go.th/nsoweb/storage/survey_detail/2024/20240508083032_89794.pdf#page=31), income [p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/), expense [p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/). Source rights not redistribution licensed.",
+  "result": {
+    "exactDisplayedPrediction": 207868.55002454057,
+    "actualDisplayed": 207985,
+    "roundingRange": [
+      207542.22141349598,
+      208194.87863558513
+    ],
+    "exactResidualNumerator": "1272002234238",
+    "den": "10923164468",
+    "endpointFractions": [
+      [
+        "18136142548429504",
+        "87385315744"
+      ],
+      [
+        "18193175205854368",
+        "87385315744"
+      ]
+    ]
+  }
+}
