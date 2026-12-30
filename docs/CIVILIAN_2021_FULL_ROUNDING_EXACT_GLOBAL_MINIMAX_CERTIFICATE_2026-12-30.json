@@ -1,0 +1,21 @@
+{
+  "source": "Thailand NSO [2023 Household Socio-Economic Survey Table I PDF p69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), R85 official table transcription reused. R95 necessary Q5 bound; R96 heterogeneous solver.",
+  "result": {
+    "period": "2021FY",
+    "nationalOffset": -0.5,
+    "minimumPP": "40587/1095980",
+    "value": 0.037032610084125624,
+    "exact": {
+      "feasible": true,
+      "bounds": [
+        "2150238644646/54799",
+        "52115373414266254/1327176981"
+      ]
+    },
+    "below": {
+      "feasible": false,
+      "reason": "population"
+    },
+    "globalLower": "R95 individual Q5 necessary bound independent of national offset"
+  }
+}
