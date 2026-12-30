@@ -1,0 +1,50 @@
+{
+  "source": "Thailand NSO [2023 province income analytical report, Bangkok Table Appendix 1.1 p157](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/157/), actual published class percentages and broad travel mean; [Bangkok 2023 SES p27](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20241029081642_46710.pdf#page=27), corroborates 4980. Historical aggregate facts, no report redistribution.",
+  "result": {
+    "names": [
+      "nonfarm entrepreneur",
+      "professional",
+      "production construction mining",
+      "economically inactive"
+    ],
+    "w": [
+      420,
+      1042,
+      232,
+      304
+    ],
+    "t": [
+      5385,
+      5958,
+      3453,
+      2232
+    ],
+    "printedWeightSum": 0.999,
+    "unnormalizedMean": 4974.78,
+    "renormalizedMean": 4979.75975975976,
+    "conditionalNoFarmBounds": [
+      4977.336,
+      4981.062
+    ],
+    "reported": 4980,
+    "lo": {
+      "x": [
+        421,
+        1041,
+        233,
+        305
+      ],
+      "num": 9954672
+    },
+    "hi": {
+      "x": [
+        421,
+        1043,
+        233,
+        303
+      ],
+      "num": 9962124
+    },
+    "scope": "farm class shown 0.0% and N/A means; zero farm weight only hypothetical"
+  }
+}
