@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R74",
+  "base": "aa3425bd36481b554fd45a570505fc37720e8935",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2025_HALF_VS_FULL_YEAR_DENOMINATOR_DIRECTION_2026-12-30.json",
+    "docs/CIVILIAN_2025_HALF_VS_FULL_YEAR_DENOMINATOR_DIRECTION_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R74_2026-12-30.md",
+    "docs/REVIEW_ROUND_R74_2026-12-30.json",
+    "scripts/civilian_2025_half_full_denominator_direction.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
