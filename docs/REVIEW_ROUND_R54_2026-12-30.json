@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R54",
+  "base": "1b0a03ed51cf5fcaede05a910bd6380928716f65",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_PROVINCE_TRAVEL_DENOMINATOR_COMPARISON_2026-12-30.json",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_PROVINCE_TRAVEL_DENOMINATOR_COMPARISON_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R54_2026-12-30.md",
+    "docs/REVIEW_ROUND_R54_2026-12-30.json",
+    "scripts/civilian_bangkok_metro_2023_province_travel_scope.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

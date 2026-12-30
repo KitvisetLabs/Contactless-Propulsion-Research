@@ -1,0 +1,72 @@
+{
+  "source": "Thailand NSO 2023 provincial income analytical report [Table3 p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/) income/median, [Table15 p91](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/91/) expenditure/identity, appendix broad travel [Bangkok p157](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/157/), [Nonthaburi p158](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/158/), [Pathum Thani p159](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/159/), [Samut Prakan p160](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/160/). Published historical aggregate facts, no redistribution asserted.",
+  "result": {
+    "rows": [
+      {
+        "province": "Bangkok",
+        "income": 40051,
+        "median": 28789,
+        "total": 32736,
+        "travel": 4980,
+        "shareTotal": 0.15212609970674487,
+        "shareMeanIncome": 0.12434146463259345,
+        "meanTravelMedianIncome": 0.17298273646184306
+      },
+      {
+        "province": "Nonthaburi",
+        "income": 36767,
+        "median": 29350,
+        "total": 31331,
+        "travel": 4789,
+        "shareTotal": 0.15285180811337015,
+        "shareMeanIncome": 0.13025267223325265,
+        "meanTravelMedianIncome": 0.16316865417376492
+      },
+      {
+        "province": "Pathum Thani",
+        "income": 45729,
+        "median": 36761,
+        "total": 36003,
+        "travel": 7398,
+        "shareTotal": 0.20548287642696442,
+        "shareMeanIncome": 0.16177917732729777,
+        "meanTravelMedianIncome": 0.201245885585267
+      },
+      {
+        "province": "Samut Prakan",
+        "income": 32263,
+        "median": 28477,
+        "total": 27355,
+        "travel": 3391,
+        "shareTotal": 0.12396271248400657,
+        "shareMeanIncome": 0.10510491894740105,
+        "meanTravelMedianIncome": 0.11907855462302912
+      }
+    ],
+    "rankAbsolute": [
+      "Pathum Thani",
+      "Bangkok",
+      "Nonthaburi",
+      "Samut Prakan"
+    ],
+    "rankSpending": [
+      "Pathum Thani",
+      "Nonthaburi",
+      "Bangkok",
+      "Samut Prakan"
+    ],
+    "rankIncome": [
+      "Pathum Thani",
+      "Nonthaburi",
+      "Bangkok",
+      "Samut Prakan"
+    ],
+    "rankMixed": [
+      "Pathum Thani",
+      "Bangkok",
+      "Nonthaburi",
+      "Samut Prakan"
+    ],
+    "scope": "province aggregate ratios; mixed median denominator is illustrative proxy not matched household ratio"
+  }
+}
