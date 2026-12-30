@@ -1,0 +1,25 @@
+{
+  "source": "Thailand NSO [2023 H1 survey PDF p28](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=28), R81 exact transcription (population26.3%, income8.6%, group3573, national10832 baht); historical aggregate facts, not report redistribution; fresh visual review pending.",
+  "result": {
+    "nationalMeanMin": {
+      "n": "3751125",
+      "d": "346",
+      "value": 10841.401734104047
+    },
+    "groupMeanMax": {
+      "n": "3748045",
+      "d": "1050",
+      "value": 3569.5666666666666
+    },
+    "populationShareMax": {
+      "n": "374804500",
+      "d": "14290000",
+      "value": 26.22844646606018
+    },
+    "incomeShareMin": {
+      "n": "375112500",
+      "d": "43330000",
+      "value": 8.657108239095315
+    }
+  }
+}
