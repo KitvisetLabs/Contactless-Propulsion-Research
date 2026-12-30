@@ -1,0 +1,74 @@
+{
+  "source": "Thailand NSO [2023 Household Socio-Economic Survey Table I PDF p69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), R85 indexed official table transcription reused. Historical numeric facts only.",
+  "result": [
+    {
+      "period": "2019FY",
+      "candidatePP": "57680173/2295553400",
+      "candidateValue": 0.02512691405915454,
+      "side": "lower",
+      "candidateExactBoundary": {
+        "period": "2019FY",
+        "feasible": true,
+        "weightedSumBounds": [
+          "18900000/1",
+          "328601396298339029565149/17370163682404610"
+        ],
+        "meanBounds": [
+          9450,
+          9458.788135404882
+        ],
+        "target": 9450
+      },
+      "priorBracket": [
+        0.0251,
+        0.02515
+      ]
+    },
+    {
+      "period": "2021FY",
+      "candidatePP": "253095561/6523844840",
+      "candidateValue": 0.0387954599177745,
+      "side": "upper",
+      "candidateExactBoundary": {
+        "period": "2021FY",
+        "feasible": true,
+        "weightedSumBounds": [
+          "87675632586135357358/4468670619279",
+          "19634000/1"
+        ],
+        "meanBounds": [
+          9810.035249396096,
+          9817
+        ],
+        "target": 9817
+      },
+      "priorBracket": [
+        0.03875,
+        0.0388
+      ]
+    },
+    {
+      "period": "2023FY",
+      "candidatePP": "66643697/6161401800",
+      "candidateValue": 0.010816320565232412,
+      "side": "lower",
+      "candidateExactBoundary": {
+        "period": "2023FY",
+        "feasible": true,
+        "weightedSumBounds": [
+          "21530000/1",
+          "29751893651863535198593/1381415190803445"
+        ],
+        "meanBounds": [
+          10765,
+          10768.628378322499
+        ],
+        "target": 10765
+      },
+      "priorBracket": [
+        0.0108,
+        0.01085
+      ]
+    }
+  ]
+}

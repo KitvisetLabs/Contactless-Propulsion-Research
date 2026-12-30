@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R91",
+  "base": "548ab1d84c8298745958c66ca3b31cf38baecc1c",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2019_2021_2023_GROUPED_SHARE_EXACT_BOUNDARY_CANDIDATES_2026-12-30.json",
+    "docs/CIVILIAN_2019_2021_2023_GROUPED_SHARE_EXACT_BOUNDARY_CANDIDATES_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R91_2026-12-30.md",
+    "docs/REVIEW_ROUND_R91_2026-12-30.json",
+    "scripts/civilian_r91_annual_boundary_candidate.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
