@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R108",
+  "base": "a75c4f3ed912953e1ab1c48666e7ec34e2382142",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_FULL_ROUNDING_OPEN_TIE_INFIMUM_2026-12-30.json",
+    "docs/CIVILIAN_2015_FULL_ROUNDING_OPEN_TIE_INFIMUM_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R108_2026-12-30.md",
+    "docs/REVIEW_ROUND_R108_2026-12-30.json",
+    "scripts/civilian_r108_2015_strict_witness.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
