@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R100",
+  "base": "0900dd4ea227fedbe93477296394eddb4195c383",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2019_2021_2023_FULL_ROUNDING_TIE_CONVENTION_ATTAINMENT_2026-12-30.json",
+    "docs/CIVILIAN_2019_2021_2023_FULL_ROUNDING_TIE_CONVENTION_ATTAINMENT_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R100_2026-12-30.md",
+    "docs/REVIEW_ROUND_R100_2026-12-30.json",
+    "scripts/civilian_r100_annual_tie_conventions.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

@@ -1,0 +1,205 @@
+{
+  "source": "Thailand NSO [2023 Household Socio-Economic Survey Table I PDF p69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), R85 official transcription; R97/R98 dual certs, R99 interior witness. No official tie rule inferred.",
+  "result": [
+    {
+      "year": 2019,
+      "M": 9450,
+      "Q3GroupMean": 7771,
+      "Q3IncomeShareTenths": 165,
+      "requires": [
+        [
+          "national",
+          "upper",
+          9450
+        ],
+        [
+          "group3",
+          "lower",
+          7771
+        ],
+        [
+          "income3",
+          "lower",
+          165
+        ]
+      ],
+      "cases": [
+        {
+          "rule": "half-up",
+          "excluded": [
+            [
+              "national",
+              "upper",
+              9450
+            ]
+          ],
+          "attainment": "impossible"
+        },
+        {
+          "rule": "half-down",
+          "excluded": [
+            [
+              "group3",
+              "lower",
+              7771
+            ],
+            [
+              "income3",
+              "lower",
+              165
+            ]
+          ],
+          "attainment": "impossible"
+        },
+        {
+          "rule": "ties-even",
+          "excluded": [
+            [
+              "group3",
+              "lower",
+              7771
+            ],
+            [
+              "income3",
+              "lower",
+              165
+            ]
+          ],
+          "attainment": "impossible"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "M": 9817,
+      "requires": [
+        [
+          "national",
+          "lower",
+          9817
+        ],
+        [
+          "group5",
+          "upper",
+          27399
+        ],
+        [
+          "income5",
+          "lower",
+          423
+        ]
+      ],
+      "cases": [
+        {
+          "rule": "half-up",
+          "excluded": [
+            [
+              "group5",
+              "upper",
+              27399
+            ]
+          ],
+          "attainment": "impossible"
+        },
+        {
+          "rule": "half-down",
+          "excluded": [
+            [
+              "national",
+              "lower",
+              9817
+            ],
+            [
+              "income5",
+              "lower",
+              423
+            ]
+          ],
+          "attainment": "impossible"
+        },
+        {
+          "rule": "ties-even",
+          "excluded": [
+            [
+              "national",
+              "lower",
+              9817
+            ],
+            [
+              "group5",
+              "upper",
+              27399
+            ],
+            [
+              "income5",
+              "lower",
+              423
+            ]
+          ],
+          "attainment": "impossible"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "M": 10765,
+      "requires": [
+        [
+          "national",
+          "upper",
+          10765
+        ],
+        [
+          "group3",
+          "lower",
+          9214
+        ],
+        [
+          "income3",
+          "lower",
+          170
+        ]
+      ],
+      "cases": [
+        {
+          "rule": "half-up",
+          "excluded": [
+            [
+              "national",
+              "upper",
+              10765
+            ]
+          ],
+          "attainment": "impossible"
+        },
+        {
+          "rule": "half-down",
+          "excluded": [
+            [
+              "group3",
+              "lower",
+              9214
+            ],
+            [
+              "income3",
+              "lower",
+              170
+            ]
+          ],
+          "attainment": "impossible"
+        },
+        {
+          "rule": "ties-even",
+          "excluded": [
+            [
+              "national",
+              "upper",
+              10765
+            ]
+          ],
+          "attainment": "impossible"
+        }
+      ]
+    }
+  ]
+}
