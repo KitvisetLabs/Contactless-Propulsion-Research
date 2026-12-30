@@ -1,0 +1,7 @@
+# Civilian historical metro mixture rounding intervals
+
+R58 displayed broad travel sum5001 (1923+3078) is not an independently exact total. Assume each displayed provincial mean and each metro income/expense mean may independently vary ±.5 baht, and the two metro travel components ±.5 each. The three displayed-control deviations may therefore be ±1, ±1, ±1.5 respectively; convex weighted provincial offsets fill ±.5. Exact inverse determinant maps 8 box corners to feasible nonnegative weights, so no other vertices necessary. Conditional province weight intervals Bangkok .584882–.589735, Nonthaburi .122923–.127554, Pathum Thani .123826–.126578, Samut Prakan .160992–.163511. These are conditional consistency estimates, not actual survey weights or sampling confidence intervals; no source guarantee of independent rounding. Historical household statistics only.
+
+Source: Thailand NSO 2023 Household Socio-Economic Survey [Table2 p21/PDF31](https://nso.go.th/nsoweb/storage/survey_detail/2024/20240508083032_89794.pdf#page=31), income [p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/), expense [p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/), province travel R54 and R58 source registry. No redistribution license established.
+
+[Structured result](CIVILIAN_BANGKOK_METRO_2023_PUBLISHED_COMPONENT_ROUNDING_WEIGHTS_2026-12-30.json), reproduce `node scripts/civilian_bangkok_metro_2023_published_rounding_weights.mjs`; V8 independently evaluated, independent review pending.
