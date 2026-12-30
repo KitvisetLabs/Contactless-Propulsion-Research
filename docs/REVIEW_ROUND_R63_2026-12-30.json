@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R63",
+  "base": "a62471ae5dd14823781a993930339ce213e19fec",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_CONSUMPTION_JOINT_HOLDOUT_2026-12-30.json",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_CONSUMPTION_JOINT_HOLDOUT_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R63_2026-12-30.md",
+    "docs/REVIEW_ROUND_R63_2026-12-30.json",
+    "scripts/civilian_bangkok_metro_2023_consumption_joint_holdout.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

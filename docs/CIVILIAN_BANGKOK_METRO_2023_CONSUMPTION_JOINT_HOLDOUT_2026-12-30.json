@@ -1,0 +1,14 @@
+{
+  "source": "Thailand NSO 2023 Household Socio-Economic Survey [Table6 p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/), consumption means; [Table3 p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/), [Appendix Table6 p146](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/146/), R58 [Table2](https://nso.go.th/nsoweb/storage/survey_detail/2024/20240508083032_89794.pdf#page=31). No redistribution license established.",
+  "result": {
+    "consumptionRange": [
+      27898.209943266633,
+      27900.643882454555
+    ],
+    "displayed": 27899,
+    "exactConsumptionIncidence": 35.86473138909143,
+    "incidenceNumerator": "804494390449357633427429638415054677775979668947934605208194143765938958168306783422923809892790697984",
+    "denominator": "2243135133849214983202784279504879265173028725624446656093585631225470692947761780590707476629815296",
+    "metroIncidenceRoundedCompatible": true
+  }
+}
