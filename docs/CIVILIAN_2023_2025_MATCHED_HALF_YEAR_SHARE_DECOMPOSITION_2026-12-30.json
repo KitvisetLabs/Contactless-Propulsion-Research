@@ -1,0 +1,97 @@
+{
+  "source": "Thailand NSO 2023 first-half Household Socio-Economic Survey [Table2 PDF23](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=23); 2025 first-half [Table2 PDF25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), R69 pinned source values. Original algebra; no redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "name": "national",
+        "vehiclePP": -1.5879201934981904,
+        "travelPP": -0.4716166242269829,
+        "totalExpensePP": 1.6170823521060969,
+        "netPP": -0.44245446561907625,
+        "exactNumerators": [
+          "-17008982",
+          "-5051714",
+          "17321352",
+          "-4739344"
+        ],
+        "denominator": "1071148416",
+        "denominatorOffsetShare": 0.7851679747547403
+      },
+      {
+        "name": "metro",
+        "vehiclePP": -0.9945791568210938,
+        "travelPP": -0.19004697264097334,
+        "totalExpensePP": 1.1249603639202583,
+        "netPP": -0.05966576554180864,
+        "exactNumerators": [
+          "-19852022",
+          "-3793380",
+          "22454460",
+          "-1190942"
+        ],
+        "denominator": "1996022324",
+        "denominatorOffsetShare": 0.949633252164628
+      },
+      {
+        "name": "central",
+        "vehiclePP": -1.9676539676274294,
+        "travelPP": -1.1123354335195745,
+        "totalExpensePP": 2.167802806037262,
+        "netPP": -0.912186595109742,
+        "exactNumerators": [
+          "-22260956",
+          "-12584352",
+          "24525330",
+          "-10319978"
+        ],
+        "denominator": "1131345062",
+        "denominatorOffsetShare": 0.7038345019076887
+      },
+      {
+        "name": "north",
+        "vehiclePP": -1.5650252277370607,
+        "travelPP": -0.4706019915572979,
+        "totalExpensePP": 1.6489629339577143,
+        "netPP": -0.3866642853366441,
+        "exactNumerators": [
+          "-10490766",
+          "-3154566",
+          "11053422",
+          "-2591910"
+        ],
+        "denominator": "670325680",
+        "denominatorOffsetShare": 0.8100515253128323
+      },
+      {
+        "name": "northeast",
+        "vehiclePP": -1.9114092422476625,
+        "travelPP": 0.24575261686041378,
+        "totalExpensePP": 1.0737729916745138,
+        "netPP": -0.591883633712735,
+        "exactNumerators": [
+          "-12833800",
+          "1650060",
+          "7209648",
+          "-3974092"
+        ],
+        "denominator": "671431304",
+        "denominatorOffsetShare": 0.6446544715810633
+      },
+      {
+        "name": "south",
+        "vehiclePP": -1.812928250419078,
+        "travelPP": -0.5762363632138879,
+        "totalExpensePP": 2.0565869548718614,
+        "netPP": -0.3325776587611044,
+        "exactNumerators": [
+          "-18522383",
+          "-5887310",
+          "21011803",
+          "-3397890"
+        ],
+        "denominator": "1021683180",
+        "denominatorOffsetShare": 0.8607975118736643
+      }
+    ]
+  }
+}
