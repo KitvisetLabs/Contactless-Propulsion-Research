@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R99",
+  "base": "8a2a8f177031fb23496b9d5213b2ea4b0f84eb18",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2019_2021_2023_FULL_ROUNDING_OPEN_INTERVAL_INFIMUM_2026-12-30.json",
+    "docs/CIVILIAN_2019_2021_2023_FULL_ROUNDING_OPEN_INTERVAL_INFIMUM_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R99_2026-12-30.md",
+    "docs/REVIEW_ROUND_R99_2026-12-30.json",
+    "scripts/civilian_r99_annual_strict_interior_witnesses.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
