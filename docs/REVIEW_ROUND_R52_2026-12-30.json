@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R52",
+  "base": "0ecd02ffbd93394b5522d2527771bc7793737cb9",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_BANGKOK_2023_CLASS_JOINT_MEAN_EXACT_SCOPE_2026-12-30.json",
+    "docs/CIVILIAN_BANGKOK_2023_CLASS_JOINT_MEAN_EXACT_SCOPE_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R52_2026-12-30.md",
+    "docs/REVIEW_ROUND_R52_2026-12-30.json",
+    "scripts/civilian_bangkok_2023_class_joint_mean_scope.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
