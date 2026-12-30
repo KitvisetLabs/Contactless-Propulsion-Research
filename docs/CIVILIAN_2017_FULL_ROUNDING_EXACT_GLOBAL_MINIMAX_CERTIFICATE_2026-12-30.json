@@ -1,0 +1,21 @@
+{
+  "source": "Thailand NSO [2021 Household Socio-Economic Survey Table I PDF page67](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), R101 official indexed table, R102 and R97 solver reuse. Historical numerical facts only.",
+  "result": {
+    "period": "2017FY",
+    "nationalOffset": -0.5,
+    "minimumPP": "731/19660",
+    "value": 0.037182095625635805,
+    "bindingGroup": 3,
+    "exact": {
+      "feasible": true,
+      "bounds": [
+        "1961871189062976/52599347",
+        "44187134320115114762/1182950928057"
+      ]
+    },
+    "below": {
+      "feasible": false,
+      "reason": "population"
+    }
+  }
+}
