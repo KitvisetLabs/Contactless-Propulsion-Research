@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R106",
+  "base": "2fd9ddf0cb42ea62ddbf5e52506541e3e82a6a09",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_HETEROGENEOUS_ROUNDING_FIXED_NATIONAL_MEAN_2026-12-30.json",
+    "docs/CIVILIAN_2015_HETEROGENEOUS_ROUNDING_FIXED_NATIONAL_MEAN_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R106_2026-12-30.md",
+    "docs/REVIEW_ROUND_R106_2026-12-30.json",
+    "scripts/civilian_r106_2015_heterogeneous_rounding.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
