@@ -1,0 +1,157 @@
+{
+  "source": "Thailand NSO 2025 first-half Household Socio-Economic Survey [Table1 PDF24](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=24), [Table2 PDF25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), R72 official source figures. Original arithmetic; no redistribution license established.",
+  "result": {
+    "results": [
+      {
+        "label": "income",
+        "rank": [
+          "metro",
+          "central",
+          "south",
+          "northeast",
+          "north"
+        ],
+        "intervals": [
+          {
+            "name": "metro",
+            "share": [
+              12.784216224886714,
+              12.789904957959603
+            ]
+          },
+          {
+            "name": "central",
+            "share": [
+              12.528477765604077,
+              12.535870189046767
+            ]
+          },
+          {
+            "name": "south",
+            "share": [
+              12.367546500095697,
+              12.374936924709854
+            ]
+          },
+          {
+            "name": "northeast",
+            "share": [
+              11.435782511259546,
+              11.444983572314454
+            ]
+          },
+          {
+            "name": "north",
+            "share": [
+              10.44236256206331,
+              10.451818733289896
+            ]
+          }
+        ],
+        "uncertainPairs": []
+      },
+      {
+        "label": "work",
+        "rank": [
+          "northeast",
+          "north",
+          "south",
+          "central",
+          "metro"
+        ],
+        "intervals": [
+          {
+            "name": "northeast",
+            "share": [
+              20.269175889861554,
+              20.286166068880405
+            ]
+          },
+          {
+            "name": "north",
+            "share": [
+              17.257639327219398,
+              17.273773718020127
+            ]
+          },
+          {
+            "name": "south",
+            "share": [
+              17.255358920204888,
+              17.265907601175012
+            ]
+          },
+          {
+            "name": "central",
+            "share": [
+              16.623208805408773,
+              16.63320641513788
+            ]
+          },
+          {
+            "name": "metro",
+            "share": [
+              16.526412192635345,
+              16.533895522645977
+            ]
+          }
+        ],
+        "uncertainPairs": [
+          [
+            "north",
+            "south"
+          ]
+        ]
+      },
+      {
+        "label": "expense",
+        "rank": [
+          "south",
+          "central",
+          "metro",
+          "northeast",
+          "north"
+        ],
+        "intervals": [
+          {
+            "name": "south",
+            "share": [
+              16.708587010178416,
+              16.718775711699852
+            ]
+          },
+          {
+            "name": "central",
+            "share": [
+              16.16007537181184,
+              16.16977365008861
+            ]
+          },
+          {
+            "name": "metro",
+            "share": [
+              15.687689658000492,
+              15.694765677542115
+            ]
+          },
+          {
+            "name": "northeast",
+            "share": [
+              14.85879060300229,
+              14.870939470187441
+            ]
+          },
+          {
+            "name": "north",
+            "share": [
+              13.479887474261186,
+              13.492270657501667
+            ]
+          }
+        ],
+        "uncertainPairs": []
+      }
+    ],
+    "assumption": "component ±0.5 each; denominator ±0.5 independent"
+  }
+}

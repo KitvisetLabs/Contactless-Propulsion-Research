@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R73",
+  "base": "36899fa642bb6d84578fff77801d47989ba2451f",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2025_HALF_YEAR_REGIONAL_RANK_ROUNDING_ROBUSTNESS_2026-12-30.json",
+    "docs/CIVILIAN_2025_HALF_YEAR_REGIONAL_RANK_ROUNDING_ROBUSTNESS_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R73_2026-12-30.md",
+    "docs/REVIEW_ROUND_R73_2026-12-30.json",
+    "scripts/civilian_2025_half_year_regional_rank_rounding.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
