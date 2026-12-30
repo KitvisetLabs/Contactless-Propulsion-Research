@@ -1,0 +1,202 @@
+{
+  "source": "Thailand NSO 2023 H1 [Table7 PDF28](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=28), 2025 H1 [Table7 PDF30](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=30), includes 2023 full year; R79 sources. NSO [statistical methodology PDF17](https://www.nso.go.th/nsoweb/storage/develop_statistics/2023/20230919100326_43790.pdf#page=17), historical explanation of equal household-group construction. Original arithmetic; no redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "period": "2023H1",
+        "comp": [
+          {
+            "group": 1,
+            "impliedShare": [
+              8.657108239095315,
+              8.693322716151965
+            ],
+            "publishedShare": [
+              8.55,
+              8.65
+            ],
+            "overlap": false
+          },
+          {
+            "group": 2,
+            "impliedShare": [
+              12.815958919916916,
+              12.876810691040022
+            ],
+            "publishedShare": [
+              12.75,
+              12.85
+            ],
+            "overlap": true
+          },
+          {
+            "group": 3,
+            "impliedShare": [
+              16.789344564966537,
+              16.878167843788948
+            ],
+            "publishedShare": [
+              16.85,
+              16.95
+            ],
+            "overlap": true
+          },
+          {
+            "group": 4,
+            "impliedShare": [
+              21.570433879529194,
+              21.700533167151363
+            ],
+            "publishedShare": [
+              21.65,
+              21.75
+            ],
+            "overlap": true
+          },
+          {
+            "group": 5,
+            "impliedShare": [
+              39.85551580890838,
+              40.13449429903522
+            ],
+            "publishedShare": [
+              39.95,
+              40.05
+            ],
+            "overlap": true
+          }
+        ]
+      },
+      {
+        "period": "2023FY",
+        "comp": [
+          {
+            "group": 1,
+            "impliedShare": [
+              8.702561423064418,
+              8.73885689070556
+            ],
+            "publishedShare": [
+              8.65,
+              8.75
+            ],
+            "overlap": true
+          },
+          {
+            "group": 2,
+            "impliedShare": [
+              12.827516139519762,
+              12.888441172372149
+            ],
+            "publishedShare": [
+              12.85,
+              12.95
+            ],
+            "overlap": true
+          },
+          {
+            "group": 3,
+            "impliedShare": [
+              16.9027564906414,
+              16.991762274141855
+            ],
+            "publishedShare": [
+              16.95,
+              17.05
+            ],
+            "overlap": true
+          },
+          {
+            "group": 4,
+            "impliedShare": [
+              21.387471552645025,
+              21.517973431185844
+            ],
+            "publishedShare": [
+              21.35,
+              21.45
+            ],
+            "overlap": true
+          },
+          {
+            "group": 5,
+            "impliedShare": [
+              39.914344433607354,
+              40.19376422499884
+            ],
+            "publishedShare": [
+              39.95,
+              40.05
+            ],
+            "overlap": true
+          }
+        ]
+      },
+      {
+        "period": "2025H1",
+        "comp": [
+          {
+            "group": 1,
+            "impliedShare": [
+              9.875519050371226,
+              9.91557734204793
+            ],
+            "publishedShare": [
+              9.85,
+              9.95
+            ],
+            "overlap": true
+          },
+          {
+            "group": 2,
+            "impliedShare": [
+              13.432985817809985,
+              13.496809835045129
+            ],
+            "publishedShare": [
+              13.45,
+              13.55
+            ],
+            "overlap": true
+          },
+          {
+            "group": 3,
+            "impliedShare": [
+              17.046821233272574,
+              17.137288248632785
+            ],
+            "publishedShare": [
+              17.05,
+              17.15
+            ],
+            "overlap": true
+          },
+          {
+            "group": 4,
+            "impliedShare": [
+              20.887420530831815,
+              21.015488417589257
+            ],
+            "publishedShare": [
+              20.85,
+              20.95
+            ],
+            "overlap": true
+          },
+          {
+            "group": 5,
+            "impliedShare": [
+              38.44831947717068,
+              38.71913432039482
+            ],
+            "publishedShare": [
+              38.55,
+              38.65
+            ],
+            "overlap": true
+          }
+        ]
+      }
+    ]
+  }
+}

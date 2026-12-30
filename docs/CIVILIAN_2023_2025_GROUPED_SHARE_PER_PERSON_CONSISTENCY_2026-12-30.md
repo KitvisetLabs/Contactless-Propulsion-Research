@@ -1,0 +1,7 @@
+# Historical income-group aggregate share consistency falsifier
+
+Test simplistic same-denominator identity income share = population share × group per-person income / national per-person income, independently rounded shares ±.05pp and money ±.5 baht. Exact intervals overlap published share for all five 2025 H1 and2023 FY groups individually; 2023 H1 Q1 differs: implied [8.657108,8.693323]% vs published [8.55,8.65]%. No overlap under assumed model; other four overlap. Thus cannot assert full exact reconstruction from printed values. Could involve definition/weighting/rounding conventions; not an allegation of source error. Individual overlap is not joint feasibility and no causal or subgroup transport spend claim. Historical public socioeconomic statistics only.
+
+Source: Thailand NSO 2023 H1 [Table7 PDF28](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=28), 2025 H1 [Table7 PDF30](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=30), includes 2023 full year; R79 sources. NSO [statistical methodology PDF17](https://www.nso.go.th/nsoweb/storage/develop_statistics/2023/20230919100326_43790.pdf#page=17), historical explanation of equal household-group construction. Original arithmetic; no redistribution license established.
+
+[Structured result](CIVILIAN_2023_2025_GROUPED_SHARE_PER_PERSON_CONSISTENCY_2026-12-30.json), reproduce `node scripts/civilian_2023_2025_grouped_share_per_person_consistency.mjs`; V8 independently evaluated, independent review pending.
