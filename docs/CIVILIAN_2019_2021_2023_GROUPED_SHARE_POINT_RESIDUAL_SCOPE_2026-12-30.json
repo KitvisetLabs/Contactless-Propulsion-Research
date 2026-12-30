@@ -1,0 +1,137 @@
+{
+  "source": "Thailand NSO [2023 Household Socio-Economic Survey Table I, PDF page69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), official indexed table observed R85; exact transcription reused. Historical numerical facts, no report redistribution.",
+  "result": [
+    {
+      "period": "2019FY",
+      "displayedPopulationSum": 100,
+      "pointMean": 9457.313,
+      "target": 9450,
+      "meanResidual": 7.313000000000102,
+      "diffs": [
+        {
+          "group": 1,
+          "n": "3520",
+          "d": "94500",
+          "residualPP": 0.037248677248677246,
+          "pointInsideIncomeRounding": true
+        },
+        {
+          "group": 2,
+          "n": "-340",
+          "d": "94500",
+          "residualPP": -0.0035978835978835977,
+          "pointInsideIncomeRounding": true
+        },
+        {
+          "group": 3,
+          "n": "-5050",
+          "d": "94500",
+          "residualPP": -0.05343915343915344,
+          "pointInsideIncomeRounding": false
+        },
+        {
+          "group": 4,
+          "n": "4869",
+          "d": "94500",
+          "residualPP": 0.05152380952380953,
+          "pointInsideIncomeRounding": false
+        },
+        {
+          "group": 5,
+          "n": "4314",
+          "d": "94500",
+          "residualPP": 0.04565079365079365,
+          "pointInsideIncomeRounding": true
+        }
+      ]
+    },
+    {
+      "period": "2021FY",
+      "displayedPopulationSum": 100,
+      "pointMean": 9806.188,
+      "target": 9817,
+      "meanResidual": -10.811999999999898,
+      "diffs": [
+        {
+          "group": 1,
+          "n": "1574",
+          "d": "98170",
+          "residualPP": 0.01603341142915351,
+          "pointInsideIncomeRounding": true
+        },
+        {
+          "group": 2,
+          "n": "-2253",
+          "d": "98170",
+          "residualPP": -0.02294998472038301,
+          "pointInsideIncomeRounding": true
+        },
+        {
+          "group": 3,
+          "n": "1373",
+          "d": "98170",
+          "residualPP": 0.01398594275236834,
+          "pointInsideIncomeRounding": true
+        },
+        {
+          "group": 4,
+          "n": "3836",
+          "d": "98170",
+          "residualPP": 0.03907507385148212,
+          "pointInsideIncomeRounding": true
+        },
+        {
+          "group": 5,
+          "n": "-15342",
+          "d": "98170",
+          "residualPP": -0.15627992258327392,
+          "pointInsideIncomeRounding": false
+        }
+      ]
+    },
+    {
+      "period": "2023FY",
+      "displayedPopulationSum": 100,
+      "pointMean": 10768.52,
+      "target": 10765,
+      "meanResidual": 3.5200000000004366,
+      "diffs": [
+        {
+          "group": 1,
+          "n": "2229",
+          "d": "107650",
+          "residualPP": 0.02070599163957269,
+          "pointInsideIncomeRounding": true
+        },
+        {
+          "group": 2,
+          "n": "-4524",
+          "d": "107650",
+          "residualPP": -0.042025081281932185,
+          "pointInsideIncomeRounding": true
+        },
+        {
+          "group": 3,
+          "n": "-5678",
+          "d": "107650",
+          "residualPP": -0.05274500696702276,
+          "pointInsideIncomeRounding": false
+        },
+        {
+          "group": 4,
+          "n": "5675",
+          "d": "107650",
+          "residualPP": 0.052717138875986995,
+          "pointInsideIncomeRounding": false
+        },
+        {
+          "group": 5,
+          "n": "5818",
+          "d": "107650",
+          "residualPP": 0.05404551788202508,
+          "pointInsideIncomeRounding": false
+        }
+      ]
+    }
+  ]
+}

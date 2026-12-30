@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R87",
+  "base": "caad81f03f8172b11e4fd8e9b3f8877a0d010972",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2019_2021_2023_GROUPED_SHARE_POINT_RESIDUAL_SCOPE_2026-12-30.json",
+    "docs/CIVILIAN_2019_2021_2023_GROUPED_SHARE_POINT_RESIDUAL_SCOPE_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R87_2026-12-30.md",
+    "docs/REVIEW_ROUND_R87_2026-12-30.json",
+    "scripts/civilian_r87_annual_point_residuals.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
