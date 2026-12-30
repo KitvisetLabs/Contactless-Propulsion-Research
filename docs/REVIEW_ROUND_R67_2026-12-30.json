@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R67",
+  "base": "3bb3ee8c9d54e84f04cbb55b8af118a5dcfb7a7e",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2022_2023_REGIONAL_TRANSPORT_COMMUNICATION_SHARE_COMPARISON_2026-12-30.json",
+    "docs/CIVILIAN_2022_2023_REGIONAL_TRANSPORT_COMMUNICATION_SHARE_COMPARISON_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R67_2026-12-30.md",
+    "docs/REVIEW_ROUND_R67_2026-12-30.json",
+    "scripts/civilian_2022_2023_regional_transport_communication_share.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
