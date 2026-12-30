@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R118",
+  "base": "fb9fc32e930285fbbc07a8432adc6001c83373d6",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_GROUPED_COMPOSITION_TEMPORAL_ENVELOPE_2026-12-30.json",
+    "docs/CIVILIAN_2015_TO_2023_GROUPED_COMPOSITION_TEMPORAL_ENVELOPE_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R118_2026-12-30.md",
+    "docs/REVIEW_ROUND_R118_2026-12-30.json",
+    "scripts/civilian_r118_temporal_envelope.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
