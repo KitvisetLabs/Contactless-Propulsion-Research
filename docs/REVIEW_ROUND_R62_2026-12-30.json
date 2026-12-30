@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R62",
+  "base": "7e464cfffd81bfc19beb52d9cb65857aded87d77",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_REGULAR_INCOME_DEBT_JOINT_HOLDOUT_2026-12-30.json",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_REGULAR_INCOME_DEBT_JOINT_HOLDOUT_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R62_2026-12-30.md",
+    "docs/REVIEW_ROUND_R62_2026-12-30.json",
+    "scripts/civilian_bangkok_metro_2023_regular_income_joint_holdout.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

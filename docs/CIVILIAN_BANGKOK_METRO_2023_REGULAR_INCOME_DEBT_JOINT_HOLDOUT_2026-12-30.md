@@ -1,0 +1,7 @@
+# Historical civilian metro — joint regular-income and debt holdout
+
+Official 2023 regular household income means province39921,36716,45067,32161, metro38905. Intersect R61 exact debt slice with exact displayed regular-income condition (province means exact), retaining R59 independent rounding on original controls. Exact two segment endpoints predict debt incidence35.84719186–35.87316096%, cannot match exact displayed35.9 but overlap nearest0.1-point interval [35.85,35.95]. Additional held-out condition narrows range from R61. No claim actual survey weights, sampling uncertainty, individual burden, causal relationship or engineering. Values are historical published household aggregates only.
+
+Source: Thailand NSO 2023 Household Socio-Economic Survey [Table3 p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/), regular income and total income; [Appendix Table6 p146](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/146/), mean debt all households and prevalence; R58 [Table2](https://nso.go.th/nsoweb/storage/survey_detail/2024/20240508083032_89794.pdf#page=31), expense [p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/). No redistribution license established.
+
+[Structured result](CIVILIAN_BANGKOK_METRO_2023_REGULAR_INCOME_DEBT_JOINT_HOLDOUT_2026-12-30.json), reproduce `node scripts/civilian_bangkok_metro_2023_regular_income_joint_holdout.mjs`; V8 independently evaluated, independent review pending.
