@@ -1,0 +1,67 @@
+{
+  "source": "Thailand NSO 2023 H1 Household Socio-Economic Survey [Table7 PDF28](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=28), fresh direct official population and income shares; 2025 H1 [Table7 PDF30](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=30), includes 2023 full-year separate. Original arithmetic; no redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "period": "2023H1",
+        "populationWidthGrouped": 0.39117999999999997,
+        "equalHouseholdWidth": 0.28680000000000005,
+        "populationNumerator": 391180,
+        "impliedPerPerson": [
+          3542.022813688213,
+          6217.470852017937,
+          9292.426395939086,
+          13745.87134502924,
+          29676.712328767124
+        ],
+        "publishedPerPerson": [
+          3573,
+          6240,
+          9256,
+          13705,
+          29673
+        ]
+      },
+      {
+        "period": "2023FY",
+        "populationWidthGrouped": 0.39003299999999996,
+        "equalHouseholdWidth": 0.2844,
+        "populationNumerator": 390033,
+        "impliedPerPerson": [
+          3547.556818181818,
+          6227.286995515695,
+          9242.676767676769,
+          13631.420118343196,
+          29493.15068493151
+        ],
+        "publishedPerPerson": [
+          3556,
+          6207,
+          9214,
+          13665,
+          29533
+        ]
+      },
+      {
+        "period": "2025H1",
+        "populationWidthGrouped": 0.368977,
+        "equalHouseholdWidth": 0.2592,
+        "populationNumerator": 368977,
+        "impliedPerPerson": [
+          4138.8624535315985,
+          6838.783783783784,
+          9811.561224489797,
+          13990.559523809523,
+          29937.627586206898
+        ],
+        "publishedPerPerson": [
+          4137,
+          6821,
+          9807,
+          14025,
+          29925
+        ]
+      }
+    ]
+  }
+}
