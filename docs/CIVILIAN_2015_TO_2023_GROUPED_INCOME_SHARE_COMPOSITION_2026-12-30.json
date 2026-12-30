@@ -1,0 +1,140 @@
+{
+  "source": "Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), numerical facts as previously transcribed. Fresh source reopening not established this round.",
+  "result": [
+    {
+      "year": 2015,
+      "p": [
+        252,
+        218,
+        200,
+        173,
+        157
+      ],
+      "y": [
+        70,
+        116,
+        160,
+        208,
+        446
+      ],
+      "populationShareCurve": {
+        "numerator": 420474,
+        "denominator": 1000000,
+        "approx": 0.420474
+      },
+      "equalWidthCounterfactual": {
+        "numerator": 337600,
+        "denominator": 1000000,
+        "approx": 0.3376
+      }
+    },
+    {
+      "year": 2017,
+      "p": [
+        252,
+        220,
+        199,
+        172,
+        157
+      ],
+      "y": [
+        71,
+        114,
+        158,
+        207,
+        450
+      ],
+      "populationShareCurve": {
+        "numerator": 423770,
+        "denominator": 1000000,
+        "approx": 0.42377
+      },
+      "equalWidthCounterfactual": {
+        "numerator": 340400,
+        "denominator": 1000000,
+        "approx": 0.3404
+      }
+    },
+    {
+      "year": 2019,
+      "p": [
+        253,
+        220,
+        200,
+        171,
+        156
+      ],
+      "y": [
+        77,
+        120,
+        165,
+        211,
+        427
+      ],
+      "populationShareCurve": {
+        "numerator": 403166,
+        "denominator": 1000000,
+        "approx": 0.403166
+      },
+      "equalWidthCounterfactual": {
+        "numerator": 316400,
+        "denominator": 1000000,
+        "approx": 0.3164
+      }
+    },
+    {
+      "year": 2021,
+      "p": [
+        257,
+        222,
+        197,
+        173,
+        151
+      ],
+      "y": [
+        80,
+        123,
+        161,
+        213,
+        423
+      ],
+      "populationShareCurve": {
+        "numerator": 403995,
+        "denominator": 1000000,
+        "approx": 0.403995
+      },
+      "equalWidthCounterfactual": {
+        "numerator": 310400,
+        "denominator": 1000000,
+        "approx": 0.3104
+      }
+    },
+    {
+      "year": 2023,
+      "p": [
+        264,
+        223,
+        198,
+        169,
+        146
+      ],
+      "y": [
+        87,
+        129,
+        170,
+        214,
+        400
+      ],
+      "populationShareCurve": {
+        "numerator": 390033,
+        "denominator": 1000000,
+        "approx": 0.390033
+      },
+      "equalWidthCounterfactual": {
+        "numerator": 284400,
+        "denominator": 1000000,
+        "approx": 0.2844
+      }
+    }
+  ]
+}
