@@ -1,0 +1,143 @@
+{
+  "source": "Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), historical facts; [R112](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/e29525b890f5cc40668369faa8f05ff0006f3b5e/docs/CIVILIAN_2015_TO_2023_COMMON_RELATIVE_TOLERANCE_MIXTURE_2026-12-30.md).",
+  "result": {
+    "bindingYear": 2023,
+    "variants": [
+      {
+        "label": "half",
+        "cases": [
+          {
+            "year": 2015,
+            "relativeUpperPercent": [
+              "26161723264530991227508375206567061132372939384000",
+              "94009432823714065770486588320104935713810246720000"
+            ],
+            "upperWithinOnePercent": true
+          },
+          {
+            "year": 2017,
+            "relativeUpperPercent": [
+              "734250960171759089334156056132863545468920000",
+              "19511348999806482799457956789255201979535360000"
+            ],
+            "upperWithinOnePercent": true
+          },
+          {
+            "year": 2019,
+            "relativeUpperPercent": [
+              "539055976495830062452419508961017335597667392343560000",
+              "5269558450527458363172143302385945024551997507222720000"
+            ],
+            "upperWithinOnePercent": true
+          },
+          {
+            "year": 2021,
+            "relativeUpperPercent": [
+              "66421583798339210576201621553913284617507520000",
+              "1569818954315554633644238799190590739049072320000"
+            ],
+            "upperWithinOnePercent": true
+          },
+          {
+            "year": 2023,
+            "relativeUpperPercent": [
+              "961094299924346946138554484969643668117303241760000",
+              "1922188599848693892277108969939287336234606483520000"
+            ],
+            "upperWithinOnePercent": true
+          }
+        ]
+      },
+      {
+        "label": "cap",
+        "cases": [
+          {
+            "year": 2015,
+            "relativeUpperPercent": [
+              "26161723264530991227508375206567061132372939384000",
+              "47004716411857032885243294160052467856905123360000"
+            ],
+            "upperWithinOnePercent": true
+          },
+          {
+            "year": 2017,
+            "relativeUpperPercent": [
+              "734250960171759089334156056132863545468920000",
+              "9755674499903241399728978394627600989767680000"
+            ],
+            "upperWithinOnePercent": true
+          },
+          {
+            "year": 2019,
+            "relativeUpperPercent": [
+              "539055976495830062452419508961017335597667392343560000",
+              "2634779225263729181586071651192972512275998753611360000"
+            ],
+            "upperWithinOnePercent": true
+          },
+          {
+            "year": 2021,
+            "relativeUpperPercent": [
+              "66421583798339210576201621553913284617507520000",
+              "784909477157777316822119399595295369524536160000"
+            ],
+            "upperWithinOnePercent": true
+          },
+          {
+            "year": 2023,
+            "relativeUpperPercent": [
+              "961094299924346946138554484969643668117303241760000",
+              "961094299924346946138554484969643668117303241760000"
+            ],
+            "upperWithinOnePercent": true
+          }
+        ]
+      },
+      {
+        "label": "over",
+        "cases": [
+          {
+            "year": 2015,
+            "relativeUpperPercent": [
+              "287778955909840903502592127272237672456102333224000",
+              "470047164118570328852432941600524678569051233600000"
+            ],
+            "upperWithinOnePercent": true
+          },
+          {
+            "year": 2017,
+            "relativeUpperPercent": [
+              "8076760561889349982675716617461499000158120000",
+              "97556744999032413997289783946276009897676800000"
+            ],
+            "upperWithinOnePercent": true
+          },
+          {
+            "year": 2019,
+            "relativeUpperPercent": [
+              "5929615741454130686976614598571190691574341315779160000",
+              "26347792252637291815860716511929725122759987536113600000"
+            ],
+            "upperWithinOnePercent": true
+          },
+          {
+            "year": 2021,
+            "relativeUpperPercent": [
+              "730637421781731316338217837093046130792582720000",
+              "7849094771577773168221193995952953695245361600000"
+            ],
+            "upperWithinOnePercent": true
+          },
+          {
+            "year": 2023,
+            "relativeUpperPercent": [
+              "10572037299167816407524099334666080349290335659360000",
+              "9610942999243469461385544849696436681173032417600000"
+            ],
+            "upperWithinOnePercent": false
+          }
+        ]
+      }
+    ]
+  }
+}
