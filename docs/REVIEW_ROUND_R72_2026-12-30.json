@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R72",
+  "base": "453f140977fcf1cd88ff90c74062432fb8e40aeb",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2025_HALF_YEAR_REGIONAL_INCOME_SCOPE_RANK_REVERSAL_2026-12-30.json",
+    "docs/CIVILIAN_2025_HALF_YEAR_REGIONAL_INCOME_SCOPE_RANK_REVERSAL_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R72_2026-12-30.md",
+    "docs/REVIEW_ROUND_R72_2026-12-30.json",
+    "scripts/civilian_2025_half_year_regional_income_scope_rank.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
