@@ -1,0 +1,129 @@
+{
+  "source": "Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69); numerical facts; [R119](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/6cbdd42e7a07f81462617fe6f6251d2324f956d1/docs/CIVILIAN_2015_TO_2023_GROUPED_MATCHED_ROUNDING_TEMPORAL_SENSITIVITY_2026-12-30.md).",
+  "result": [
+    {
+      "from": 2015,
+      "to": 2017,
+      "denominator": 4000000,
+      "cases": [
+        {
+          "mode": "populationMatched",
+          "populationChange": [
+            3634,
+            22740
+          ],
+          "gapChange": [
+            1272,
+            2676
+          ],
+          "vertexTriples": 27000
+        },
+        {
+          "mode": "incomeMatched",
+          "populationChange": [
+            4694,
+            21692
+          ],
+          "gapChange": [
+            -6506,
+            10492
+          ],
+          "vertexTriples": 27000
+        }
+      ]
+    },
+    {
+      "from": 2017,
+      "to": 2019,
+      "denominator": 4000000,
+      "cases": [
+        {
+          "mode": "populationMatched",
+          "populationChange": [
+            -92046,
+            -72798
+          ],
+          "gapChange": [
+            12802,
+            14386
+          ],
+          "vertexTriples": 27000
+        },
+        {
+          "mode": "incomeMatched",
+          "populationChange": [
+            -90966,
+            -73852
+          ],
+          "gapChange": [
+            5034,
+            22148
+          ],
+          "vertexTriples": 27000
+        }
+      ]
+    },
+    {
+      "from": 2019,
+      "to": 2021,
+      "denominator": 4000000,
+      "cases": [
+        {
+          "mode": "populationMatched",
+          "populationChange": [
+            -6240,
+            12852
+          ],
+          "gapChange": [
+            26576,
+            28056
+          ],
+          "vertexTriples": 27000
+        },
+        {
+          "mode": "incomeMatched",
+          "populationChange": [
+            -5318,
+            11970
+          ],
+          "gapChange": [
+            18682,
+            35970
+          ],
+          "vertexTriples": 27000
+        }
+      ]
+    },
+    {
+      "from": 2021,
+      "to": 2023,
+      "denominator": 4000000,
+      "cases": [
+        {
+          "mode": "populationMatched",
+          "populationChange": [
+            -65478,
+            -46230
+          ],
+          "gapChange": [
+            47276,
+            49048
+          ],
+          "vertexTriples": 27000
+        },
+        {
+          "mode": "incomeMatched",
+          "populationChange": [
+            -64580,
+            -47096
+          ],
+          "gapChange": [
+            39420,
+            56904
+          ],
+          "vertexTriples": 27000
+        }
+      ]
+    }
+  ]
+}
