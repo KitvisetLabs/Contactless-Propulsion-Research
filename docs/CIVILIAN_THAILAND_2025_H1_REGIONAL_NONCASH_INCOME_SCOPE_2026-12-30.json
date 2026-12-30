@@ -1,0 +1,79 @@
+{
+  "source": "Thailand NSO 2025 first-half SES [Table1 p24](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=24), [Table2 p25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), official published national/regional household aggregate income and travel categories, historical facts only.",
+  "result": {
+    "rows": [
+      {
+        "region": "national",
+        "income": 28151,
+        "noncash": 3826,
+        "travel": 3404,
+        "allIncome": 0.12091932791019858,
+        "excludingNoncash": 0.13993833504624872,
+        "noncashShare": 0.13590991439025257
+      },
+      {
+        "region": "Bangkok+3",
+        "income": 37405,
+        "noncash": 4479,
+        "travel": 4783,
+        "allIncome": 0.12787060553401952,
+        "excludingNoncash": 0.1452651400109336,
+        "noncashShare": 0.11974334981954284
+      },
+      {
+        "region": "central",
+        "income": 28750,
+        "noncash": 3498,
+        "travel": 3603,
+        "allIncome": 0.1253217391304348,
+        "excludingNoncash": 0.14268176778076985,
+        "noncashShare": 0.1216695652173913
+      },
+      {
+        "region": "north",
+        "income": 22255,
+        "noncash": 3591,
+        "travel": 2325,
+        "allIncome": 0.10447090541451359,
+        "excludingNoncash": 0.12457136733819117,
+        "noncashShare": 0.1613569984273197
+      },
+      {
+        "region": "northeast",
+        "income": 22980,
+        "noncash": 3972,
+        "travel": 2629,
+        "allIncome": 0.11440382941688425,
+        "excludingNoncash": 0.13831018518518517,
+        "noncashShare": 0.17284595300261096
+      },
+      {
+        "region": "south",
+        "income": 28736,
+        "noncash": 3336,
+        "travel": 3555,
+        "allIncome": 0.12371241648106904,
+        "excludingNoncash": 0.13996062992125985,
+        "noncashShare": 0.1160913140311804
+      }
+    ],
+    "rankAll": [
+      "Bangkok+3",
+      "central",
+      "south",
+      "northeast",
+      "north"
+    ],
+    "rankExclude": [
+      "Bangkok+3",
+      "central",
+      "south",
+      "northeast",
+      "north"
+    ],
+    "southNortheastGapPP": {
+      "all": 0.930858706418479,
+      "excludingNoncash": 0.16504447360746743
+    }
+  }
+}
