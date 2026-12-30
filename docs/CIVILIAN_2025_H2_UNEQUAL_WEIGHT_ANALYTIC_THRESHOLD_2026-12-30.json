@@ -1,0 +1,45 @@
+{
+  "source": "Thailand NSO 2025 full-year Household Socio-Economic Survey [key results PDF2](https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260402154814_97144.pdf#page=2), half-year [income PDF12](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=12), [Table2 PDF25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), R75/76 official source values. Original algebra; no redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "scope": "expense",
+        "lambdaDen": 0.5,
+        "threshold": 0.8074364751668301,
+        "exact": [
+          "2396704",
+          "2968288"
+        ],
+        "firstGridAbove": 0.81
+      },
+      {
+        "scope": "consumption",
+        "lambdaDen": 0.5,
+        "threshold": 0.828341518302552,
+        "exact": [
+          "2391084",
+          "2886592"
+        ],
+        "firstGridAbove": 0.83
+      },
+      {
+        "scope": "income",
+        "lambdaDen": 0.5,
+        "threshold": 0.3152248759421288,
+        "exact": [
+          "336930",
+          "1068856"
+        ],
+        "firstGridAbove": 0.32
+      },
+      {
+        "scope": "minusNoncash",
+        "alwaysHigherUnderPositiveMeans": true
+      },
+      {
+        "scope": "work",
+        "alwaysHigherUnderPositiveMeans": true
+      }
+    ]
+  }
+}
