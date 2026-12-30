@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R71",
+  "base": "f05b2dbd3b77e65491e04d311365a519bd45794a",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2023_2025_MATCHED_HALF_YEAR_INCOME_DENOMINATOR_SENSITIVITY_2026-12-30.json",
+    "docs/CIVILIAN_2023_2025_MATCHED_HALF_YEAR_INCOME_DENOMINATOR_SENSITIVITY_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R71_2026-12-30.md",
+    "docs/REVIEW_ROUND_R71_2026-12-30.json",
+    "scripts/civilian_2023_2025_matched_half_year_income_denominator.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

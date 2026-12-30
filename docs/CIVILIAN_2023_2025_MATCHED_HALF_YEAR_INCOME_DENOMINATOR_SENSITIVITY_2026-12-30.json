@@ -1,0 +1,44 @@
+{
+  "source": "Thailand NSO 2023 first-half household survey [income PDF12](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=12), directly read report lines162–169; 2025 first-half [income PDF12](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=12), freshly verified; R69 expense [2023 Table2](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=23) and [2025 Table2](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25). No redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "name": "totalExpense",
+        "den2023": 24362,
+        "den2025": 21984,
+        "share2023": 15.926442820786471,
+        "share2025": 15.483988355167394,
+        "decline": true
+      },
+      {
+        "name": "totalIncome",
+        "den2023": 29502,
+        "den2025": 28151,
+        "share2023": 13.151650735543353,
+        "share2025": 12.091932791019858,
+        "decline": true
+      },
+      {
+        "name": "incomeMinusNoncash",
+        "den2023": 25270,
+        "den2025": 24325,
+        "share2023": 15.354174910961614,
+        "share2025": 13.993833504624872,
+        "decline": true
+      },
+      {
+        "name": "workIncome",
+        "den2023": 20799,
+        "den2025": 19616,
+        "share2023": 18.654743016491178,
+        "share2025": 17.353181076672104,
+        "decline": true
+      }
+    ],
+    "sourceComponentCaveat": {
+      "published2025headline3405": 3405,
+      "derived": 3404,
+      "noncashSubtractionNotOfficialCash": true
+    }
+  }
+}
