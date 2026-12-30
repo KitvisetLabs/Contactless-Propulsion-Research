@@ -1,0 +1,82 @@
+{
+  "source": "Thailand NSO [2021 Household Socio-Economic Survey Table I PDF page67](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), R101 official indexed table; R96 exact heterogeneous solver reused, numerical facts only.",
+  "result": [
+    {
+      "period": "2017FY",
+      "cases": [
+        {
+          "dm": -0.5,
+          "bracket": [
+            0.03715,
+            0.0372
+          ],
+          "lower": {
+            "feasible": false,
+            "reason": "population"
+          },
+          "upper": {
+            "feasible": true,
+            "bounds": [
+              "249474908654932/6688625",
+              "5618913827470906286/150426109875"
+            ]
+          }
+        },
+        {
+          "dm": 0,
+          "bracket": [
+            0.03825,
+            0.0383
+          ],
+          "lower": {
+            "feasible": false,
+            "reason": "population"
+          },
+          "upper": {
+            "feasible": true,
+            "bounds": [
+              "997911895017767/26754500",
+              "1873030548447378968/50142036625"
+            ]
+          }
+        },
+        {
+          "dm": 0.5,
+          "bracket": [
+            0.0393,
+            0.03935
+          ],
+          "lower": {
+            "feasible": false,
+            "reason": "population"
+          },
+          "upper": {
+            "feasible": true,
+            "bounds": [
+              "1995849752310563/53509000",
+              "5619268035970437028/150426109875"
+            ]
+          }
+        }
+      ],
+      "best": {
+        "dm": -0.5,
+        "bracket": [
+          0.03715,
+          0.0372
+        ],
+        "lower": {
+          "feasible": false,
+          "reason": "population"
+        },
+        "upper": {
+          "feasible": true,
+          "bounds": [
+            "249474908654932/6688625",
+            "5618913827470906286/150426109875"
+          ]
+        }
+      }
+    }
+  ]
+}
