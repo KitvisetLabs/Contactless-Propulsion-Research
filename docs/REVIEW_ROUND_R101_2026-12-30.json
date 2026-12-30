@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R101",
+  "base": "1b01556298d5bd28f154265b6b2cd4e6db6e9619",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2017_2019_2021_GROUPED_SHARE_JOINT_POINT_MEAN_2026-12-30.json",
+    "docs/CIVILIAN_2017_2019_2021_GROUPED_SHARE_JOINT_POINT_MEAN_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R101_2026-12-30.md",
+    "docs/REVIEW_ROUND_R101_2026-12-30.json",
+    "scripts/civilian_r101_2017_2021_joint_point_mean.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
