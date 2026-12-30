@@ -243,3 +243,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R47 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R47_2026-12-30.md) and [bounded review](docs/REVIEW_ROUND_R47_2026-12-30.json) — source and adverse controls; review pending.
 
 - [R48 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R48_2026-12-30.md) and [bounded review](docs/REVIEW_ROUND_R48_2026-12-30.json) — source and adverse controls; review pending.
+
+- [R49 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R49_2026-12-30.md) and [bounded review](docs/REVIEW_ROUND_R49_2026-12-30.json) — source and adverse controls; review pending.

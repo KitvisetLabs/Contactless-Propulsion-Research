@@ -1,0 +1,7 @@
+# Civilian historical exact minimum uniform rounding tolerance
+
+Normalize regional counts n_i to weights w_i, introduce z=24,000,000/sum n_i. Count interval and national sum constraints become linear in w,z; impose three uniform absolute displayed-mean tolerances ε and sum weights=1. Floating enumeration of 27,132 candidate bases only locates candidate; exact BigInt determinants yield primal feasible solution and dual multipliers. Verify all 19 inequalities, exact equations Mx=b and Mᵀy=c, negative inequality multipliers for minimization lower bound, exact zero primal-dual gap. Conditional global minimum ε=0.36906777066482316 baht, resolves R48 (.35,.40] bracket. No actual rounding practice, survey weight or individual burden inferred; no engineering. Next source independently published actual weights.
+
+Source: Thailand NSO first-half2025 SES [Table1 p24](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=24), [Table2 p25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), [Table3 p26](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=26), historic official aggregate facts, no redistribution asserted.
+
+[Structured result](CIVILIAN_THAILAND_2025_H1_EXACT_MINIMUM_ROUNDING_TOLERANCE_2026-12-30.json), reproduce `node scripts/civilian_thailand_2025_h1_exact_minimum_tolerance.mjs`; V8 verified, independent review pending.
