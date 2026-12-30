@@ -1,0 +1,7 @@
+# Historical civilian metro — joint debt and debt-incidence holdout
+
+Province debt incidence displayed 32.0%,32.1%,55.5%,37.5%; metro 35.9%. Slice R59 conditional rounded-control box by exact mean debt207985 (R60), holding province debt and incidence exactly displayed. Four exact edge crossings are all vertices of this affine box slice. Incidence predicted range35.83869953–35.87543902%; exact35.9 infeasible under model, but nearest0.1 percentage-point metro rounding interval [35.85,35.95] overlaps. This is an adverse additional holdout: point precision differs from conditional rounding consistency. No claim about actual weights, causality, individual finances, survey sampling error or engineering.
+
+Source: Thailand NSO, 2023 Household Socio-Economic Survey analytical report [Appendix Table6 p146](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/146/), debt prevalence and all-household average debt; R58 [Table2](https://nso.go.th/nsoweb/storage/survey_detail/2024/20240508083032_89794.pdf#page=31), income [p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/), expense [p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/). No redistribution license established.
+
+[Structured result](CIVILIAN_BANGKOK_METRO_2023_JOINT_DEBT_INCIDENCE_HOLDOUT_2026-12-30.json), reproduce `node scripts/civilian_bangkok_metro_2023_joint_debt_incidence.mjs`; V8 independently evaluated, independent review pending.

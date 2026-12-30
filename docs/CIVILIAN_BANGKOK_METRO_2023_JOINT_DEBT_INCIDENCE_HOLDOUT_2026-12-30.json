@@ -1,0 +1,50 @@
+{
+  "source": "Thailand NSO, 2023 Household Socio-Economic Survey analytical report [Appendix Table6 p146](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/146/), debt prevalence and all-household average debt; R58 [Table2](https://nso.go.th/nsoweb/storage/survey_detail/2024/20240508083032_89794.pdf#page=31), income [p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/), expense [p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/). No redistribution license established.",
+  "result": {
+    "exactDebtSliceCrossings": [
+      {
+        "edge": [
+          2,
+          6
+        ],
+        "n": "1533140777426638958702991360",
+        "d": "4277891769321474257370624",
+        "percent": 35.83869953002139
+      },
+      {
+        "edge": [
+          3,
+          7
+        ],
+        "n": "1533775428302988155327732736",
+        "d": "4277891769321474257370624",
+        "percent": 35.85353512920369
+      },
+      {
+        "edge": [
+          0,
+          4
+        ],
+        "n": "1534077802263828446950579200",
+        "d": "4277891769321474257370624",
+        "percent": 35.86060342305369
+      },
+      {
+        "edge": [
+          1,
+          5
+        ],
+        "n": "1534712453140177643575320576",
+        "d": "4277891769321474257370624",
+        "percent": 35.87543902223599
+      }
+    ],
+    "range": [
+      35.83869953002139,
+      35.87543902223599
+    ],
+    "displayedIncidence": 35.9,
+    "displayedExactInfeasible": true,
+    "roundingOverlap": true
+  }
+}
