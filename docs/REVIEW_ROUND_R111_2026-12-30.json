@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R111",
+  "base": "5ec5418529c6b41f73ac56aec9e16fd64b6b5c19",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_OPEN_TOLERANCE_SCALE_SENSITIVITY_2026-12-30.json",
+    "docs/CIVILIAN_2015_TO_2023_OPEN_TOLERANCE_SCALE_SENSITIVITY_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R111_2026-12-30.md",
+    "docs/REVIEW_ROUND_R111_2026-12-30.json",
+    "scripts/civilian_r111_open_scale_sensitivity.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
