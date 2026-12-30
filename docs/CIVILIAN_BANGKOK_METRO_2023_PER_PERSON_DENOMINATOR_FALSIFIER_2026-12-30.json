@@ -1,0 +1,87 @@
+{
+  "source": "Thailand NSO 2023 Household Socio-Economic Survey analytical report [Table3 p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/), per-household and per-person income and household size; [Table6 p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/), per-household and per-person total expenditure. No redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "name": "metro",
+        "incomeSize": [
+          2.368376405004999,
+          2.3685805181033177
+        ],
+        "expenseSize": [
+          2.3747179164662793,
+          2.3749676273632025
+        ],
+        "sameSizeOverlap": false,
+        "eachFitsPublishedTenth": [
+          true,
+          true
+        ]
+      },
+      {
+        "name": "Bangkok",
+        "incomeSize": [
+          2.299968415309961,
+          2.3001579325197414
+        ],
+        "expenseSize": [
+          2.308324225223002,
+          2.308557526180318
+        ],
+        "sameSizeOverlap": false,
+        "eachFitsPublishedTenth": [
+          true,
+          true
+        ]
+      },
+      {
+        "name": "Nonthaburi",
+        "incomeSize": [
+          2.2379705998721735,
+          2.23816770658956
+        ],
+        "expenseSize": [
+          2.2485735816557217,
+          2.248806746815001
+        ],
+        "sameSizeOverlap": false,
+        "eachFitsPublishedTenth": [
+          true,
+          true
+        ]
+      },
+      {
+        "name": "PathumThani",
+        "incomeSize": [
+          2.7823005080466063,
+          2.782530651982111
+        ],
+        "expenseSize": [
+          2.783662581667762,
+          2.7839551517494683
+        ],
+        "sameSizeOverlap": false,
+        "eachFitsPublishedTenth": [
+          true,
+          true
+        ]
+      },
+      {
+        "name": "SamutPrakan",
+        "incomeSize": [
+          2.3957598485129767,
+          2.3960120307452377
+        ],
+        "expenseSize": [
+          2.395839719728487,
+          2.3961371698856917
+        ],
+        "sameSizeOverlap": true,
+        "eachFitsPublishedTenth": [
+          true,
+          true
+        ]
+      }
+    ]
+  }
+}
