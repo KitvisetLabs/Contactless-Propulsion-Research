@@ -1,0 +1,56 @@
+{
+  "source": "Thailand NSO Statistical Yearbook 2025 [Table8.4 pp238–239](https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2025_webPage/File%20SYB/2025/8/T%208.4%202025.pdf#page=1), fresh direct official PDF table lines23–29,104–110,177–180,231–234; compared with R67 official 2024 yearbook historical 2022–23. No redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "name": "national",
+        "nominalDelta": -108,
+        "share2023": 19.611732433002743,
+        "share2024": 20.370702809442598,
+        "shareRises": true,
+        "absoluteIncreases": false
+      },
+      {
+        "name": "metro",
+        "nominalDelta": 68,
+        "share2023": 19.357552342971086,
+        "share2024": 20.617778361344538,
+        "shareRises": true,
+        "absoluteIncreases": true
+      },
+      {
+        "name": "central",
+        "nominalDelta": -251,
+        "share2023": 21.13253501116298,
+        "share2024": 21.49954440925066,
+        "shareRises": true,
+        "absoluteIncreases": false
+      },
+      {
+        "name": "north",
+        "nominalDelta": -41,
+        "share2023": 17.741680291123885,
+        "share2024": 18.723236421005183,
+        "shareRises": true,
+        "absoluteIncreases": false
+      },
+      {
+        "name": "northeast",
+        "nominalDelta": -82,
+        "share2023": 18.681730563289783,
+        "share2024": 19.109316282461158,
+        "shareRises": true,
+        "absoluteIncreases": false
+      },
+      {
+        "name": "south",
+        "nominalDelta": -221,
+        "share2023": 20.590637493014658,
+        "share2024": 21.32157356852863,
+        "shareRises": true,
+        "absoluteIncreases": false
+      }
+    ],
+    "scope": "combined transport and communication"
+  }
+}
