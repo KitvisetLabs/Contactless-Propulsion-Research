@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R76",
+  "base": "85bc51182f244823600641652316a415ef8ad1f2",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2025_CONDITIONAL_H2_UNEQUAL_WEIGHT_COUNTEREXAMPLES_2026-12-30.json",
+    "docs/CIVILIAN_2025_CONDITIONAL_H2_UNEQUAL_WEIGHT_COUNTEREXAMPLES_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R76_2026-12-30.md",
+    "docs/REVIEW_ROUND_R76_2026-12-30.json",
+    "scripts/civilian_2025_conditional_h2_unequal_weights.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
