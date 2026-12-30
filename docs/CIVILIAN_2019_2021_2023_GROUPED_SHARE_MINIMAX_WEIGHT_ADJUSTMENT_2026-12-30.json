@@ -1,0 +1,104 @@
+{
+  "source": "Thailand NSO [2023 Household Socio-Economic Survey Table I PDF p69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), R85 indexed official table transcription reused. Historical numerical data, no full report redistribution.",
+  "result": [
+    {
+      "period": "2019FY",
+      "minAdjustmentPPBracket": [
+        0.0251,
+        0.02515
+      ],
+      "reject": {
+        "period": "2019FY",
+        "feasible": false,
+        "weightedSumBounds": [
+          "3671800589133/194275",
+          "1431468989834135773/75668741500"
+        ],
+        "meanBounds": [
+          9450.007950413074,
+          9458.786821729656
+        ],
+        "target": 9450
+      },
+      "accept": {
+        "period": "2019FY",
+        "feasible": true,
+        "weightedSumBounds": [
+          "7343589700499/388550",
+          "2862938718346526069/151337483000"
+        ],
+        "meanBounds": [
+          9449.993180413076,
+          9458.789262229657
+        ],
+        "target": 9450
+      }
+    },
+    {
+      "period": "2021FY",
+      "minAdjustmentPPBracket": [
+        0.03875,
+        0.0388
+      ],
+      "reject": {
+        "period": "2021FY",
+        "feasible": false,
+        "weightedSumBounds": [
+          "2687853008806/136995",
+          "4754956188531/242180"
+        ],
+        "meanBounds": [
+          9810.04054456732,
+          9816.98775400735
+        ],
+        "target": 9817
+      },
+      "accept": {
+        "period": "2021FY",
+        "feasible": true,
+        "weightedSumBounds": [
+          "67196285327206/3424875",
+          "29718516952349/1513625"
+        ],
+        "meanBounds": [
+          9810.034720567319,
+          9817.00122300735
+        ],
+        "target": 9817
+      }
+    },
+    {
+      "period": "2023FY",
+      "minAdjustmentPPBracket": [
+        0.0108,
+        0.01085
+      ],
+      "reject": {
+        "period": "2023FY",
+        "feasible": false,
+        "weightedSumBounds": [
+          "4959438013939/230350",
+          "72431303946004758/3363070375"
+        ],
+        "meanBounds": [
+          10765.005456780986,
+          10768.627454904918
+        ],
+        "target": 10765
+      },
+      "accept": {
+        "period": "2023FY",
+        "feasible": true,
+        "weightedSumBounds": [
+          "19837721248747/921400",
+          "289725291897027759/13452281500"
+        ],
+        "meanBounds": [
+          10764.988739280985,
+          10768.630283904919
+        ],
+        "target": 10765
+      }
+    }
+  ]
+}
