@@ -1,0 +1,116 @@
+{
+  "source": "Thailand NSO [2023 Household Socio-Economic Survey Table I PDF p69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), R85 official table transcription reused. Historical numerical facts only.",
+  "result": [
+    {
+      "period": "2019FY",
+      "parts": [
+        {
+          "group": 1,
+          "n": "0",
+          "d": "20",
+          "lowerPP": 0
+        },
+        {
+          "group": 2,
+          "n": "0",
+          "d": "20",
+          "lowerPP": 0
+        },
+        {
+          "group": 3,
+          "n": "571",
+          "d": "310860",
+          "lowerPP": 0.0018368397349289068
+        },
+        {
+          "group": 4,
+          "n": "0",
+          "d": "20",
+          "lowerPP": 0
+        },
+        {
+          "group": 5,
+          "n": "0",
+          "d": "20",
+          "lowerPP": 0
+        }
+      ],
+      "maxLowerPP": 0.0018368397349289068,
+      "bindingGroup": 3
+    },
+    {
+      "period": "2021FY",
+      "parts": [
+        {
+          "group": 1,
+          "n": "0",
+          "d": "20",
+          "lowerPP": 0
+        },
+        {
+          "group": 2,
+          "n": "0",
+          "d": "20",
+          "lowerPP": 0
+        },
+        {
+          "group": 3,
+          "n": "0",
+          "d": "20",
+          "lowerPP": 0
+        },
+        {
+          "group": 4,
+          "n": "0",
+          "d": "20",
+          "lowerPP": 0
+        },
+        {
+          "group": 5,
+          "n": "40587",
+          "d": "1095980",
+          "lowerPP": 0.037032610084125624
+        }
+      ],
+      "maxLowerPP": 0.037032610084125624,
+      "bindingGroup": 5
+    },
+    {
+      "period": "2023FY",
+      "parts": [
+        {
+          "group": 1,
+          "n": "0",
+          "d": "20",
+          "lowerPP": 0
+        },
+        {
+          "group": 2,
+          "n": "0",
+          "d": "20",
+          "lowerPP": 0
+        },
+        {
+          "group": 3,
+          "n": "447",
+          "d": "368580",
+          "lowerPP": 0.0012127624938954907
+        },
+        {
+          "group": 4,
+          "n": "403",
+          "d": "546580",
+          "lowerPP": 0.0007373120128800907
+        },
+        {
+          "group": 5,
+          "n": "649",
+          "d": "1181300",
+          "lowerPP": 0.0005493947346144079
+        }
+      ],
+      "maxLowerPP": 0.0012127624938954907,
+      "bindingGroup": 3
+    }
+  ]
+}
