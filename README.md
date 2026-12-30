@@ -231,3 +231,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Owner-directed research scope and open-AI source watch](docs/CROSS_DISCIPLINARY_RESEARCH_DIRECTIONS_2026-12-30.md) · [bounded review](docs/REVIEW_DIRECTION_2026-12-30.json) — direction only, evidence classes separated, review pending.
 
 - [R42 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R42_2026-12-30.md) and [bounded review](docs/REVIEW_ROUND_R42_2026-12-30.json) — source and adverse controls; review pending.
+
+- [R43 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R43_2026-12-30.md) and [bounded review](docs/REVIEW_ROUND_R43_2026-12-30.json) — source and adverse controls; review pending.

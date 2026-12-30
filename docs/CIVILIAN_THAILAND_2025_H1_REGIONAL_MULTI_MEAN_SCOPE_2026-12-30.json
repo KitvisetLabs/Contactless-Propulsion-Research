@@ -1,0 +1,27 @@
+{
+  "source": "Thailand NSO first-half 2025 SES [Table1 p24](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=24), [Table2 p25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), [Table3 p26](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=26), published historical aggregate facts, no redistribution asserted.",
+  "result": {
+    "vertices": 42,
+    "bounds": {
+      "travel": {
+        "lo": 3403.342455550147,
+        "hi": 3405.276205444427,
+        "target": 3404,
+        "covered": true
+      },
+      "income": {
+        "lo": 28143.74202312096,
+        "hi": 28155.574544172727,
+        "target": 28151,
+        "covered": true
+      },
+      "total": {
+        "lo": 21977.828815859262,
+        "hi": 21988.12529758521,
+        "target": 21984,
+        "covered": true
+      }
+    },
+    "scope": "separate envelopes, not joint simultaneous feasibility"
+  }
+}
