@@ -1,0 +1,7 @@
+# Civilian historical regional simultaneous means feasibility
+
+Test whether five inferred regional count intervals and national total interval can jointly reconstruct displayed national travel3404, expenditure21984 and income28151. Multiply weighted mean equalities by total to obtain three homogeneous linear constraints. Enumerate candidate vertices using two active regional bounds or one active regional bound plus national total plane. Numerical enumeration finds zero feasible candidates, despite R43 separate coverage; this is a negative result under exact displayed means and conditional prevalence assumption, not an exact proof of incompatibility or source error. This is a conditional displayed-data reconciliation, not actual official counts or survey weights, and numerical feasibility is not exact rational proof. No engineering. Next exact rational certificate or rounding envelope.
+
+Source: Thailand NSO first-half2025 SES [Table1 p24](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=24), [Table2 p25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), [Table3 p26](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=26), official historical aggregates only.
+
+[Structured result](CIVILIAN_THAILAND_2025_H1_REGIONAL_SIMULTANEOUS_MEAN_FEASIBILITY_2026-12-30.json), reproduce `node scripts/civilian_thailand_2025_h1_simultaneous_mean_feasibility.mjs`; V8 verified, independent review pending.
