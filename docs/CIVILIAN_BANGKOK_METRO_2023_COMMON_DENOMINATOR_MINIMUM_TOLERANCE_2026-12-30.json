@@ -1,0 +1,47 @@
+{
+  "source": "Thailand NSO 2023 Household Socio-Economic Survey analytical report [Table3 p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/) and [Table6 p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/), R65 exact figures. No redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "name": "metro",
+        "minimumUniformBahtTolerance": 14.026373257181254,
+        "numerator": "1419483",
+        "denominator": "101201",
+        "nearestBahtSufficient": false,
+        "pointCross": "-1419483"
+      },
+      {
+        "name": "Bangkok",
+        "minimumUniformBahtTolerance": 19.819095429244786,
+        "numerator": "2068737",
+        "denominator": "104381",
+        "nearestBahtSufficient": false,
+        "pointCross": "-2068737"
+      },
+      {
+        "name": "Nonthaburi",
+        "minimumUniformBahtTolerance": 24.691059222620584,
+        "numerator": "2431057",
+        "denominator": "98459",
+        "nearestBahtSufficient": false,
+        "pointCross": "-2431057"
+      },
+      {
+        "name": "PathumThani",
+        "minimumUniformBahtTolerance": 2.6655985598559857,
+        "numerator": "296148",
+        "denominator": "111100",
+        "nearestBahtSufficient": false,
+        "pointCross": "-296148"
+      },
+      {
+        "name": "SamutPrakan",
+        "minimumUniformBahtTolerance": 0.18649483438065823,
+        "numerator": "15759",
+        "denominator": "84501",
+        "nearestBahtSufficient": true,
+        "pointCross": "-15759"
+      }
+    ]
+  }
+}
