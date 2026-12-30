@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-30",
+  "status": "DIRECTION_ONLY_REVIEW_PENDING",
+  "base": "d56cf915c593a923d22cf065b87fa2ac8406b1cd",
+  "reviewPR": "https://github.com/KitvisetLabs/Contactless-Propulsion-Research/pull/5",
+  "domains": [
+    {
+      "domain": "Pure mathematics",
+      "scope": "I-005/007 exact aggregate denominator and interval methods, null/adverse controls"
+    },
+    {
+      "domain": "Physics / chemistry / biology",
+      "scope": "Review only published civilian service-level environmental, health and lifecycle evidence; no mechanisms, design, diagnostics, technical tests or hazardous implementation"
+    },
+    {
+      "domain": "Society / economics / money",
+      "scope": "I-005 national/regional household affordability, access, public service statistics, distinguish observed from synthetic and forecast"
+    },
+    {
+      "domain": "Psychology",
+      "scope": "Research public aggregate access and stated preferences; no individual profiling, persuasion targeting or clinical claims"
+    },
+    {
+      "domain": "Ancient scriptures / occult",
+      "scope": "Historical belief/interpretation, Abhidhamma conditional decomposition and non-harm; no control of persons, supernatural efficacy or vehicle mechanism"
+    }
+  ],
+  "aiWatch": [
+    {
+      "creator": "NVIDIA",
+      "artifact": "Megatron Core",
+      "version": "core_v0.21.0",
+      "source": "https://github.com/NVIDIA/Megatron-LM/releases/tag/core_v0.21.0",
+      "date": "2026-12-17",
+      "license": "GitHub NOASSERTION; file-specific terms, inspected LICENSE at c9d54107881150a216deb1bdf54d0f3e1686aa56",
+      "licenseURL": "https://github.com/NVIDIA/Megatron-LM/blob/c9d54107881150a216deb1bdf54d0f3e1686aa56/LICENSE",
+      "status": "reference only; no download/training"
+    },
+    {
+      "creator": "Qwen Team, Alibaba Group",
+      "artifact": "Qwen4-35B-A3B",
+      "version": "2026-12-04 release; MTP 2026-12-07 update per card",
+      "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "license": "Apache-2.0 model repository",
+      "licenseURL": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE",
+      "documentationPin": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/README.md",
+      "status": "model revision/hash unresolved, no deployment"
+    },
+    {
+      "creator": "DeepSeek-AI",
+      "artifact": "DeepSeek-V4.1-Flash-1214",
+      "version": "1214 release",
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "license": "MIT repository and weights per model card",
+      "licenseURL": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/main/LICENSE",
+      "status": "model revision/hash unresolved, no deployment"
+    },
+    {
+      "creator": "Wan Team, Alibaba",
+      "artifact": "Wan2.2",
+      "version": "1ea34ff48f87168174e12956e200b1d908b1c5ff source commit",
+      "source": "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md",
+      "license": "Apache-2.0 source/model per repository metadata and model notice; exact checkpoint license verify",
+      "licenseURL": "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt",
+      "status": "illustration only, no synthetic evidence"
+    }
+  ],
+  "guardrails": [
+    "separate doctrine/history/interpretation from empirical and mathematical claims",
+    "no weapon or hazardous engineering, technical vehicle design or testing",
+    "no claims supernatural control or personal profiling",
+    "no model execution or redistribution undertaken",
+    "source revision and rights verified before use"
+  ],
+  "handoff": {
+    "evidenceClass": "research direction only",
+    "next": [
+      "joint national count constraint",
+      "official NSO/OTP aggregate",
+      "I-001–004/I-006 no evidence"
+    ],
+    "review": "open PR, no merge"
+  }
+}
