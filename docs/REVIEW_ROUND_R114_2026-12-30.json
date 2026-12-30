@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R114",
+  "base": "f8b525f6b5457fdb34d660eb42f456527acd805d",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_RELATIVE_CAP_LEAVE_ONE_YEAR_OUT_2026-12-30.json",
+    "docs/CIVILIAN_2015_TO_2023_RELATIVE_CAP_LEAVE_ONE_YEAR_OUT_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R114_2026-12-30.md",
+    "docs/REVIEW_ROUND_R114_2026-12-30.json",
+    "scripts/civilian_r114_leave_one_year_out.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
