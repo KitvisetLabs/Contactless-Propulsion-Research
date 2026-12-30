@@ -1,0 +1,41 @@
+{
+  "source": "Thailand NSO [2023 Household Socio-Economic Survey Table I PDF p69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), R85 official table transcription reused. Historical numeric facts only.",
+  "result": [
+    {
+      "period": "2019FY",
+      "pointMean": 9457.313,
+      "target": 9450,
+      "pointGap": 7.313000000000102,
+      "fullRoundingMeanOnlyLowerPP": {
+        "n": "6313",
+        "d": "295400",
+        "value": 0.021371022342586324
+      },
+      "pointPopulationImpossible": true
+    },
+    {
+      "period": "2021FY",
+      "pointMean": 9806.188,
+      "target": 9817,
+      "pointGap": -10.811999999999898,
+      "fullRoundingMeanOnlyLowerPP": {
+        "n": "9812",
+        "d": "310170",
+        "value": 0.03163426508043976
+      },
+      "pointPopulationImpossible": true
+    },
+    {
+      "period": "2023FY",
+      "pointMean": 10768.52,
+      "target": 10765,
+      "pointGap": 3.5200000000004366,
+      "fullRoundingMeanOnlyLowerPP": {
+        "n": "2520",
+        "d": "334350",
+        "value": 0.007537012113055182
+      },
+      "pointPopulationImpossible": true
+    }
+  ]
+}
