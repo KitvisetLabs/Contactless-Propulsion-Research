@@ -1,0 +1,32 @@
+{
+  "source": "Thailand NSO [2021 Household Socio-Economic Survey Table I PDF page67](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), official R101 transcription; R103 exact global conditional optimum.",
+  "result": [
+    {
+      "period": "2017FY",
+      "strict": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "feasible": true,
+      "alpha": "555939812880277/912781554431184",
+      "populationUnits": [
+        "229921402680993683/456390777215592",
+        "133686170877211801/304260518143728",
+        "485500847114778649/1217042072574912",
+        "1255600139969503769/3651126217724736",
+        "15924228918904739/50710086357288"
+      ],
+      "populationPercent": [
+        25.189093881752825,
+        21.96903030547994,
+        19.945935233265935,
+        17.1946964456347,
+        15.7012441338666
+      ],
+      "maxAdjustmentPP": 0.045935233265936404
+    }
+  ]
+}
