@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R46",
+  "base": "1c0c3a67c706f6787779d0a46acb297d17b5e6e4",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R46_2026-12-30.md",
+    "docs/CIVILIAN_THAILAND_2025_H1_JOINT_MEAN_ROUNDING_WITNESS_2026-12-30.json",
+    "docs/CIVILIAN_THAILAND_2025_H1_JOINT_MEAN_ROUNDING_WITNESS_2026-12-30.md",
+    "docs/REVIEW_ROUND_R46_2026-12-30.json",
+    "scripts/civilian_thailand_2025_h1_joint_rounding_witness.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
