@@ -1,0 +1,80 @@
+{
+  "source": "Thailand NSO 2023 first-half Household Socio-Economic Survey [Table2 PDF23](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=23), prior direct official rows; 2025 first-half [Table2 PDF25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), freshly found direct official rows. 2026 yearbook index lists 2024–25 regional table but direct table inaccessible this round. No redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "name": "national",
+        "broad2023": 3880,
+        "broad2025": 3404,
+        "delta": -476,
+        "share2023": 15.926442820786471,
+        "share2025": 15.483988355167394,
+        "shareIncreases": false,
+        "vehicleDelta": -367,
+        "travelDelta": -109,
+        "communicationDelta": -58
+      },
+      {
+        "name": "metro",
+        "broad2023": 5157,
+        "broad2025": 4783,
+        "delta": -374,
+        "share2023": 15.750893375278702,
+        "share2025": 15.691227609736893,
+        "shareIncreases": false,
+        "vehicleDelta": -314,
+        "travelDelta": -60,
+        "communicationDelta": -48
+      },
+      {
+        "name": "central",
+        "broad2023": 4334,
+        "broad2025": 3603,
+        "delta": -731,
+        "share2023": 17.077110997281217,
+        "share2025": 16.164924402171476,
+        "shareIncreases": false,
+        "vehicleDelta": -467,
+        "travelDelta": -264,
+        "communicationDelta": -117
+      },
+      {
+        "name": "north",
+        "broad2023": 2697,
+        "broad2025": 2325,
+        "delta": -372,
+        "share2023": 13.87274317164755,
+        "share2025": 13.486078886310905,
+        "shareIncreases": false,
+        "vehicleDelta": -286,
+        "travelDelta": -86,
+        "communicationDelta": -35
+      },
+      {
+        "name": "northeast",
+        "broad2023": 2934,
+        "broad2025": 2629,
+        "delta": -305,
+        "share2023": 15.4567484985776,
+        "share2025": 14.864864864864865,
+        "shareIncreases": false,
+        "vehicleDelta": -350,
+        "travelDelta": 45,
+        "communicationDelta": 2
+      },
+      {
+        "name": "south",
+        "broad2023": 4094,
+        "broad2025": 3555,
+        "delta": -539,
+        "share2023": 17.046258899945872,
+        "share2025": 16.713681241184766,
+        "shareIncreases": false,
+        "vehicleDelta": -409,
+        "travelDelta": -130,
+        "communicationDelta": -82
+      }
+    ],
+    "period": "January–June 2023 vs 2025"
+  }
+}
