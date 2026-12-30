@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R53",
+  "base": "b63443457c201454bc96e72595d593528b013908",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_BANGKOK_2023_CLASS_MINIMUM_MEAN_ROUNDING_TOLERANCE_2026-12-30.json",
+    "docs/CIVILIAN_BANGKOK_2023_CLASS_MINIMUM_MEAN_ROUNDING_TOLERANCE_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R53_2026-12-30.md",
+    "docs/REVIEW_ROUND_R53_2026-12-30.json",
+    "scripts/civilian_bangkok_2023_class_minimum_rounding_tolerance.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
