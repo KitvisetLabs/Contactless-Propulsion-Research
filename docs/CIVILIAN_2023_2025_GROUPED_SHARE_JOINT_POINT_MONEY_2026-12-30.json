@@ -1,0 +1,39 @@
+{
+  "source": "Thailand National Statistical Office, household socio-economic survey [2023 H1 PDF p28](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=28), [2025 H1 PDF p30](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=30) (also 2023 FY). Historical aggregate numerical facts, not full report redistribution; reuse from R81 exact source transcription, fresh source visual review pending.",
+  "result": [
+    {
+      "period": "2023H1",
+      "feasible": false,
+      "reason": "empty individual interval",
+      "empty": [
+        1
+      ]
+    },
+    {
+      "period": "2023FY",
+      "feasible": true,
+      "weightedSumBounds": [
+        "5853083149744379/272117062",
+        "579569776765722/26904563"
+      ],
+      "meanBounds": [
+        10754.715464597326,
+        10770.845390904919
+      ],
+      "target": 10765
+    },
+    {
+      "period": "2025H1",
+      "feasible": true,
+      "weightedSumBounds": [
+        "10673844426/475",
+        "6628649296702/294525"
+      ],
+      "meanBounds": [
+        11235.625711578947,
+        11253.118235637043
+      ],
+      "target": 11246
+    }
+  ]
+}
