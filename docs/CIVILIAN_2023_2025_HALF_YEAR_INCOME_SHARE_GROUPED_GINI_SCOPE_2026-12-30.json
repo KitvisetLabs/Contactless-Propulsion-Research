@@ -1,0 +1,74 @@
+{
+  "source": "Thailand NSO 2023 H1 Household Socio-Economic Survey [income shares PDF18](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=18); 2025 H1 [income shares PDF18](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=18), [Table7 PDF30](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=30), all fresh official sources. Original arithmetic, no redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "period": "2023H1",
+        "sharesTenths": [
+          86,
+          128,
+          169,
+          217,
+          400
+        ],
+        "cumulativeTenths": [
+          0,
+          86,
+          214,
+          383,
+          600,
+          1000
+        ],
+        "groupedEqualHouseholdGini": 0.2868,
+        "exactNumerator": 1434,
+        "denominator": 5000,
+        "topBottomRatio": 4.651162790697675
+      },
+      {
+        "period": "2023FY",
+        "sharesTenths": [
+          87,
+          129,
+          170,
+          214,
+          400
+        ],
+        "cumulativeTenths": [
+          0,
+          87,
+          216,
+          386,
+          600,
+          1000
+        ],
+        "groupedEqualHouseholdGini": 0.2844,
+        "exactNumerator": 1422,
+        "denominator": 5000,
+        "topBottomRatio": 4.597701149425287
+      },
+      {
+        "period": "2025H1",
+        "sharesTenths": [
+          99,
+          135,
+          171,
+          209,
+          386
+        ],
+        "cumulativeTenths": [
+          0,
+          99,
+          234,
+          405,
+          614,
+          1000
+        ],
+        "groupedEqualHouseholdGini": 0.2592,
+        "exactNumerator": 1296,
+        "denominator": 5000,
+        "topBottomRatio": 3.898989898989899
+      }
+    ],
+    "scope": "equal household group width, not population-weighted Gini or microdata"
+  }
+}

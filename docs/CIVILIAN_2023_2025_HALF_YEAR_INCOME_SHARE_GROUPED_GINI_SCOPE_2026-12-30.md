@@ -1,0 +1,7 @@
+# Historical civilian socioeconomic income shares — grouped Gini scope
+
+Matched H1 regular-income share groups 2023 [8.6,12.8,16.9,21.7,40.0] vs 2025 [9.9,13.5,17.1,20.9,38.6] percent. Equal household-group width grouped trapezoid Gini from rounded shares .2868→.2592, close but not equal displayed official .286→.260. Lower four cumulative shares all higher; top/bottom ratio4.6512→3.8990. Separate full-year2023 shares [8.7,12.9,17.0,21.4,40.0] give .2844, not substitute for H1. Table7 population shares unequal, so no population-weighted Gini or microdata inference from equal-width construction. No inference of transport burden by income group, inflation or causality. Historical civilian socioeconomic statistics only.
+
+Source: Thailand NSO 2023 H1 Household Socio-Economic Survey [income shares PDF18](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=18); 2025 H1 [income shares PDF18](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=18), [Table7 PDF30](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=30), all fresh official sources. Original arithmetic, no redistribution license established.
+
+[Structured result](CIVILIAN_2023_2025_HALF_YEAR_INCOME_SHARE_GROUPED_GINI_SCOPE_2026-12-30.json), reproduce `node scripts/civilian_2023_2025_half_year_grouped_gini_scope.mjs`; V8 independently evaluated, independent review pending.
