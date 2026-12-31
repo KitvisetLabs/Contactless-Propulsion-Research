@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R141",
+  "base": "cf85e2d1d5ecfc036055dc523e562cabcd63a694",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_2017_THRESHOLD_CHORD_COMPARISON_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_THRESHOLD_CHORD_COMPARISON_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R141_2026-12-31.md",
+    "docs/REVIEW_ROUND_R141_2026-12-31.json",
+    "scripts/civilian_r141_chord.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}
