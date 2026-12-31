@@ -1,0 +1,65 @@
+{
+  "witnesses": [
+    {
+      "z": 5,
+      "intercept": [
+        -1838592,
+        325632
+      ],
+      "slope": [
+        173568,
+        178688
+      ]
+    },
+    {
+      "z": 11,
+      "intercept": [
+        -1833984,
+        330240
+      ],
+      "slope": [
+        168448,
+        173568
+      ]
+    }
+  ],
+  "deltaIntercept": [
+    4608,
+    4608
+  ],
+  "deltaSlope": [
+    -5120,
+    -5120
+  ],
+  "equalAt": [
+    9,
+    10
+  ],
+  "checks": [
+    {
+      "t": [
+        89999,
+        100000
+      ],
+      "deltaNumerator": 5120,
+      "largerThreshold": 5
+    },
+    {
+      "t": [
+        90000,
+        100000
+      ],
+      "deltaNumerator": 0,
+      "largerThreshold": "tie"
+    },
+    {
+      "t": [
+        90001,
+        100000
+      ],
+      "deltaNumerator": -5120,
+      "largerThreshold": 11
+    }
+  ],
+  "actualResidual": null
+}
