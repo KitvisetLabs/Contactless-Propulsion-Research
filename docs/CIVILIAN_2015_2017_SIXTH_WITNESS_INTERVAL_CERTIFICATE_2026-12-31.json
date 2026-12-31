@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "id": 15,
+      "klo": 9825,
+      "khi": 9850,
+      "checked": 810000,
+      "negative": 0,
+      "interiorCheck": 0,
+      "endpointEquality": 1,
+      "identical": 1,
+      "firstFailure": null
+    },
+    {
+      "id": 15,
+      "klo": 9850,
+      "khi": 9900,
+      "checked": 810000,
+      "negative": 0,
+      "interiorCheck": 0,
+      "endpointEquality": 1,
+      "identical": 1,
+      "firstFailure": null
+    }
+  ],
+  "refs": [
+    {
+      "id": 15,
+      "klo": 9825,
+      "khi": 9850,
+      "A": -1701376,
+      "B": 462848,
+      "dA": 35840,
+      "dB": 36864
+    },
+    {
+      "id": 15,
+      "klo": 9850,
+      "khi": 9900,
+      "A": -1701376,
+      "B": 462848,
+      "dA": 35840,
+      "dB": 36864
+    }
+  ],
+  "globalBMin": 325632,
+  "intervalDenominator": 10000,
+  "actualResidual": null
+}
