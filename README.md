@@ -387,3 +387,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R119 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R119_2026-12-30.md) and [bounded review](docs/REVIEW_ROUND_R119_2026-12-30.json) — source and adverse controls; review pending.
 
 - [R120 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R120_2026-12-30.md) and [bounded review](docs/REVIEW_ROUND_R120_2026-12-30.json) — source and adverse controls; review pending.
+
+- [R121 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R121_2026-12-31.md) and [bounded review](docs/REVIEW_ROUND_R121_2026-12-31.json) — historical aggregate socioeconomic rounding sensitivity; review pending.

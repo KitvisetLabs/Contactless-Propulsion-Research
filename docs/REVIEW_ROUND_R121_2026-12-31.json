@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R121",
+  "base": "fc4c60dafd2a69b4d5fcda588333cf7ffd7e97dd",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_GROUPED_HALF_MATCHED_ROUNDING_2026-12-31.json",
+    "docs/CIVILIAN_2015_TO_2023_GROUPED_HALF_MATCHED_ROUNDING_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R121_2026-12-31.md",
+    "docs/REVIEW_ROUND_R121_2026-12-31.json",
+    "scripts/civilian_r121_half_matched.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

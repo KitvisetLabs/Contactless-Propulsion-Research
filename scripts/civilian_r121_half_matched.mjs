@@ -1,0 +1,11 @@
+const rows=[[2015,[252,218,200,173,157],[70,116,160,208,446]],[2017,[252,220,199,172,157],[71,114,158,207,450]],[2019,[253,220,200,171,156],[77,120,165,211,427]],[2021,[257,222,197,173,151],[80,123,161,213,423]],[2023,[264,223,198,169,146],[87,129,170,214,400]]];
+function vertices(){let out=[];for(let i=0;i<243;i++){let z=i,v=[];for(let j=0;j<5;j++){v.push(z%3-1);z=Math.floor(z/3)}if(v.reduce((a,b)=>a+b,0)===0&&v.filter(x=>x===0).length===1)out.push(v)}if(out.length!==30)throw Error("vertices");return out}
+const ds=vertices(),D=16000000;
+function N(p,y){let c=0,A=0;for(let i=0;i<5;i++){A+=p[i]*(2*c+y[i]);c+=y[i]}return D-A}
+const eq=[800,800,800,800,800];
+function bounds(a){return [Math.min(...a),Math.max(...a)]}
+function score(p,y){return [N(p,y),N(p,y)-N(eq,y)]}
+function model(old,newr,mode,k){let lo=[Infinity,Infinity],hi=[-Infinity,-Infinity];for(let x of ds)for(let w of ds){let a=ds.map(z=>{let P=old[1].map((v,j)=>4*v+2*(mode==="population"?x[j]:z[j])),Y=old[2].map((v,j)=>4*v+2*(mode==="income"?x[j]:z[j]));return score(P,Y)}),b=ds.map(z=>{let P=newr[1].map((v,j)=>4*v+(mode==="population"?k*x[j]+(2-k)*w[j]:2*z[j])),Y=newr[2].map((v,j)=>4*v+(mode==="income"?k*x[j]+(2-k)*w[j]:2*z[j]));return score(P,Y)});for(let i=0;i<2;i++){let [A,B]=bounds(a.map(v=>v[i])),[C,E]=bounds(b.map(v=>v[i]));lo[i]=Math.min(lo[i],C-B);hi[i]=Math.max(hi[i],E-A)}}return {mode,sharedFraction:k/2,populationChange:[lo[0],hi[0]],gapChange:[lo[1],hi[1]],denominator:D,vertexQuadruplesImplicit:810000}}
+const result=rows.slice(1).map((r,i)=>({from:rows[i][0],to:r[0],cases:["population","income"].flatMap(mode=>[0,1,2].map(k=>model(rows[i],r,mode,k)))}));
+for(const r of result)for(const mode of ["population","income"]){let a=r.cases.filter(x=>x.mode===mode);for(const prop of ["populationChange","gapChange"])if(a[0][prop][0]>a[1][prop][0]||a[1][prop][0]>a[2][prop][0]||a[0][prop][1]<a[1][prop][1]||a[1][prop][1]<a[2][prop][1])throw Error("nested sensitivity")}
+if(typeof console!=="undefined")console.log(JSON.stringify(result));
