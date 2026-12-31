@@ -1,0 +1,291 @@
+{
+  "refs": [
+    {
+      "z": 5,
+      "intercept": [
+        -1838592,
+        325632
+      ],
+      "slope": [
+        173568,
+        178688
+      ],
+      "sample": [
+        1,
+        2
+      ],
+      "checks": 810000,
+      "negative": 0,
+      "ties": 1
+    },
+    {
+      "z": 11,
+      "intercept": [
+        -1833984,
+        330240
+      ],
+      "slope": [
+        168448,
+        173568
+      ],
+      "sample": [
+        93,
+        100
+      ],
+      "checks": 810000,
+      "negative": 0,
+      "ties": 1
+    },
+    {
+      "z": 9,
+      "intercept": [
+        -1824512,
+        339712
+      ],
+      "slope": [
+        158976,
+        163584
+      ],
+      "sample": [
+        97,
+        100
+      ],
+      "checks": 810000,
+      "negative": 0,
+      "ties": 1
+    },
+    {
+      "z": 7,
+      "intercept": [
+        -1778688,
+        385536
+      ],
+      "slope": [
+        113152,
+        116224
+      ],
+      "sample": [
+        977,
+        1000
+      ],
+      "checks": 810000,
+      "negative": 0,
+      "ties": 1
+    },
+    {
+      "z": 6,
+      "intercept": [
+        -1742336,
+        421888
+      ],
+      "slope": [
+        76800,
+        78848
+      ],
+      "sample": [
+        98,
+        100
+      ],
+      "checks": 810000,
+      "negative": 0,
+      "ties": 1
+    },
+    {
+      "z": 15,
+      "intercept": [
+        -1701376,
+        462848
+      ],
+      "slope": [
+        35840,
+        36864
+      ],
+      "sample": [
+        99,
+        100
+      ],
+      "checks": 810000,
+      "negative": 0,
+      "ties": 1
+    },
+    {
+      "z": 24,
+      "intercept": [
+        -1665024,
+        499200
+      ],
+      "slope": [
+        0,
+        0
+      ],
+      "sample": [
+        999,
+        1000
+      ],
+      "checks": 810000,
+      "negative": 0,
+      "ties": 1
+    }
+  ],
+  "cuts": [
+    {
+      "exact": [
+        9,
+        10
+      ],
+      "coeff": [
+        "9972744192",
+        "-11057233920",
+        "-26214400"
+      ]
+    },
+    {
+      "bracket": [
+        959994717,
+        959994718
+      ],
+      "coeff": [
+        "20499529728",
+        "-21390032896",
+        "37748736"
+      ]
+    },
+    {
+      "bracket": [
+        974844869,
+        974844870
+      ],
+      "coeff": [
+        "99173400576",
+        "-101764694016",
+        "33030144"
+      ]
+    },
+    {
+      "bracket": [
+        978780677,
+        978780678
+      ],
+      "coeff": [
+        "78673870848",
+        "-80383574016",
+        "4194304"
+      ]
+    },
+    {
+      "bracket": [
+        981124829,
+        981124830
+      ],
+      "coeff": [
+        "88646615040",
+        "-90346881024",
+        "-5242880"
+      ]
+    },
+    {
+      "exact": [
+        100039,
+        100798
+      ],
+      "coeff": [
+        "78673870848",
+        "-79270772736",
+        "0"
+      ]
+    }
+  ],
+  "sourcePins": [
+    {
+      "round": 160,
+      "ref": "e5b1122798d665c5c6035836e7767be99b915051",
+      "path": "docs/CIVILIAN_2015_2017_ACTIVE_WITNESS_RATIONAL_EQUALITY_2026-12-31.json",
+      "sha": "fceca0c8698a1820b88d7e9432e5dc71e82172bb"
+    },
+    {
+      "round": 161,
+      "ref": "13ff006c67c653313c6f271d06862819b97c9837",
+      "path": "docs/CIVILIAN_2015_2017_ALL_WITNESS_INTERVAL_CERTIFICATE_2026-12-31.json",
+      "sha": "7499248c8f196ea0d5ccb8cc8635929c884eeb1b"
+    },
+    {
+      "round": 162,
+      "ref": "ef92b3e5d2373be86c6b8667668282f4be2263de",
+      "path": "docs/CIVILIAN_2015_2017_SECOND_WITNESS_BOUNDED_INTERVAL_2026-12-31.json",
+      "sha": "8308a76748d1a7d1c6a296d1cfa10728ad4b1682"
+    },
+    {
+      "round": 163,
+      "ref": "b0f842d478edc65f3a7b96b2fe65df4847876d35",
+      "path": "docs/CIVILIAN_2015_2017_SECOND_WITNESS_INTERVAL_REFINEMENT_2026-12-31.json",
+      "sha": "aeb741ba33e558b90383b99e1ec0b483a75c5c6d"
+    },
+    {
+      "round": 164,
+      "ref": "51c00e759731ff141e938b3766c71b3285ce5b90",
+      "path": "docs/CIVILIAN_2015_2017_SECOND_WITNESS_ROOT_ISOLATION_2026-12-31.json",
+      "sha": "4c89b69c2ee34bd447e55e4127d71ba2683e5d56"
+    },
+    {
+      "round": 166,
+      "ref": "798ec6c00e8b9e61c993fa02b928b27d63e53e0f",
+      "path": "docs/CIVILIAN_2015_2017_THIRD_WITNESS_INTERVAL_REFINEMENT_2026-12-31.json",
+      "sha": "22a3d10c7af8fee2634a36638b70757b8a84a5e1"
+    },
+    {
+      "round": 167,
+      "ref": "9168e13a826ffcc5d65bd1406ab372da551eed64",
+      "path": "docs/CIVILIAN_2015_2017_THIRD_WITNESS_ROOT_ISOLATION_2026-12-31.json",
+      "sha": "7c5ad618f105b1915e665a77903347dd8e682695"
+    },
+    {
+      "round": 168,
+      "ref": "d31dde81f2f98bf663eba79c03f1ea058da6f6a4",
+      "path": "docs/CIVILIAN_2015_2017_FOURTH_WITNESS_INTERVAL_AUDIT_2026-12-31.json",
+      "sha": "8678510905026f444f29e1dd3b76bd43192d7a97"
+    },
+    {
+      "round": 169,
+      "ref": "7cefff330299b25dca9a54fea18dcb600f29255f",
+      "path": "docs/CIVILIAN_2015_2017_FOURTH_WITNESS_ROOT_ISOLATION_2026-12-31.json",
+      "sha": "06638eddd2acd064b6b5c6e492e3fb2ba72a9149"
+    },
+    {
+      "round": 171,
+      "ref": "b43ab6feb00bf36deaeb12a7119707d773ffd6e8",
+      "path": "docs/CIVILIAN_2015_2017_FIFTH_WITNESS_INTERVAL_REFINEMENT_2026-12-31.json",
+      "sha": "4164bee7c1d00e1724e4ad4c5b4c64116f2ffbf8"
+    },
+    {
+      "round": 172,
+      "ref": "9d543a0d02dc5e2bf886068712a58662691000f0",
+      "path": "docs/CIVILIAN_2015_2017_FIFTH_WITNESS_ROOT_ISOLATION_2026-12-31.json",
+      "sha": "c23d62177b18645a2dc383ec520006acaf4153f8"
+    },
+    {
+      "round": 173,
+      "ref": "800fa22791899f23d6ede67e084bb07d68f32f02",
+      "path": "docs/CIVILIAN_2015_2017_SIXTH_WITNESS_INTERVAL_CERTIFICATE_2026-12-31.json",
+      "sha": "81eabb6284ab35ba2abd7bc2e26e41e081f17f05"
+    },
+    {
+      "round": 175,
+      "ref": "5cd5402de86d0b9f3a54f048d37da92ccdd06187",
+      "path": "docs/CIVILIAN_2015_2017_SIXTH_WITNESS_FINAL_INTERVAL_REFINEMENT_2026-12-31.json",
+      "sha": "740a82788059b9c090ce8f2a38bbad97669867dd"
+    },
+    {
+      "round": 176,
+      "ref": "180d10c1ac262cadbdf7f7b76c1029eb225726f8",
+      "path": "docs/CIVILIAN_2015_2017_SIXTH_WITNESS_RATIONAL_ROOT_2026-12-31.json",
+      "sha": "5024271fce0f60b82543e25ab2a15d2f061c9a86"
+    },
+    {
+      "round": 177,
+      "ref": "13401034bf3124ece1ff3c09970e97ae5c1b3207",
+      "path": "docs/CIVILIAN_2015_2017_SEVENTH_WITNESS_FINAL_CERTIFICATE_2026-12-31.json",
+      "sha": "c8acfb03d57d73c15514d11a8b60042aab595b35"
+    }
+  ],
+  "actualResidual": null
+}
