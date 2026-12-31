@@ -1,0 +1,17 @@
+{
+  "sourcePin": {
+    "ref": "c6d385907dc6fe1242b0a9f88dca327add5d585b",
+    "path": "docs/CIVILIAN_2015_2017_GLOBAL_PIECEWISE_THRESHOLD_LEDGER_2026-12-31.json",
+    "sha": "42888280589b17830753712c66d3a684b47640c9"
+  },
+  "N": "1600",
+  "denominator": "3200000000000000",
+  "lowerNumerator": "2912454761628",
+  "upperNumerator": "2912461646912",
+  "gapWidthNumerator": "6885284",
+  "priorWidthRatio": [
+    "11016454400000000000000",
+    "22216512000000000000000"
+  ],
+  "actualResidual": null
+}
