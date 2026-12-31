@@ -1,0 +1,9 @@
+# Historical civilian aggregate global threshold continuity and monotonicity
+
+R178 verified seven affine active witness pairs. Threshold T(t)=−A(t)/(B(t)−A(t)). Derivative numerator A0·b−a·B0 (A=A0+at,B=B0+bt) constant with positive denominator squared. First six numerators negative exactly: −385053622272,−373949202432,−352467025920,−250350403584,−169780707328,−79307997184. Last z24 zero (plateau). All B−A endpoint denominators positive across[0,1]. Adjacent exact equality polynomial roots rechecked from pinned ledger; denominators nonzero imply continuity at each of six switches. Combined with previous exhaustive interval certificates, threshold is continuous, strictly decreasing before last switch100039/100798, constant1084/1409 thereafter. Historical synthetic aggregate model only, not actual observed covariance or engineering.
+
+สรุปไทย: สมการเกณฑ์ทั้งเจ็ดช่วงต่อเนื่องที่จุดเปลี่ยน หกช่วงแรกลดลงอย่างเคร่งครัด ช่วงสุดท้ายคงที่ 1084/1409 จากอนุพันธ์ที่ตรวจแบบจำนวนเต็ม ไม่ใช่ข้อมูลความสัมพันธ์จริง.
+
+Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69); historical numeric facts only, source not reopened, no raw table redistribution. [R178 exact ledger](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/c6d385907dc6fe1242b0a9f88dca327add5d585b/docs/CIVILIAN_2015_2017_GLOBAL_PIECEWISE_THRESHOLD_LEDGER_2026-12-31.json), exact blob 42888280589b17830753712c66d3a684b47640c9. Next derivative jump signs at six transitions using exact rational intervals.
+
+[Result](./CIVILIAN_2015_2017_GLOBAL_THRESHOLD_CONTINUITY_MONOTONICITY_2026-12-31.json), `node scripts/civilian_r179_threshold_monotonicity.mjs`; V8 checked. Review pending.
