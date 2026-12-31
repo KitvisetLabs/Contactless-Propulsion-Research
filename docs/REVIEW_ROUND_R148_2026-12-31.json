@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R148",
+  "base": "ab365092e57cdf1832464c1510f934c624479844",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_FIFTEEN_SIXTEENTHS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_FIFTEEN_SIXTEENTHS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R148_2026-12-31.md",
+    "docs/REVIEW_ROUND_R148_2026-12-31.json",
+    "scripts/civilian_r148_fifteen_sixteenths_threshold.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}
