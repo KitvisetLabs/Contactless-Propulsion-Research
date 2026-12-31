@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R127",
+  "base": "2626e79a175af508e3a9d7b96bbf3dc3625f2ea2",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_INTERMEDIATE_CANCELLATION_IDENTITY_2026-12-31.json",
+    "docs/CIVILIAN_2015_TO_2023_INTERMEDIATE_CANCELLATION_IDENTITY_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R127_2026-12-31.md",
+    "docs/REVIEW_ROUND_R127_2026-12-31.json",
+    "scripts/civilian_r127_cancellation.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}

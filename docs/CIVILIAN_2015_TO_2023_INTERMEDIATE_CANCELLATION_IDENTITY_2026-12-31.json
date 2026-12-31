@@ -1,0 +1,106 @@
+{
+  "denominator": 16000000,
+  "yearly": [
+    {
+      "year": 2015,
+      "min": 1307644,
+      "max": 1344364,
+      "width": 36720,
+      "checks": 900
+    },
+    {
+      "year": 2017,
+      "min": 1315636,
+      "max": 1352244,
+      "width": 36608,
+      "checks": 900
+    },
+    {
+      "year": 2019,
+      "min": 1369620,
+      "max": 1406932,
+      "width": 37312,
+      "checks": 900
+    },
+    {
+      "year": 2021,
+      "min": 1478820,
+      "max": 1516260,
+      "width": 37440,
+      "checks": 900
+    },
+    {
+      "year": 2023,
+      "min": 1670940,
+      "max": 1709356,
+      "width": 38416,
+      "checks": 900
+    }
+  ],
+  "intervals": [
+    {
+      "from": 2015,
+      "to": 2019,
+      "direct": 25256,
+      "chained": -11352,
+      "cancellation": 36608,
+      "intermediateYears": [
+        2017
+      ]
+    },
+    {
+      "from": 2015,
+      "to": 2021,
+      "direct": 134456,
+      "chained": 60536,
+      "cancellation": 73920,
+      "intermediateYears": [
+        2017,
+        2019
+      ]
+    },
+    {
+      "from": 2015,
+      "to": 2023,
+      "direct": 326576,
+      "chained": 215216,
+      "cancellation": 111360,
+      "intermediateYears": [
+        2017,
+        2019,
+        2021
+      ]
+    },
+    {
+      "from": 2017,
+      "to": 2021,
+      "direct": 126576,
+      "chained": 89264,
+      "cancellation": 37312,
+      "intermediateYears": [
+        2019
+      ]
+    },
+    {
+      "from": 2017,
+      "to": 2023,
+      "direct": 318696,
+      "chained": 243944,
+      "cancellation": 74752,
+      "intermediateYears": [
+        2019,
+        2021
+      ]
+    },
+    {
+      "from": 2019,
+      "to": 2023,
+      "direct": 264008,
+      "chained": 226568,
+      "cancellation": 37440,
+      "intermediateYears": [
+        2021
+      ]
+    }
+  ]
+}
