@@ -443,3 +443,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R147 civilian research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R147_2026-12-31.md) · [bounded review](docs/REVIEW_ROUND_R147_2026-12-31.json) — independent review pending.
 
 - [R148 civilian research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R148_2026-12-31.md) · [bounded review](docs/REVIEW_ROUND_R148_2026-12-31.json) — independent review pending.
+
+- [R149 civilian research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R149_2026-12-31.md) · [bounded review](docs/REVIEW_ROUND_R149_2026-12-31.json) — independent review pending.
