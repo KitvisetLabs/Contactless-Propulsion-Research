@@ -405,3 +405,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R128 civilian research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R128_2026-12-31.md) · [bounded review](docs/REVIEW_ROUND_R128_2026-12-31.json) — historical aggregate arithmetic only.
 
 - [R129 civilian research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R129_2026-12-31.md) · [bounded review](docs/REVIEW_ROUND_R129_2026-12-31.json) — historical aggregate arithmetic only.
+
+- [R130 civilian research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R130_2026-12-31.md) · [bounded review](docs/REVIEW_ROUND_R130_2026-12-31.json) — historical aggregate arithmetic only.

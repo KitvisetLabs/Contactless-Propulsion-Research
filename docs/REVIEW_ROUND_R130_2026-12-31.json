@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R130",
+  "base": "2ac972456661fc05c9a59e7d8294beaf44ddf1ed",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_BOTH_GLOBAL_RESIDUAL_CHAIN_2026-12-31.json",
+    "docs/CIVILIAN_2015_TO_2023_BOTH_GLOBAL_RESIDUAL_CHAIN_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R130_2026-12-31.md",
+    "docs/REVIEW_ROUND_R130_2026-12-31.json",
+    "scripts/civilian_r130_both_chain.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}

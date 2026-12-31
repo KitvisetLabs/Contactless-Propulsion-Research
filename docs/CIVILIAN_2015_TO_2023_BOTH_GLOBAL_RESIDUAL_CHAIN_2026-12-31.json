@@ -1,0 +1,82 @@
+[
+  {
+    "from": 2015,
+    "to": 2017,
+    "direct": 7800,
+    "globalChain": 7800,
+    "pairwiseChain": 7800,
+    "checks": 900
+  },
+  {
+    "from": 2015,
+    "to": 2019,
+    "direct": 61912,
+    "globalChain": 61912,
+    "pairwiseChain": 61712,
+    "checks": 900
+  },
+  {
+    "from": 2015,
+    "to": 2021,
+    "direct": 171048,
+    "globalChain": 171048,
+    "pairwiseChain": 170816,
+    "checks": 900
+  },
+  {
+    "from": 2015,
+    "to": 2023,
+    "direct": 363096,
+    "globalChain": 363096,
+    "pairwiseChain": 362840,
+    "checks": 900
+  },
+  {
+    "from": 2017,
+    "to": 2019,
+    "direct": 53912,
+    "globalChain": 53912,
+    "pairwiseChain": 53912,
+    "checks": 900
+  },
+  {
+    "from": 2017,
+    "to": 2021,
+    "direct": 163088,
+    "globalChain": 163088,
+    "pairwiseChain": 163016,
+    "checks": 900
+  },
+  {
+    "from": 2017,
+    "to": 2023,
+    "direct": 355112,
+    "globalChain": 355112,
+    "pairwiseChain": 355040,
+    "checks": 900
+  },
+  {
+    "from": 2019,
+    "to": 2021,
+    "direct": 109104,
+    "globalChain": 109104,
+    "pairwiseChain": 109104,
+    "checks": 900
+  },
+  {
+    "from": 2019,
+    "to": 2023,
+    "direct": 301176,
+    "globalChain": 301176,
+    "pairwiseChain": 301128,
+    "checks": 900
+  },
+  {
+    "from": 2021,
+    "to": 2023,
+    "direct": 192024,
+    "globalChain": 192024,
+    "pairwiseChain": 192024,
+    "checks": 900
+  }
+]

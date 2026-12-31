@@ -1,0 +1,8 @@
+const rows=[[2015,[252,218,200,173,157],[70,116,160,208,446]],[2017,[252,220,199,172,157],[71,114,158,207,450]],[2019,[253,220,200,171,156],[77,120,165,211,427]],[2021,[257,222,197,173,151],[80,123,161,213,423]],[2023,[264,223,198,169,146],[87,129,170,214,400]]];
+function vertices(){let out=[];for(let i=0;i<243;i++){let z=i,v=[];for(let j=0;j<5;j++){v.push(z%3-1);z=Math.floor(z/3)}if(v.reduce((a,b)=>a+b,0)===0&&v.filter(x=>x===0).length===1)out.push(v)}if(out.length!==30)throw Error("vertices");return out}
+const ds=vertices(),D=16000000;
+function N(p,y){let c=0,A=0;for(let i=0;i<5;i++){A+=p[i]*(2*c+y[i]);c+=y[i]}return D-A}
+const eq=[800,800,800,800,800];
+function bounds(a){return [Math.min(...a),Math.max(...a)]}
+function score(p,y){return [N(p,y),N(p,y)-N(eq,y)]}
+const candidates=ds.flatMap(x=>ds.map(z=>rows.map(([year,p,y])=>({year,g:score(p.map((v,j)=>4*v+2*x[j]),y.map((v,j)=>4*v+2*z[j]))[1]}))));const result=rows.flatMap((a,i)=>rows.slice(i+1).map(b=>{let from=a[0],to=b[0],cases=candidates.map(ys=>{let chain=ys.filter(y=>y.year>=from&&y.year<=to),direct=chain.at(-1).g-chain[0].g,global=chain.slice(1).reduce((s,y,j)=>s+y.g-chain[j].g,0);if(direct!==global)throw Error("identity");return direct});let direct=Math.min(...cases),pairwise=0;for(let y=from;y<to;y+=2)pairwise+=Math.min(...candidates.map(ys=>ys.find(v=>v.year===y+2).g-ys.find(v=>v.year===y).g));if(direct<pairwise)throw Error("bounds");return{from,to,direct,globalChain:direct,pairwiseChain:pairwise,checks:cases.length}}));if(typeof console!=="undefined")console.log(JSON.stringify(result));
