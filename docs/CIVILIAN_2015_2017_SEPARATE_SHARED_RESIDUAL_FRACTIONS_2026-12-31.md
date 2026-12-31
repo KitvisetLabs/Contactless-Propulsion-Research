@@ -1,0 +1,7 @@
+# Historical separate sharing fractions, 2015–17
+
+Population and income fractions independently λ∈{0,1/2,1}. Enumerate 810,000 vertex quadruples per each of nine conditional cases; multi-affine within each original vertex group. Verify nested intervals. With population half, income fully shared still lower −9108; population fully shared, income independent lower5088; both fully shared lower7800. Thus for grid tested robust positive depends on population fraction==1, not income alone; no actual dependence or official Gini established. Historical aggregate arithmetic only, no engineering.
+
+สรุปไทย: การสมมติให้ส่วนคลาดเคลื่อนประชากรและรายได้เหมือนกันข้ามปีคนละสัดส่วน พบว่ากริดที่ทดสอบยืนยันเครื่องหมายบวกได้เมื่อประชากรใช้ส่วนคลาดเคลื่อนร่วมเต็มที่เท่านั้น ไม่ใช่ผลตรวจความสัมพันธ์จริง.
+
+Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), historical numerical facts inherited [R131 code](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/f799c07c83e644a8659e1e6bd1f0421ea27bbf92/scripts/civilian_r131_partial_both.mjs), source tables not reopened, no rights transfer. [Result](./CIVILIAN_2015_2017_SEPARATE_SHARED_RESIDUAL_FRACTIONS_2026-12-31.json), `node scripts/civilian_r132_separate.mjs`, V8 executed. Next narrower grid at population fraction .75 and .875. Review pending.

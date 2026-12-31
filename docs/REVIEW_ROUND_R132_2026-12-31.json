@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R132",
+  "base": "f799c07c83e644a8659e1e6bd1f0421ea27bbf92",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_2017_SEPARATE_SHARED_RESIDUAL_FRACTIONS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_SEPARATE_SHARED_RESIDUAL_FRACTIONS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R132_2026-12-31.md",
+    "docs/REVIEW_ROUND_R132_2026-12-31.json",
+    "scripts/civilian_r132_separate.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}
