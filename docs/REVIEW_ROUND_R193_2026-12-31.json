@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R193",
+  "base": "e0472ae27149523547af058f2d69b312a6499a99",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_REVISED_EXCESS_INTEGRAL_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_REVISED_EXCESS_INTEGRAL_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R193_2026-12-31.md",
+    "docs/REVIEW_ROUND_R193_2026-12-31.json",
+    "scripts/civilian_r193_revised_excess_integral.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}
