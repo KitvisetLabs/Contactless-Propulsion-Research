@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R128",
+  "base": "9e09742d9f0e1a2d4424cc69be5c9080846c0eba",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_GLOBAL_POPULATION_RESIDUAL_CHAIN_2026-12-31.json",
+    "docs/CIVILIAN_2015_TO_2023_GLOBAL_POPULATION_RESIDUAL_CHAIN_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R128_2026-12-31.md",
+    "docs/REVIEW_ROUND_R128_2026-12-31.json",
+    "scripts/civilian_r128_global_chain.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}
