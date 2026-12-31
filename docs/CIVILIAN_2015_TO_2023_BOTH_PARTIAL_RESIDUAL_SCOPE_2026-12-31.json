@@ -1,0 +1,122 @@
+[
+  {
+    "from": 2015,
+    "to": 2017,
+    "cases": [
+      {
+        "sharedFraction": 0,
+        "bounds": [
+          -28728,
+          44600
+        ],
+        "checks": 810000
+      },
+      {
+        "sharedFraction": 0.5,
+        "bounds": [
+          -10444,
+          26276
+        ],
+        "checks": 810000
+      },
+      {
+        "sharedFraction": 1,
+        "bounds": [
+          7800,
+          8072
+        ],
+        "checks": 810000
+      }
+    ]
+  },
+  {
+    "from": 2017,
+    "to": 2019,
+    "cases": [
+      {
+        "sharedFraction": 0,
+        "bounds": [
+          17376,
+          91296
+        ],
+        "checks": 810000
+      },
+      {
+        "sharedFraction": 0.5,
+        "bounds": [
+          36012,
+          72620
+        ],
+        "checks": 810000
+      },
+      {
+        "sharedFraction": 1,
+        "bounds": [
+          53912,
+          54760
+        ],
+        "checks": 810000
+      }
+    ]
+  },
+  {
+    "from": 2019,
+    "to": 2021,
+    "cases": [
+      {
+        "sharedFraction": 0,
+        "bounds": [
+          71888,
+          146640
+        ],
+        "checks": 810000
+      },
+      {
+        "sharedFraction": 0.5,
+        "bounds": [
+          90588,
+          127900
+        ],
+        "checks": 810000
+      },
+      {
+        "sharedFraction": 1,
+        "bounds": [
+          109104,
+          109424
+        ],
+        "checks": 810000
+      }
+    ]
+  },
+  {
+    "from": 2021,
+    "to": 2023,
+    "cases": [
+      {
+        "sharedFraction": 0,
+        "bounds": [
+          154680,
+          230536
+        ],
+        "checks": 810000
+      },
+      {
+        "sharedFraction": 0.5,
+        "bounds": [
+          173868,
+          211308
+        ],
+        "checks": 810000
+      },
+      {
+        "sharedFraction": 1,
+        "bounds": [
+          192024,
+          193192
+        ],
+        "checks": 810000
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+const rows=[[2015,[252,218,200,173,157],[70,116,160,208,446]],[2017,[252,220,199,172,157],[71,114,158,207,450]],[2019,[253,220,200,171,156],[77,120,165,211,427]],[2021,[257,222,197,173,151],[80,123,161,213,423]],[2023,[264,223,198,169,146],[87,129,170,214,400]]];
+function vertices(){let out=[];for(let i=0;i<243;i++){let z=i,v=[];for(let j=0;j<5;j++){v.push(z%3-1);z=Math.floor(z/3)}if(v.reduce((a,b)=>a+b,0)===0&&v.filter(x=>x===0).length===1)out.push(v)}if(out.length!==30)throw Error("vertices");return out}
+const ds=vertices(),D=16000000;
+function N(p,y){let c=0,A=0;for(let i=0;i<5;i++){A+=p[i]*(2*c+y[i]);c+=y[i]}return D-A}
+const eq=[800,800,800,800,800];
+function bounds(a){return [Math.min(...a),Math.max(...a)]}
+function score(p,y){return [N(p,y),N(p,y)-N(eq,y)]}
+const result=rows.slice(1).map((r,i)=>{let old=rows[i];let cases=[0,1,2].map(k=>{let lo=Infinity,hi=-Infinity,checks=0;for(let x of ds)for(let z of ds){let P=old[1].map((v,j)=>4*v+2*x[j]),Y=old[2].map((v,j)=>4*v+2*z[j]),a=score(P,Y)[1],pp=ds.map(w=>r[1].map((v,j)=>4*v+k*x[j]+(2-k)*w[j])),yy=ds.map(w=>r[2].map((v,j)=>4*v+k*z[j]+(2-k)*w[j]));for(let C of pp)for(let D of yy){let b=score(C,D)[1]-a;lo=Math.min(lo,b);hi=Math.max(hi,b);checks++}}return{sharedFraction:k/2,bounds:[lo,hi],checks}});if(cases[0].bounds[0]>cases[1].bounds[0]||cases[1].bounds[0]>cases[2].bounds[0]||cases[0].bounds[1]<cases[1].bounds[1]||cases[1].bounds[1]<cases[2].bounds[1])throw Error("nested bounds");return{from:old[0],to:r[0],cases}});if(typeof console!=="undefined")console.log(JSON.stringify(result));
