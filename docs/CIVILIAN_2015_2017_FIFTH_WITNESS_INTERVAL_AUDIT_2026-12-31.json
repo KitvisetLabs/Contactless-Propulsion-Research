@@ -1,0 +1,77 @@
+{
+  "results": [
+    {
+      "id": 6,
+      "klo": 980,
+      "khi": 985,
+      "checked": 810000,
+      "negative": 4,
+      "interiorCheck": 0,
+      "endpointEquality": 1,
+      "identical": 1,
+      "firstFailure": {
+        "ids": [
+          0,
+          15,
+          18,
+          29
+        ],
+        "coeff": [
+          "99727441920",
+          "-101417222144",
+          "-15728640"
+        ],
+        "L": "323458433024000",
+        "U": "-183782211584000"
+      }
+    },
+    {
+      "id": 6,
+      "klo": 985,
+      "khi": 990,
+      "checked": 810000,
+      "negative": 12,
+      "interiorCheck": 0,
+      "endpointEquality": 1,
+      "identical": 1,
+      "firstFailure": {
+        "ids": [
+          0,
+          15,
+          15,
+          29
+        ],
+        "coeff": [
+          "167996555264",
+          "-169702064128",
+          "0"
+        ],
+        "L": "840022097920000",
+        "U": "-8488222720000"
+      }
+    }
+  ],
+  "refs": [
+    {
+      "id": 6,
+      "klo": 980,
+      "khi": 985,
+      "A": -1742336,
+      "B": 421888,
+      "dA": 76800,
+      "dB": 78848
+    },
+    {
+      "id": 6,
+      "klo": 985,
+      "khi": 990,
+      "A": -1742336,
+      "B": 421888,
+      "dA": 76800,
+      "dB": 78848
+    }
+  ],
+  "globalBMin": 325632,
+  "intervalDenominator": 1000,
+  "actualResidual": null
+}
