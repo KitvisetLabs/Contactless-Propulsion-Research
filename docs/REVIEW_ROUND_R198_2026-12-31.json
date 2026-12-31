@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R198",
+  "base": "d055f9157e98ee43f67fdad485f207b50beb7a4d",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_POST_PEAK_SUPPORT_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_POST_PEAK_SUPPORT_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R198_2026-12-31.md",
+    "docs/REVIEW_ROUND_R198_2026-12-31.json",
+    "scripts/civilian_r198_post_peak_support.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}
