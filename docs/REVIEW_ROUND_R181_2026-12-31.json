@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R181",
+  "base": "a0bc530073abe7c09382aff2dc9c402431f71b0f",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SECANT_TANGENT_BOUNDS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SECANT_TANGENT_BOUNDS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R181_2026-12-31.md",
+    "docs/REVIEW_ROUND_R181_2026-12-31.json",
+    "scripts/civilian_r181_threshold_secant_tangent.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}
