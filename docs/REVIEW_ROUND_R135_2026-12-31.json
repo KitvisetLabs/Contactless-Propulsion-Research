@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R135",
+  "base": "aa55c409317ae0a9b3f47cccd509826c88b6fcd4",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_2017_INCOME_THRESHOLD_AT_POPULATION_13_16_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_INCOME_THRESHOLD_AT_POPULATION_13_16_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R135_2026-12-31.md",
+    "docs/REVIEW_ROUND_R135_2026-12-31.json",
+    "scripts/civilian_r135_threshold.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}
