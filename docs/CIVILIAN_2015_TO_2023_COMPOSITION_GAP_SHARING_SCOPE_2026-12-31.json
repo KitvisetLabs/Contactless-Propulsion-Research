@@ -1,0 +1,116 @@
+[
+  {
+    "mode": "population",
+    "from": 2015,
+    "to": 2017,
+    "threshold": [
+      1197,
+      1409
+    ],
+    "fraction": 0.8495386799148332,
+    "active": {
+      "a": -28728,
+      "b": 5088
+    },
+    "checks": 27000,
+    "independentMin": -28728,
+    "fullMin": 5088,
+    "boundaryMargin": 0,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "income",
+    "from": 2015,
+    "to": 2017,
+    "threshold": null,
+    "checks": 27000,
+    "independentMin": -28728,
+    "fullMin": -26024,
+    "constantWitness": -26024,
+    "strictPositivePossible": false
+  },
+  {
+    "mode": "population",
+    "from": 2017,
+    "to": 2019,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 17376,
+    "fullMin": 51208,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "income",
+    "from": 2017,
+    "to": 2019,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 17376,
+    "fullMin": 20136,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "population",
+    "from": 2019,
+    "to": 2021,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 71888,
+    "fullMin": 106304,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "income",
+    "from": 2019,
+    "to": 2021,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 71888,
+    "fullMin": 74728,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "population",
+    "from": 2021,
+    "to": 2023,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 154680,
+    "fullMin": 189104,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "income",
+    "from": 2021,
+    "to": 2023,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 154680,
+    "fullMin": 157680,
+    "strictPositivePossible": true
+  }
+]
