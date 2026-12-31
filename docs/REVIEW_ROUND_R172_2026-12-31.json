@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R172",
+  "base": "b43ab6feb00bf36deaeb12a7119707d773ffd6e8",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_FIFTH_WITNESS_ROOT_ISOLATION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_FIFTH_WITNESS_ROOT_ISOLATION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R172_2026-12-31.md",
+    "docs/REVIEW_ROUND_R172_2026-12-31.json",
+    "scripts/civilian_r172_fifth_witness_root.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}
