@@ -1,0 +1,36 @@
+[
+  {
+    "mode": "population",
+    "from": 2015,
+    "to": 2017,
+    "threshold": [
+      105,
+      184
+    ],
+    "fraction": 0.5706521739130435,
+    "active": {
+      "a": -19320,
+      "b": 14536
+    },
+    "checks": 27000,
+    "lowerNumeratorAtThreshold": 0,
+    "strictPositiveRule": "lambda > threshold"
+  },
+  {
+    "mode": "income",
+    "from": 2015,
+    "to": 2017,
+    "threshold": [
+      2415,
+      4762
+    ],
+    "fraction": 0.5071398572028559,
+    "active": {
+      "a": -19320,
+      "b": 18776
+    },
+    "checks": 27000,
+    "lowerNumeratorAtThreshold": 0,
+    "strictPositiveRule": "lambda > threshold"
+  }
+]
