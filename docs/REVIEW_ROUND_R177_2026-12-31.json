@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R177",
+  "base": "180d10c1ac262cadbdf7f7b76c1029eb225726f8",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_SEVENTH_WITNESS_FINAL_CERTIFICATE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_SEVENTH_WITNESS_FINAL_CERTIFICATE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R177_2026-12-31.md",
+    "docs/REVIEW_ROUND_R177_2026-12-31.json",
+    "scripts/civilian_r177_seventh_witness_final_certificate.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}
