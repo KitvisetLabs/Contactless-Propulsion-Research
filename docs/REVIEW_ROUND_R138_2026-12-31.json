@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R138",
+  "base": "3e8c0851993623a9f32d2884b62655bbb8eeb1bb",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_HALF_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_HALF_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R138_2026-12-31.md",
+    "docs/REVIEW_ROUND_R138_2026-12-31.json",
+    "scripts/civilian_r138_half_income_threshold.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}
