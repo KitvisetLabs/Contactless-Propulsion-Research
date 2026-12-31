@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R201",
+  "base": "097984d091a6e81ce6d1438b384085c025d24a69",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LATE_SUPPORT_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LATE_SUPPORT_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R201_2026-12-31.md",
+    "docs/REVIEW_ROUND_R201_2026-12-31.json",
+    "scripts/civilian_r201_late_support.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}
