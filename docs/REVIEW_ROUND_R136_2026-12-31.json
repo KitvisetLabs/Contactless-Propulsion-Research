@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R136",
+  "base": "7361fd65eed8a876a8b917b5f10c5e16f2927bf7",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_2017_INCOME_THRESHOLD_FLANK_CONTROLS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_INCOME_THRESHOLD_FLANK_CONTROLS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R136_2026-12-31.md",
+    "docs/REVIEW_ROUND_R136_2026-12-31.json",
+    "scripts/civilian_r136_flanks.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}

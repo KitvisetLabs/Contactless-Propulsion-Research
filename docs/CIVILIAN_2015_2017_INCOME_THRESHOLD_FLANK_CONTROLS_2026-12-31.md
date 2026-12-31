@@ -1,0 +1,7 @@
+# Historical income threshold flank controls, 2015–17
+
+At fixed population3/4 and7/8, independently enumerate 810,000 affine endpoint lines each over income fraction [0,1], denominator1.024b. Population3/4: min independent−215424, full−41856; constant negative witness−41856 with same line at both endpoints proves robust positivity impossible across income fractions. Population7/8: lower55104 and228672, both positive so all affine lines positive throughout. Thus intermediate13/16 threshold is bracketed by impossible/all-pass flank cases. Conditional historical aggregate arithmetic, not actual residual coupling, official Gini, mobility or engineering.
+
+สรุปไทย: เมื่อประชากรใช้ส่วนคลาดเคลื่อนร่วมสามในสี่ ไม่มีสัดส่วนรายได้ใดรับประกันผลบวก แต่เจ็ดในแปดทำให้ทุกสัดส่วนรายได้ในแบบจำลองมีขอบล่างบวก.
+
+Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), historical numerical facts inherited [R135 code](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/7361fd65eed8a876a8b917b5f10c5e16f2927bf7/scripts/civilian_r135_threshold.mjs), tables not reopened, no rights transfer. [Result](./CIVILIAN_2015_2017_INCOME_THRESHOLD_FLANK_CONTROLS_2026-12-31.json), `node scripts/civilian_r136_flanks.mjs`; V8 checked. Next independently derive population threshold with income fully shared. Review pending.

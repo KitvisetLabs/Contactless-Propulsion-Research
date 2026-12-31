@@ -1,0 +1,23 @@
+{
+  "denominator": 1024000000,
+  "rows": [
+    {
+      "populationFraction": 0.75,
+      "lo0": -215424,
+      "lo1": -41856,
+      "constantNegativeWitness": -41856,
+      "checks": 810000,
+      "strictPositiveAllIncomeFractions": false,
+      "strictPositiveImpossible": true
+    },
+    {
+      "populationFraction": 0.875,
+      "lo0": 55104,
+      "lo1": 228672,
+      "constantNegativeWitness": null,
+      "checks": 810000,
+      "strictPositiveAllIncomeFractions": true,
+      "strictPositiveImpossible": false
+    }
+  ]
+}
