@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R184",
+  "base": "325da2b580750fea9fce07753fc67688cbf2af8c",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SHARPENED_ENVELOPE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SHARPENED_ENVELOPE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R184_2026-12-31.md",
+    "docs/REVIEW_ROUND_R184_2026-12-31.json",
+    "scripts/civilian_r184_sharpened_envelope.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}
