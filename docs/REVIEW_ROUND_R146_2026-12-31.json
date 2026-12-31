@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R146",
+  "base": "df2807768682fa23214ea0a82ae1fa95b9d230ce",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_EIGHT_STEP_CHORD_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_EIGHT_STEP_CHORD_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R146_2026-12-31.md",
+    "docs/REVIEW_ROUND_R146_2026-12-31.json",
+    "scripts/civilian_r146_eight_step_chord.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}
