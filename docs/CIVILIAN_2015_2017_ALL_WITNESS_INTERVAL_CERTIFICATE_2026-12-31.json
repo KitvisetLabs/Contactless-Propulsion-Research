@@ -1,0 +1,62 @@
+{
+  "results": [
+    {
+      "id": 5,
+      "klo": 0,
+      "khi": 9,
+      "checked": 810000,
+      "negative": 0,
+      "interiorCheck": 262,
+      "endpointEquality": 2,
+      "identical": 1,
+      "firstFailure": null
+    },
+    {
+      "id": 11,
+      "klo": 9,
+      "khi": 10,
+      "checked": 810000,
+      "negative": 780,
+      "interiorCheck": 28,
+      "endpointEquality": 31,
+      "identical": 1,
+      "firstFailure": {
+        "ids": [
+          0,
+          0,
+          0,
+          29
+        ],
+        "coeff": [
+          "371470368768",
+          "-373512732672",
+          "0"
+        ],
+        "L": "3530890936320",
+        "U": "-204236390400"
+      }
+    }
+  ],
+  "refs": [
+    {
+      "id": 5,
+      "klo": 0,
+      "khi": 9,
+      "A": -1838592,
+      "B": 325632,
+      "dA": 173568,
+      "dB": 178688
+    },
+    {
+      "id": 11,
+      "klo": 9,
+      "khi": 10,
+      "A": -1833984,
+      "B": 330240,
+      "dA": 168448,
+      "dB": 173568
+    }
+  ],
+  "globalBMin": 325632,
+  "actualResidual": null
+}
