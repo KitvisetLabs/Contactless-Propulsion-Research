@@ -1,0 +1,44 @@
+{
+  "at": [
+    "9",
+    "10"
+  ],
+  "slope": [
+    "-113",
+    "1409"
+  ],
+  "leftDerivative": [
+    "-163207",
+    "1993744"
+  ],
+  "rightDerivative": [
+    "-475501",
+    "5981232"
+  ],
+  "leftGapDerivative": [
+    "4665591",
+    "2809185296"
+  ],
+  "rightGapDerivative": [
+    "-5898307",
+    "8427555888"
+  ],
+  "value": [
+    "10953",
+    "14120"
+  ],
+  "chord": [
+    "10953",
+    "14090"
+  ],
+  "maxGap": [
+    "32859",
+    "19895080"
+  ],
+  "sourcePin": {
+    "ref": "c6d385907dc6fe1242b0a9f88dca327add5d585b",
+    "path": "docs/CIVILIAN_2015_2017_GLOBAL_PIECEWISE_THRESHOLD_LEDGER_2026-12-31.json",
+    "sha": "42888280589b17830753712c66d3a684b47640c9"
+  },
+  "actualResidual": null
+}
