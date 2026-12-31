@@ -391,3 +391,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R121 research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R121_2026-12-31.md) and [bounded review](docs/REVIEW_ROUND_R121_2026-12-31.json) — historical aggregate socioeconomic rounding sensitivity; review pending.
 
 - [R122 civilian research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R122_2026-12-31.md) · [bounded review](docs/REVIEW_ROUND_R122_2026-12-31.json) — historical aggregate arithmetic only; review pending.
+
+- [R123 civilian research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R123_2026-12-31.md) · [bounded review](docs/REVIEW_ROUND_R123_2026-12-31.json) — historical aggregate arithmetic only.

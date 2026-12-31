@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R123",
+  "base": "1eec9678e24b3ca2602cbea51d19d5219348b332",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_2017_COMPOSITION_GAP_SHARING_THRESHOLD_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_COMPOSITION_GAP_SHARING_THRESHOLD_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R123_2026-12-31.md",
+    "docs/REVIEW_ROUND_R123_2026-12-31.json",
+    "scripts/civilian_r123_gap_threshold.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}
