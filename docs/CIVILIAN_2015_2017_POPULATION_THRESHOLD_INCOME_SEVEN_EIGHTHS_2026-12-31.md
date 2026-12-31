@@ -1,0 +1,7 @@
+# Historical direct seven-eighths income-sharing threshold
+
+Fix income fraction7/8; vary population fraction continuously. Enumerate 810,000 affine lines for historical conditional 2015–17 composition-gap change. Endpoint minima −1686720 and481984 over1.024b; max crossing26355/33886≈.777755, exact zero at threshold, strict positive iff population fraction greater. Between 3/4 .7879915 and full .76934. Conditional aggregate arithmetic only, not actual residual covariance or official Gini, no engineering.
+
+สรุปไทย: ที่รายได้ใช้ส่วนคลาดเคลื่อนร่วม 7/8 เกณฑ์ประชากรที่คำนวณได้โดยตรงคือ 26355/33886 เป็นเงื่อนไขสมมติ ไม่ใช่ความสัมพันธ์ที่วัดจริง.
+
+Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), historical numerical facts inherited [R144 code](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/03355d3ba0050701c6c90b39b6b997bbdb82dcbd/scripts/civilian_r144_five_eighths_threshold.mjs), tables not reopened, no rights transfer. [Result](./CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_SEVEN_EIGHTHS_2026-12-31.json), `node scripts/civilian_r145_seven_eighths_threshold.mjs`; V8 checked. Next compare eight-step threshold monotonicity and chord. Review pending.
