@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R134",
+  "base": "b92f4cbd127485104cc74afe6b0473dc54ca7f00",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_2017_THIRTEEN_SIXTEENTHS_POPULATION_SCOPE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_THIRTEEN_SIXTEENTHS_POPULATION_SCOPE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R134_2026-12-31.md",
+    "docs/REVIEW_ROUND_R134_2026-12-31.json",
+    "scripts/civilian_r134_fraction.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}

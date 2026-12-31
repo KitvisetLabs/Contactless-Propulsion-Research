@@ -1,0 +1,32 @@
+{
+  "denominator": 1024000000,
+  "rows": [
+    {
+      "populationFraction": 0.8125,
+      "incomeFraction": 0,
+      "bounds": [
+        -80160,
+        1091808
+      ],
+      "checks": 810000
+    },
+    {
+      "populationFraction": 0.8125,
+      "incomeFraction": 0.5,
+      "bounds": [
+        8704,
+        1004544
+      ],
+      "checks": 810000
+    },
+    {
+      "populationFraction": 0.8125,
+      "incomeFraction": 1,
+      "bounds": [
+        93408,
+        923360
+      ],
+      "checks": 810000
+    }
+  ]
+}
