@@ -1,0 +1,206 @@
+[
+  {
+    "mode": "population",
+    "from": 2015,
+    "to": 2019,
+    "comparison": {
+      "independentMin": {
+        "direct": 25256,
+        "cumulative": -11352,
+        "tightening": 36608
+      },
+      "fullMin": {
+        "direct": 59272,
+        "cumulative": 56296,
+        "tightening": 2976
+      }
+    }
+  },
+  {
+    "mode": "income",
+    "from": 2015,
+    "to": 2019,
+    "comparison": {
+      "independentMin": {
+        "direct": 25256,
+        "cumulative": -11352,
+        "tightening": 36608
+      },
+      "fullMin": {
+        "direct": 27968,
+        "cumulative": -5888,
+        "tightening": 33856
+      }
+    }
+  },
+  {
+    "mode": "population",
+    "from": 2015,
+    "to": 2021,
+    "comparison": {
+      "independentMin": {
+        "direct": 134456,
+        "cumulative": 60536,
+        "tightening": 73920
+      },
+      "fullMin": {
+        "direct": 168400,
+        "cumulative": 162600,
+        "tightening": 5800
+      }
+    }
+  },
+  {
+    "mode": "income",
+    "from": 2015,
+    "to": 2021,
+    "comparison": {
+      "independentMin": {
+        "direct": 134456,
+        "cumulative": 60536,
+        "tightening": 73920
+      },
+      "fullMin": {
+        "direct": 137168,
+        "cumulative": 68840,
+        "tightening": 68328
+      }
+    }
+  },
+  {
+    "mode": "population",
+    "from": 2015,
+    "to": 2023,
+    "comparison": {
+      "independentMin": {
+        "direct": 326576,
+        "cumulative": 215216,
+        "tightening": 111360
+      },
+      "fullMin": {
+        "direct": 360448,
+        "cumulative": 351704,
+        "tightening": 8744
+      }
+    }
+  },
+  {
+    "mode": "income",
+    "from": 2015,
+    "to": 2023,
+    "comparison": {
+      "independentMin": {
+        "direct": 326576,
+        "cumulative": 215216,
+        "tightening": 111360
+      },
+      "fullMin": {
+        "direct": 329288,
+        "cumulative": 226520,
+        "tightening": 102768
+      }
+    }
+  },
+  {
+    "mode": "population",
+    "from": 2017,
+    "to": 2021,
+    "comparison": {
+      "independentMin": {
+        "direct": 126576,
+        "cumulative": 89264,
+        "tightening": 37312
+      },
+      "fullMin": {
+        "direct": 160360,
+        "cumulative": 157512,
+        "tightening": 2848
+      }
+    }
+  },
+  {
+    "mode": "income",
+    "from": 2017,
+    "to": 2021,
+    "comparison": {
+      "independentMin": {
+        "direct": 126576,
+        "cumulative": 89264,
+        "tightening": 37312
+      },
+      "fullMin": {
+        "direct": 129368,
+        "cumulative": 94864,
+        "tightening": 34504
+      }
+    }
+  },
+  {
+    "mode": "population",
+    "from": 2017,
+    "to": 2023,
+    "comparison": {
+      "independentMin": {
+        "direct": 318696,
+        "cumulative": 243944,
+        "tightening": 74752
+      },
+      "fullMin": {
+        "direct": 352400,
+        "cumulative": 346616,
+        "tightening": 5784
+      }
+    }
+  },
+  {
+    "mode": "income",
+    "from": 2017,
+    "to": 2023,
+    "comparison": {
+      "independentMin": {
+        "direct": 318696,
+        "cumulative": 243944,
+        "tightening": 74752
+      },
+      "fullMin": {
+        "direct": 321488,
+        "cumulative": 252544,
+        "tightening": 68944
+      }
+    }
+  },
+  {
+    "mode": "population",
+    "from": 2019,
+    "to": 2023,
+    "comparison": {
+      "independentMin": {
+        "direct": 264008,
+        "cumulative": 226568,
+        "tightening": 37440
+      },
+      "fullMin": {
+        "direct": 298400,
+        "cumulative": 295408,
+        "tightening": 2992
+      }
+    }
+  },
+  {
+    "mode": "income",
+    "from": 2019,
+    "to": 2023,
+    "comparison": {
+      "independentMin": {
+        "direct": 264008,
+        "cumulative": 226568,
+        "tightening": 37440
+      },
+      "fullMin": {
+        "direct": 266848,
+        "cumulative": 232408,
+        "tightening": 34440
+      }
+    }
+  }
+]
