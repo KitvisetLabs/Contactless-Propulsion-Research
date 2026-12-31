@@ -1,0 +1,7 @@
+# Historical refined population-sharing fraction controls, 2015–17
+
+Population fractions 3/4 and7/8, income fractions0/1/2/1, 810,000 vertex quadruples per each of six cases. To preserve eighths use scale16,000 instead of4,000; denominator256m instead of16m. Population3/4 lower−53856,−31680,−10464 across income fractions (all ambiguous); 7/8 lower13776,36032,57168 (all robust positive within stipulated model). This refines prior grid only, not estimated actual residual correlation or official Gini. Historical aggregate arithmetic, no engineering.
+
+สรุปไทย: ในแบบจำลองสมมติ สัดส่วนร่วมของประชากรสามในสี่ยังไม่พอยืนยันเครื่องหมายบวก แต่เจ็ดในแปดให้ขอบล่างบวกทุกกรณีรายได้ที่ทดสอบ ไม่ใช่ข้อมูลความสัมพันธ์จริง.
+
+Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), historical numerical facts inherited [R132 code](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/6ef3e58c576e562e5e5d14743836890442a8b8c5/scripts/civilian_r132_separate.mjs), source tables not reopened, no rights transfer. [Result](./CIVILIAN_2015_2017_REFINED_POPULATION_FRACTIONS_2026-12-31.json), `node scripts/civilian_r133_refined.mjs`; V8 executed. Next population13/16 amid income fractions. Review pending.

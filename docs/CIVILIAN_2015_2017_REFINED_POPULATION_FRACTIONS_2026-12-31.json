@@ -1,0 +1,59 @@
+{
+  "denominator": 256000000,
+  "rows": [
+    {
+      "populationFraction": 0.75,
+      "incomeFraction": 0,
+      "bounds": [
+        -53856,
+        306848
+      ],
+      "checks": 810000
+    },
+    {
+      "populationFraction": 0.75,
+      "incomeFraction": 0.5,
+      "bounds": [
+        -31680,
+        284992
+      ],
+      "checks": 810000
+    },
+    {
+      "populationFraction": 0.75,
+      "incomeFraction": 1,
+      "bounds": [
+        -10464,
+        264736
+      ],
+      "checks": 810000
+    },
+    {
+      "populationFraction": 0.875,
+      "incomeFraction": 0,
+      "bounds": [
+        13776,
+        239056
+      ],
+      "checks": 810000
+    },
+    {
+      "populationFraction": 0.875,
+      "incomeFraction": 0.5,
+      "bounds": [
+        36032,
+        217280
+      ],
+      "checks": 810000
+    },
+    {
+      "populationFraction": 0.875,
+      "incomeFraction": 1,
+      "bounds": [
+        57168,
+        196944
+      ],
+      "checks": 810000
+    }
+  ]
+}
