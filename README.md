@@ -451,3 +451,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Owner research processing charter: A11 + B5](OWNER_RESEARCH_PROCESSING_2026-12-31.md) — separate progress, scalable sublanes, evidence and review handoff.
 
 - [R151 civilian research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R151_2026-12-31.md) · [bounded review](docs/REVIEW_ROUND_R151_2026-12-31.json) — independent review pending.
+
+- [R152 civilian research handoff](docs/CIVILIAN_RESEARCH_HANDOFF_R152_2026-12-31.md) · [bounded review](docs/REVIEW_ROUND_R152_2026-12-31.json) — independent review pending.
