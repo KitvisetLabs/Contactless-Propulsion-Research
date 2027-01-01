@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R262",
+  "base": "073b78a86cfac83f4fa7835991d0326fc0644d63",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RELATIVE_WIDTH_RATIO_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RELATIVE_WIDTH_RATIO_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R262_2026-12-31.md",
+    "docs/REVIEW_ROUND_R262_2026-12-31.json",
+    "scripts/civilian_r262_relative_width_ratio.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
