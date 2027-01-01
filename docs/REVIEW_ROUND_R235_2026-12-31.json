@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R235",
+  "base": "d07aa2a805cb43570696e6867fc02915dcda8399",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ALTERNATIVE_KNOT_RANKING_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ALTERNATIVE_KNOT_RANKING_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R235_2026-12-31.md",
+    "docs/REVIEW_ROUND_R235_2026-12-31.json",
+    "scripts/civilian_r235_alternative_knot_ranking.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
