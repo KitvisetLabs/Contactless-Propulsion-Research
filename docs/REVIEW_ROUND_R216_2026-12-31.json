@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R216",
+  "base": "e1c8c50bf6f58cee5c33ae801cd5a6059597a7dc",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_THREE_PIECE_WIDTH_INTEGRAL_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_THREE_PIECE_WIDTH_INTEGRAL_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R216_2026-12-31.md",
+    "docs/REVIEW_ROUND_R216_2026-12-31.json",
+    "scripts/civilian_r216_three_piece_integral.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}
