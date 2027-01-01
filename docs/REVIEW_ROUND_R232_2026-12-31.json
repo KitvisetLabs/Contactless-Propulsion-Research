@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R232",
+  "base": "df444819d5f59bd2866f234ecb738ba0a4a19895",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRE_POST_RATIONAL_PEAK_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRE_POST_RATIONAL_PEAK_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R232_2026-12-31.md",
+    "docs/REVIEW_ROUND_R232_2026-12-31.json",
+    "scripts/civilian_r232_pre_post_rational_peak.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
