@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R237",
+  "base": "3497dbec810db61f66f903220d3c59255bd1856c",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ALTERNATIVE_STATIONARY_BOUNDS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ALTERNATIVE_STATIONARY_BOUNDS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R237_2026-12-31.md",
+    "docs/REVIEW_ROUND_R237_2026-12-31.json",
+    "scripts/civilian_r237_alternative_stationary_bounds.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
