@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R266",
+  "base": "73ef524e9846b8b4dc4131b83d408d1cb26e8091",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RELATIVE_BOUND_SHRINKAGE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RELATIVE_BOUND_SHRINKAGE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R266_2026-12-31.md",
+    "docs/REVIEW_ROUND_R266_2026-12-31.json",
+    "scripts/civilian_r266_relative_bound_shrinkage.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
