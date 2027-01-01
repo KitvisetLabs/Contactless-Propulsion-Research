@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R242",
+  "base": "359e6058aa079c7ec76ae69beda51aa8f296ec6d",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FINITE_WEIGHT_INVARIANCE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FINITE_WEIGHT_INVARIANCE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R242_2026-12-31.md",
+    "docs/REVIEW_ROUND_R242_2026-12-31.json",
+    "scripts/civilian_r242_finite_weight_invariance.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
