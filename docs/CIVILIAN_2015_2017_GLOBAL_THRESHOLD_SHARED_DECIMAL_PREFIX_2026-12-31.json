@@ -1,0 +1,127 @@
+{
+  "rows": [
+    {
+      "digits": 1,
+      "lowFloor": "7",
+      "highFloor": "7",
+      "shared": true
+    },
+    {
+      "digits": 2,
+      "lowFloor": "74",
+      "highFloor": "74",
+      "shared": true
+    },
+    {
+      "digits": 3,
+      "lowFloor": "747",
+      "highFloor": "747",
+      "shared": true
+    },
+    {
+      "digits": 4,
+      "lowFloor": "7471",
+      "highFloor": "7471",
+      "shared": true
+    },
+    {
+      "digits": 5,
+      "lowFloor": "74710",
+      "highFloor": "74710",
+      "shared": true
+    },
+    {
+      "digits": 6,
+      "lowFloor": "747105",
+      "highFloor": "747105",
+      "shared": true
+    },
+    {
+      "digits": 7,
+      "lowFloor": "7471053",
+      "highFloor": "7471053",
+      "shared": true
+    },
+    {
+      "digits": 8,
+      "lowFloor": "74710537",
+      "highFloor": "74710537",
+      "shared": true
+    },
+    {
+      "digits": 9,
+      "lowFloor": "747105379",
+      "highFloor": "747105379",
+      "shared": true
+    },
+    {
+      "digits": 10,
+      "lowFloor": "7471053797",
+      "highFloor": "7471053797",
+      "shared": true
+    },
+    {
+      "digits": 11,
+      "lowFloor": "74710537978",
+      "highFloor": "74710537978",
+      "shared": true
+    },
+    {
+      "digits": 12,
+      "lowFloor": "747105379784",
+      "highFloor": "747105379784",
+      "shared": true
+    },
+    {
+      "digits": 13,
+      "lowFloor": "7471053797846",
+      "highFloor": "7471053797846",
+      "shared": true
+    },
+    {
+      "digits": 14,
+      "lowFloor": "74710537978466",
+      "highFloor": "74710537978466",
+      "shared": true
+    },
+    {
+      "digits": 15,
+      "lowFloor": "747105379784664",
+      "highFloor": "747105379784665",
+      "shared": false
+    },
+    {
+      "digits": 16,
+      "lowFloor": "7471053797846642",
+      "highFloor": "7471053797846656",
+      "shared": false
+    },
+    {
+      "digits": 17,
+      "lowFloor": "74710537978466422",
+      "highFloor": "74710537978466564",
+      "shared": false
+    },
+    {
+      "digits": 18,
+      "lowFloor": "747105379784664227",
+      "highFloor": "747105379784665642",
+      "shared": false
+    },
+    {
+      "digits": 19,
+      "lowFloor": "7471053797846642273",
+      "highFloor": "7471053797846656422",
+      "shared": false
+    },
+    {
+      "digits": 20,
+      "lowFloor": "74710537978466422731",
+      "highFloor": "74710537978466564226",
+      "shared": false
+    }
+  ],
+  "maxSharedDigits": 14,
+  "prefix": "0.74710537978466",
+  "actualResidual": null
+}
