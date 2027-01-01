@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R259",
+  "base": "cecd3a39241431c44341b8ab5c714d4f0f4b1687",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SLOPE_HALF_MAXIMUM_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SLOPE_HALF_MAXIMUM_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R259_2026-12-31.md",
+    "docs/REVIEW_ROUND_R259_2026-12-31.json",
+    "scripts/civilian_r259_slope_half_maximum.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
