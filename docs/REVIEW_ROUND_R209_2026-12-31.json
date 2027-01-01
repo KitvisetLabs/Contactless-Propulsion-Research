@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R209",
+  "base": "b952a853b904d035ee7581a6c2b21c6c31c3f71a",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PIECEWISE_UPPER_BOUND_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PIECEWISE_UPPER_BOUND_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R209_2026-12-31.md",
+    "docs/REVIEW_ROUND_R209_2026-12-31.json",
+    "scripts/civilian_r209_piecewise_upper.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}
