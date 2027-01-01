@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R272",
+  "base": "066867417b713cc0e0712a0ec90906c7e236ebb7",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ROUNDING_AMBIGUITY_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ROUNDING_AMBIGUITY_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R272_2026-12-31.md",
+    "docs/REVIEW_ROUND_R272_2026-12-31.json",
+    "scripts/civilian_r272_rounding_ambiguity.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
