@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R280",
+  "base": "7649cc8df8b7650cbc982ff857fdd6aafd6c229b",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ABSOLUTE_ROUNDING_MARGIN_DIFFERENCE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ABSOLUTE_ROUNDING_MARGIN_DIFFERENCE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R280_2026-12-31.md",
+    "docs/REVIEW_ROUND_R280_2026-12-31.json",
+    "scripts/civilian_r280_absolute_rounding_margin_difference.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
