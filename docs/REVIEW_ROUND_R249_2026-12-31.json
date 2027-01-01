@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R249",
+  "base": "3251f7bd7ca7d8bb62d22d6393485779702e2fed",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RECIPROCAL_PERTURBATION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RECIPROCAL_PERTURBATION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R249_2026-12-31.md",
+    "docs/REVIEW_ROUND_R249_2026-12-31.json",
+    "scripts/civilian_r249_reciprocal_perturbation.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
