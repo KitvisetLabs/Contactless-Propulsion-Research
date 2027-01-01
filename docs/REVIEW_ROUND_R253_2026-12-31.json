@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R253",
+  "base": "221095981c66497d32676b2e42c659914d4facb6",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_EXTREMA_SCALE_RATIO_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_EXTREMA_SCALE_RATIO_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R253_2026-12-31.md",
+    "docs/REVIEW_ROUND_R253_2026-12-31.json",
+    "scripts/civilian_r253_extrema_scale_ratio.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

@@ -1,0 +1,116 @@
+{
+  "rows": [
+    {
+      "centeredOdds": [
+        "1",
+        "100"
+      ],
+      "slope": [
+        "100",
+        "10201"
+      ],
+      "curvature": [
+        "9900",
+        "1030301"
+      ],
+      "reflectedSlope": [
+        "100",
+        "10201"
+      ],
+      "reflectedCurvature": [
+        "-9900",
+        "1030301"
+      ]
+    },
+    {
+      "centeredOdds": [
+        "1",
+        "2"
+      ],
+      "slope": [
+        "2",
+        "9"
+      ],
+      "curvature": [
+        "2",
+        "27"
+      ],
+      "reflectedSlope": [
+        "2",
+        "9"
+      ],
+      "reflectedCurvature": [
+        "-2",
+        "27"
+      ]
+    },
+    {
+      "centeredOdds": [
+        "1",
+        "1"
+      ],
+      "slope": [
+        "1",
+        "4"
+      ],
+      "curvature": [
+        "0",
+        "8"
+      ],
+      "reflectedSlope": [
+        "1",
+        "4"
+      ],
+      "reflectedCurvature": [
+        "0",
+        "8"
+      ]
+    },
+    {
+      "centeredOdds": [
+        "2",
+        "1"
+      ],
+      "slope": [
+        "2",
+        "9"
+      ],
+      "curvature": [
+        "-2",
+        "27"
+      ],
+      "reflectedSlope": [
+        "2",
+        "9"
+      ],
+      "reflectedCurvature": [
+        "2",
+        "27"
+      ]
+    },
+    {
+      "centeredOdds": [
+        "100",
+        "1"
+      ],
+      "slope": [
+        "100",
+        "10201"
+      ],
+      "curvature": [
+        "-9900",
+        "1030301"
+      ],
+      "reflectedSlope": [
+        "100",
+        "10201"
+      ],
+      "reflectedCurvature": [
+        "9900",
+        "1030301"
+      ]
+    }
+  ],
+  "checks": 10,
+  "actualResidual": null
+}

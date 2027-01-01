@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R208",
+  "base": "795b222fad2eb79ff7d81a554f0ce8c0ff27e167",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PEAK_WIDTH_INVARIANCE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PEAK_WIDTH_INVARIANCE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R208_2026-12-31.md",
+    "docs/REVIEW_ROUND_R208_2026-12-31.json",
+    "scripts/civilian_r208_peak_width_invariance.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R246",
+  "base": "5c91c9874e4c587b0037996aeb677bcefe899845",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SCALE_RATIO_SENSITIVITY_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SCALE_RATIO_SENSITIVITY_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R246_2026-12-31.md",
+    "docs/REVIEW_ROUND_R246_2026-12-31.json",
+    "scripts/civilian_r246_scale_ratio_sensitivity.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}

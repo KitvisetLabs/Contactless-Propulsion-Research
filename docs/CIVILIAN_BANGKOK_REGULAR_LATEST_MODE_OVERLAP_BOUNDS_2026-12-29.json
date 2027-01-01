@@ -1,0 +1,34 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 annual report Oct2023 PDF22 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=22 ; selected public numeric chart facts, reference-only rights.",
+  "result": {
+    "rows": [
+      {
+        "mode": "car",
+        "regular": 0.51,
+        "latest": 0.496,
+        "overlap": [
+          0.006000000000000005,
+          0.496
+        ],
+        "binaryMismatch": [
+          0.014000000000000012,
+          0.994
+        ]
+      },
+      {
+        "mode": "motorcycle",
+        "regular": 0.318,
+        "latest": 0.319,
+        "overlap": [
+          0,
+          0.318
+        ],
+        "binaryMismatch": [
+          0.0010000000000000009,
+          0.637
+        ]
+      }
+    ],
+    "scope": "conditional same sampled persons and weighting; marginal charts alone not matched transitions"
+  }
+}

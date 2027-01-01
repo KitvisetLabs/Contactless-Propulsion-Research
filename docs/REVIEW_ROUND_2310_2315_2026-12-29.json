@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-29",
+  "round": "23:10–23:15 ICT",
+  "base": "abb2979ab4853329b2ffcb3fa7a8b66bd77329ca",
+  "firstHead": "d05b67492d29a5929c9e952b064e6b49a0259048",
+  "firstCompare": "https://github.com/KitvisetLabs/Contactless-Propulsion-Research/compare/abb2979ab4853329b2ffcb3fa7a8b66bd77329ca...d05b67492d29a5929c9e952b064e6b49a0259048",
+  "roundHead": "Git commit containing manifest; pin exact SHA in review",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_BANGKOK_BOARDING_ERROR_COMPONENT_SCOPE_2026-12-29.json",
+    "docs/CIVILIAN_BANGKOK_BOARDING_ERROR_COMPONENT_SCOPE_2026-12-29.md",
+    "docs/CIVILIAN_BANGKOK_BOARDING_GROWTH_SUBTOTAL_SENSITIVITY_2026-12-29.json",
+    "docs/CIVILIAN_BANGKOK_BOARDING_GROWTH_SUBTOTAL_SENSITIVITY_2026-12-29.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_2310_2026-12-29.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_2315_2026-12-29.md",
+    "docs/REVIEW_ROUND_2310_2315_2026-12-29.json",
+    "scripts/civilian_bangkok_boarding_error_component.mjs",
+    "scripts/civilian_bangkok_boarding_growth_subtotal.mjs"
+  ],
+  "expectedCount": 10,
+  "review": "Two non-force commits existing open PR; no merge. Bounded compare base to manifest commit."
+}

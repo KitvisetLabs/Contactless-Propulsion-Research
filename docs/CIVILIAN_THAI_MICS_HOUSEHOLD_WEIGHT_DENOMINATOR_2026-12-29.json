@@ -1,0 +1,78 @@
+{
+  "source": "NSO Thailand with UNICEF, Thailand MICS 2022 Survey Findings Report, July 2023, Tables SR.2.2 (p.26), SR.2.3 (p.27), SR.3.1 & §4.3 (p.27–28), https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230726093138_35751.pdf ; footnotes clarify weighted denominators. Selected statistic facts only; NSO site attribution policy §4.5 https://www.nso.go.th/nsoweb/main/website_policy?set_lang=en ; report redistribution rights not verified. Accessed 2026-12-29.",
+  "result": {
+    "areas": [
+      [
+        "urban",
+        16455,
+        40204,
+        721,
+        495
+      ],
+      [
+        "rural",
+        13553,
+        39307,
+        868,
+        494
+      ]
+    ],
+    "regions": [
+      [
+        "Bangkok",
+        4793,
+        10855,
+        489,
+        428
+      ],
+      [
+        "Central",
+        9418,
+        24408,
+        778,
+        551
+      ],
+      [
+        "North",
+        4693,
+        12504,
+        890,
+        505
+      ],
+      [
+        "Northeast",
+        7269,
+        20982,
+        885,
+        477
+      ],
+      [
+        "South",
+        3835,
+        10763,
+        875,
+        458
+      ]
+    ],
+    "area_summary": {
+      "hh": 30008,
+      "people": 79511,
+      "weighted_household_m": 787.3919954678752,
+      "weighted_household_c": 494.5483537723274,
+      "wrong_people_weighted_m": 793.6708128435059,
+      "unweighted_area_m": 794.5
+    },
+    "region_summary": {
+      "hh": 30008,
+      "people": 79512,
+      "weighted_household_m": 787.6713209810717,
+      "weighted_household_c": 494.349173553719,
+      "wrong_people_weighted_m": 797.5245749069323,
+      "unweighted_area_m": 783.4
+    },
+    "source_national_m": 788,
+    "source_national_c": 495,
+    "unit": "rate in tenths percentage points; source weighted counts rounded"
+  },
+  "evidence_class": "published weighted denominators and independent arithmetic, not measured trip shares"
+}

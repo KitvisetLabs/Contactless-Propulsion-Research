@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R170",
+  "base": "7cefff330299b25dca9a54fea18dcb600f29255f",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_FIFTH_WITNESS_INTERVAL_AUDIT_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_FIFTH_WITNESS_INTERVAL_AUDIT_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R170_2026-12-31.md",
+    "docs/REVIEW_ROUND_R170_2026-12-31.json",
+    "scripts/civilian_r170_fifth_witness_interval.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

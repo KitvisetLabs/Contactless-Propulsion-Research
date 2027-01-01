@@ -1,0 +1,7 @@
+# Civilian historical open-rounding interval infimum
+
+R97/R98 establish exact closed full-rounding optima. All group population and income intervals in R89 point-money rational witnesses are verified strictly interior (15/15); national and group money means are also strictly interior by construction. Linear constraints in population p, weighted income z and national M guarantee convex mixtures of a closed optimizer and strict witness satisfy all open bounds for any positive mixture fraction; max population shift converges to the closed value as that fraction→0. Hence fully open rounding intervals have the same infima as closed intervals. Not attained: 2019/2023 dual equality needs national upper endpoint; 2021 group5 lower bound needs national lower endpoint. Actual official tie conventions unknown; one-sided half-open intervals need separate treatment. No actual survey weights or official correction. Historical civilian aggregate only. Next alternative half-open tie conventions.
+
+Source: Thailand NSO [2023 Household Socio-Economic Survey Table I PDF p69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), R85 official table transcription reused; R97/R98 exact closed optima.
+
+[Structured result](CIVILIAN_2019_2021_2023_FULL_ROUNDING_OPEN_INTERVAL_INFIMUM_2026-12-30.json), reproduce `node scripts/civilian_r99_annual_strict_interior_witnesses.mjs`; V8 independently evaluated, independent review pending.

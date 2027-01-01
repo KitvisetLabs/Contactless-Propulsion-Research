@@ -1,0 +1,7 @@
+# Civilian historical 2019/2023 full-rounding global minimax dual
+
+Use half-baht lower group means G_i and pivot G2 (second group), population radius r in 1/2000 units; M national half-baht. For group1 negative coefficient use upper radius; groups4/5 positive coefficient use lower radius. For group3 minimum of z−pivot*p under z≥G3*p and z≥(2y3−1)M occurs at intersection, giving (1−pivot/G3)(2y3−1)M. Group2 contribution nonnegative. Sum gives affine lower bound on total z. Its gap to target 2000M decreases with M, so national upper rounding endpoint is globally favorable. At this endpoint solve exact radius for zero gap and verify feasible full joint solver, below reject. Exact global conditional adjustment optima: 2019FY 50383147/2295405700pp ≈0.02194956081184254; 2023FY 10959611/1369126100pp ≈0.008004822200088071. Closed rounding intervals, no actual survey weights or corrections. Historical civilian aggregate only. This closes 2019/2023 with 2021 R97; next check open/closed endpoint convention.
+
+Source: Thailand NSO [2023 Household Socio-Economic Survey Table I PDF p69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), R85 official table transcription reused. R96 heterogeneous group rounding solver; historical numerical data only.
+
+[Structured result](CIVILIAN_2019_2023_FULL_ROUNDING_EXACT_GLOBAL_DUAL_CERTIFICATE_2026-12-30.json), reproduce `node scripts/civilian_r98_2019_2023_full_rounding_dual.mjs`; V8 independently evaluated, independent review pending.

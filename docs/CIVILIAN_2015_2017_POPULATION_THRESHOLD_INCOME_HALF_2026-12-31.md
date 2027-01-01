@@ -1,0 +1,7 @@
+# Historical population threshold with half income sharing
+
+Fix income λ=1/2, vary population sharing continuously in [0,1]. Enumerate 810,000 affine lines for conditional historical 2015–17 composition-gap change. Min endpoint−1751808,414976 over1.024b. Max crossing 6843/8464≈.808483, exact zero at boundary, strict positive iff population fraction above threshold. Compare full income threshold1084/1409≈.76934 in R137. This is model sensitivity only, not actual residual correlation, official Gini or engineering.
+
+สรุปไทย: เมื่อรายได้ใช้ส่วนคลาดเคลื่อนร่วมเพียงครึ่งหนึ่ง เกณฑ์ประชากรสูงขึ้นเป็น 6843/8464 ในแบบจำลองเท่านั้น ไม่ใช่ข้อสรุปจากการวัดความสัมพันธ์จริง.
+
+Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), historical numerical facts inherited [R137 code](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/3e8c0851993623a9f32d2884b62655bbb8eeb1bb/scripts/civilian_r137_population_threshold.mjs), source tables not reopened, no rights transfer. [Result](./CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_HALF_2026-12-31.json), `node scripts/civilian_r138_half_income_threshold.mjs`; V8 checked. Next income quarter threshold. Review pending.

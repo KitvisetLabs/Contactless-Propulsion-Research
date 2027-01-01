@@ -1,0 +1,30 @@
+{
+  "areas": [
+    {
+      "name": "Chiang Mai",
+      "sample": 2018,
+      "his_mc": 31.2,
+      "od_mc": 29.81,
+      "his_minus_od_pp": 1.3900000000000006
+    },
+    {
+      "name": "Udon Thani",
+      "sample": 1201,
+      "his_mc": 53.7,
+      "od_mc": 29.53,
+      "his_minus_od_pp": 24.17
+    },
+    {
+      "name": "Hat Yai",
+      "sample": 1724,
+      "his_mc": 48.9,
+      "od_mc": 17.64,
+      "his_minus_od_pp": 31.259999999999998
+    }
+  ],
+  "chiang_mai_minus_udon_his_pp": -22.500000000000004,
+  "chiang_mai_minus_udon_od_pp": 0.2799999999999976,
+  "rank_reversal_descriptive": true,
+  "not_population_estimate": true,
+  "source": "Transconsult Co., Ltd. and Chotichinda Consultants Co., Ltd. for OTP, The Study of Travel Data Analytics on Provincial Public Transportation, Executive Summary Report, April 2025, §§4.1,4.4,4.11, tables 4.1-1/2, 4.4-1/2, 4.11-1/2. https://www.otp.go.th/uploads/tiny_uploads/OTP%20Report/TTIC/2566_A%20Study%20and%20Analysis%20of%20Public%20Transport%20%2820260313%29/Ex%20Sum/OTP-PTD_EXSUM%20EN_FULL%20REPORT.pdf ; accessed 2026-12-29. Reuse rights not verified; reference and numerical facts only."
+}

@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — absolute rounding margin difference
+
+Exact same-source ratio enclosure [R268](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/023b12a92f536831b902b2d6e30647596310fcf0/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_REFINED_ATANH_RATIO_2026-12-31.json) blob a0f42505cdb53161f89159d2dd07da165932f80c. Absolute strict margin difference (12-decimal minus 13-decimal) equals exactly 3/20000000000000 = 1500×10^-16; no actual household welfare. Historical NSO metadata: [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). Next identify active boundary sides and explain shared endpoint cancellation if applicable.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ABSOLUTE_ROUNDING_MARGIN_DIFFERENCE_2026-12-31.json), `node scripts/civilian_r280_absolute_rounding_margin_difference.mjs`; V8 checked.

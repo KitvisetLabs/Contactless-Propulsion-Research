@@ -1,0 +1,3 @@
+# 15:55 civilian research PR #5 handoff
+
+[Primary network discrepancy](CIVILIAN_ROAD_TRAFFIC_PRIMARY_SERIES_DISCREPANCY_2026-12-29.md) preserves two source versions and rejects unsupported rounding explanation. Exact V8 tests pass. I-001/I-002/I-003/I-004/I-006 technical lanes not advanced, no hardware or test claims; I-005 benign service comparison advances aggregate vehicle-mile denominators; I-007 provenance/contradictory evidence register advances, review exact series versions next. Independent review pending. Canonical standalone program unchanged, historical I distinct from cross-repo A–H. No design, merge or unverified performance claim.

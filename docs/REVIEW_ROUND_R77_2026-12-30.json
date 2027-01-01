@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R77",
+  "base": "be41b0126380cf5d1c64190968a56d90acee1d1b",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2025_H2_UNEQUAL_WEIGHT_ANALYTIC_THRESHOLD_2026-12-30.json",
+    "docs/CIVILIAN_2025_H2_UNEQUAL_WEIGHT_ANALYTIC_THRESHOLD_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R77_2026-12-30.md",
+    "docs/REVIEW_ROUND_R77_2026-12-30.json",
+    "scripts/civilian_2025_h2_unequal_weight_analytic_threshold.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

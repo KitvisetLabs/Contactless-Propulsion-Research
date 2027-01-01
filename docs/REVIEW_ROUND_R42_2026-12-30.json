@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R42",
+  "base": "4a0e921d9837148da51b7b3a1b8466ceec56da31",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R42_2026-12-30.md",
+    "docs/CIVILIAN_THAILAND_2025_H1_REGIONAL_JOINT_COUNT_ENVELOPE_2026-12-30.json",
+    "docs/CIVILIAN_THAILAND_2025_H1_REGIONAL_JOINT_COUNT_ENVELOPE_2026-12-30.md",
+    "docs/REVIEW_ROUND_R42_2026-12-30.json",
+    "scripts/civilian_thailand_2025_h1_joint_count_envelope.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

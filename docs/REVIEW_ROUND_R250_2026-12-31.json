@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R250",
+  "base": "7dc5cc3e4b499fdc7ce0e9a112596cedf1a645ff",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SYMMETRIC_PERTURBATION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SYMMETRIC_PERTURBATION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R250_2026-12-31.md",
+    "docs/REVIEW_ROUND_R250_2026-12-31.json",
+    "scripts/civilian_r250_symmetric_perturbation.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

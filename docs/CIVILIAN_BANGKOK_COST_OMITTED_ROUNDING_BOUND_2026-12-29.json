@@ -1,0 +1,19 @@
+{
+  "source": "KitvisetLabs R05 context-and-state/cost-service groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/cac198d9ae83e3177dd28c37276ab8e505702d34/research/integration/CROSS_PROJECT_INTEGRATION_R05.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; Thailand OTP Bangkok Travel Demand Survey 2022 executive report Oct2023 mode share PDF25 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=25 and annual out-of-pocket PDF28 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=28 ; A21 Consultant/PlanPro/TransConsult, selected public numbers reference only.",
+  "result": {
+    "knownCostBounds": [
+      35.37675,
+      36.64575
+    ],
+    "unknownShareBounds": [
+      0.022500000000000187,
+      0.03149999999999964
+    ],
+    "unknownContributionBounds": [
+      0,
+      1.1232499999999987
+    ],
+    "unknownConditionalMeanUpper": 49.922222222221755,
+    "scope": "nearest rounding ±0.05pp, ±0.5 baht, nonnegative costs, compatible denominator only; conservative"
+  }
+}

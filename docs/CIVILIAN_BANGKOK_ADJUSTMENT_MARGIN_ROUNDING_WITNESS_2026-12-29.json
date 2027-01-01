@@ -1,0 +1,146 @@
+{
+  "source": "Thailand OTP, Bangkok Travel Demand Survey 2022 executive summary Oct 2023 [Table4-6 PDF50](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=50), accessed 2026-12-29 official indexed page. Selected historical aggregate numeric cells; original rounding witness.",
+  "result": {
+    "results": [
+      {
+        "stage": "HTS",
+        "printed": [
+          [
+            71,
+            15,
+            61,
+            8
+          ],
+          [
+            341,
+            27,
+            177,
+            22
+          ],
+          [
+            324,
+            21,
+            283,
+            29
+          ],
+          [
+            627,
+            61,
+            470,
+            41
+          ]
+        ],
+        "witnessThousandths": [
+          [
+            707,
+            147,
+            608,
+            76
+          ],
+          [
+            3408,
+            270,
+            1768,
+            222
+          ],
+          [
+            3237,
+            208,
+            2830,
+            294
+          ],
+          [
+            6270,
+            611,
+            4698,
+            407
+          ]
+        ],
+        "attempts": 878,
+        "rowSums": [
+          1538,
+          5668,
+          6569,
+          11986
+        ],
+        "colSums": [
+          13622,
+          1236,
+          9904,
+          999
+        ],
+        "grand": 25761
+      },
+      {
+        "stage": "adjusted",
+        "printed": [
+          [
+            78,
+            54,
+            42,
+            28
+          ],
+          [
+            375,
+            101,
+            124,
+            78
+          ],
+          [
+            356,
+            79,
+            198,
+            100
+          ],
+          [
+            690,
+            226,
+            329,
+            143
+          ]
+        ],
+        "witnessThousandths": [
+          [
+            777,
+            544,
+            419,
+            277
+          ],
+          [
+            3748,
+            1010,
+            1239,
+            779
+          ],
+          [
+            3557,
+            792,
+            1981,
+            999
+          ],
+          [
+            6897,
+            2257,
+            3290,
+            1433
+          ]
+        ],
+        "attempts": 241,
+        "rowSums": [
+          2017,
+          6776,
+          7329,
+          13877
+        ],
+        "colSums": [
+          14979,
+          4603,
+          6929,
+          3488
+        ],
+        "grand": 29999
+      }
+    ],
+    "synthetic": true
+  }
+}

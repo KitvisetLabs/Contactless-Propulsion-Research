@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R116",
+  "base": "f8708f82e33d7b6f19a663f8370e2c42bf10eaa0",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_GROUPED_INCOME_SHARE_COMPOSITION_2026-12-30.json",
+    "docs/CIVILIAN_2015_TO_2023_GROUPED_INCOME_SHARE_COMPOSITION_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R116_2026-12-30.md",
+    "docs/REVIEW_ROUND_R116_2026-12-30.json",
+    "scripts/civilian_r116_grouped_share_composition.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

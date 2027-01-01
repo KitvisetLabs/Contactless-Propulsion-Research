@@ -1,0 +1,7 @@
+# Civilian satisfaction aggregation denominator control
+
+Combine reported rounded area scores with equal-area, household-frame and sample-household weights as hypothetical descriptive proxies. Equal-area gives a different average than household-weighted, and the two household proxies happen to be near one another. Neither estimates respondent-level overall satisfaction without actual weights and respondent counts; ordinal scores not utility. Geographic comparison and equity evaluation need chosen estimand, not a single reweighted score. No engineering or operational advice.
+
+Source: Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 Table3-2 PDF20 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=20 and satisfaction area scores PDF28 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=28 ; selected isolated public facts, reference-only rights.
+
+[Structured result](CIVILIAN_BANGKOK_SATISFACTION_WEIGHTING_CONTROL_2026-12-29.json). Reproduce: `node scripts/civilian_bangkok_satisfaction_weighting.mjs`; V8 checked, independent review pending.

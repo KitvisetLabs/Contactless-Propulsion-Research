@@ -1,0 +1,34 @@
+{
+  "source": "Thailand OTP, Chulalongkorn and Srinakharinwirot Universities, Innovative Big Data Analytic Systems Development, Phase I Bangkok, indexed 2024 executive summary: [Figure 3.7-3(a), PDF136](https://www.otp.go.th/uploads/tiny_uploads/PDF/2567-10/POTP-01102024-01_Exe%20Sum%20Rep%20eng%20Big%20Data_comp.pdf#page=136), [Figure 3.7-4(a), PDF138](https://www.otp.go.th/uploads/tiny_uploads/PDF/2567-10/POTP-01102024-01_Exe%20Sum%20Rep%20eng%20Big%20Data_comp.pdf#page=138), [index PDF7](https://www.otp.go.th/uploads/tiny_uploads/PDF/2567-10/POTP-01102024-01_Exe%20Sum%20Rep%20eng%20Big%20Data_comp.pdf#page=7), accessed 2026-12-29 official indexed pages; references only, no rights established beyond selected numerical facts.",
+  "result": {
+    "source": {
+      "pc": {
+        "cost": 73.68,
+        "time": 84.21
+      },
+      "bus": {
+        "cost": 16.96,
+        "time": 38.48
+      },
+      "rrt": {
+        "cost": 40.93,
+        "time": 47.41
+      },
+      "srt": {
+        "cost": 1.84,
+        "time": 20.05
+      },
+      "ves": {
+        "cost": 5.76,
+        "time": 23.55
+      }
+    },
+    "costCross": 0.3867996930161167,
+    "timeCross": 0.673611111111111,
+    "middle": {
+      "cost": 21.384999999999998,
+      "time": 33.73
+    },
+    "hypotheticalOnly": true
+  }
+}

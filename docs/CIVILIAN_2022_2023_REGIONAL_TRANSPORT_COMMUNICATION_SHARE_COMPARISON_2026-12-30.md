@@ -1,0 +1,7 @@
+# Historical regional household transport/communication share comparison
+
+Official 2024 yearbook 2022–2023 nominal monthly household transport+communication expenditure and total expenditure, all five regions and national. Metro alone absolute increase among regions (+425 baht), but share of total falls19.9848→19.3576%; all regions and national share decline. Exact cross-product ranking avoids rounding. Distinguish broader combined transport/communication from transport alone; separate 2023 survey displays metro6212 vs yearbook6213 and northeast3498 vs3489, retained not reconciled. No inflation correction, causality, individual burden, forecast or vehicle technical claims. Historical public socioeconomic data only.
+
+Source: Thailand NSO Statistical Yearbook 2024 [Table8.4 pp239–240](https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2024_webPage/File%20SYB/2024/8/T%208.4%202024.pdf#page=1), verified direct table in R58, fresh reopen unavailable; separate 2023 survey [Table2 p21/PDF31](https://nso.go.th/nsoweb/storage/survey_detail/2024/20240508083032_89794.pdf#page=31) differs on metro and northeast combined values. No redistribution license established.
+
+[Structured result](CIVILIAN_2022_2023_REGIONAL_TRANSPORT_COMMUNICATION_SHARE_COMPARISON_2026-12-30.json), reproduce `node scripts/civilian_2022_2023_regional_transport_communication_share.mjs`; V8 independently evaluated, independent review pending.

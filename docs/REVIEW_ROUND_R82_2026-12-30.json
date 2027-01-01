@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R82",
+  "base": "4fcaa2e7e6cc437e738df6fffe3bbf2db208b644",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2023_2025_GROUPED_SHARE_JOINT_POINT_MONEY_2026-12-30.json",
+    "docs/CIVILIAN_2023_2025_GROUPED_SHARE_JOINT_POINT_MONEY_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R82_2026-12-30.md",
+    "docs/REVIEW_ROUND_R82_2026-12-30.json",
+    "scripts/civilian_r82_joint_point_money.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

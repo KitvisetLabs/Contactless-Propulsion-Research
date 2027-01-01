@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R51",
+  "base": "d4e08888b11c86bb1fd77bca74cbdc2fdb4e7b94",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_BANGKOK_2023_PUBLISHED_CLASS_WEIGHT_RECONCILIATION_2026-12-30.json",
+    "docs/CIVILIAN_BANGKOK_2023_PUBLISHED_CLASS_WEIGHT_RECONCILIATION_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R51_2026-12-30.md",
+    "docs/REVIEW_ROUND_R51_2026-12-30.json",
+    "scripts/civilian_bangkok_2023_class_weight_reconciliation.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

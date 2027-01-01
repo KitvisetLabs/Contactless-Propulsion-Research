@@ -1,0 +1,62 @@
+{
+  "sources": [
+    {
+      "creator": "UK DfT",
+      "version": "NTS 2025, updated 3 Dec 2026",
+      "url": "https://www.gov.uk/government/statistics/national-travel-survey-2025/nts-2025-mode-share-and-multi-modal-trips",
+      "locus": "NTS0705"
+    },
+    {
+      "creator": "UK DfT",
+      "version": "NTS 2025, updated 3 Dec 2026",
+      "url": "https://www.gov.uk/government/statistics/national-travel-survey-2025/nts-2025-household-car-availability-and-trends-in-car-trips",
+      "locus": "NTS0703"
+    }
+  ],
+  "rights": "Crown copyright 2026 OGL v3 https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "accessed": "2026-12-29",
+  "observations": {
+    "lowest": {
+      "total": 721,
+      "active": 268,
+      "private": 348,
+      "public": 105,
+      "household_no_car_pct": 44,
+      "household_two_plus_cars_pct": 15
+    },
+    "second_highest": {
+      "total": 903,
+      "private": 582
+    },
+    "highest": {
+      "total": 901,
+      "active": 284,
+      "public": 96,
+      "household_no_car_pct": 17,
+      "household_two_plus_cars_pct": 43
+    }
+  },
+  "derived": {
+    "lowest_private_share_pct": 48.26629680998613,
+    "second_highest_private_share_pct": 64.45182724252491,
+    "private_trip_gap": 234,
+    "all_trip_gap": 182,
+    "household_no_car_gap_pp": 27,
+    "two_plus_car_gap_pp": 28,
+    "lowest_mode_sum": 721
+  },
+  "checks": {
+    "lowest_mode_sum": true,
+    "private_gap": true,
+    "household_gap": true,
+    "multi_car_gap": true,
+    "private_share_less": true
+  },
+  "runtime": "JavaScript V8",
+  "unknown": {
+    "motorcycle_specific_income_trip_share": null,
+    "thai_matched_evidence": null,
+    "contactless_demand": null,
+    "energy": null
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R243",
+  "base": "7097e00f86ae6ea4c12d830e450ea9151325ff74",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_AFFINE_SCORE_SCALING_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_AFFINE_SCORE_SCALING_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R243_2026-12-31.md",
+    "docs/REVIEW_ROUND_R243_2026-12-31.json",
+    "scripts/civilian_r243_affine_score_scaling.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}

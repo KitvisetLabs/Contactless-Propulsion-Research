@@ -1,0 +1,7 @@
+# Historical conditional H2 — unequal-weight adverse cases
+
+R75 common weight direction theorem does not hold if numerator and denominator independently mix H1 with different weights. Enumerate λ_B,λ_D∈{0,.01,…,.99}, positive inferred H2 means, exact rational comparison. Counterexamples expense λ_B=.81,λ_D=.50 gives15.49196% (above H1 despite common-weight lower); consumption .83/.50 similarly; income .49/.63 gives12.09078% (below H1 despite common-weight higher). No reversal in income-minus-noncash or work scopes: full-year denominator lower than H1 and broad numerator higher, so independent feasible positive H2 denominators cannot reverse. These are synthetic sensitivity witnesses; no actual H2 weights or estimates, no individual burden or engineering.
+
+Source: Thailand NSO 2025 full-year Household Socio-Economic Survey [key results PDF2](https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260402154814_97144.pdf#page=2), half-year [income PDF12](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=12), [Table2 PDF25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), R75 values. Original arithmetic; no redistribution license established.
+
+[Structured result](CIVILIAN_2025_CONDITIONAL_H2_UNEQUAL_WEIGHT_COUNTEREXAMPLES_2026-12-30.json), reproduce `node scripts/civilian_2025_conditional_h2_unequal_weights.mjs`; V8 independently evaluated, independent review pending.

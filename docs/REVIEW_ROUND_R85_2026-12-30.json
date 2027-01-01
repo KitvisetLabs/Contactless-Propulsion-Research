@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R85",
+  "base": "161313c68a996adc139b3cd77e1eec75d3b1bb93",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2019_2021_2023_GROUPED_SHARE_JOINT_POINT_MEAN_2026-12-30.json",
+    "docs/CIVILIAN_2019_2021_2023_GROUPED_SHARE_JOINT_POINT_MEAN_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R85_2026-12-30.md",
+    "docs/REVIEW_ROUND_R85_2026-12-30.json",
+    "scripts/civilian_r85_historical_joint_mean.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

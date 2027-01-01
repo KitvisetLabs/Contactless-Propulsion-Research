@@ -1,0 +1,1 @@
+I-005 civilian service and I-007 source: two-measure aggregate rankings cross at different unknown weights. No matched utility claim. Legacy I-001–004/I-006 no new technical evidence, no construction/design/testing. Original mission personal no-contact automobile/motorcycle; conventional modes comparator only. Methodology unresolved; review pending.

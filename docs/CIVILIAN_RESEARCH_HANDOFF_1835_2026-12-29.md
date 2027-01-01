@@ -1,0 +1,3 @@
+# 18:35 ICT handoff
+
+I-005 civilian service/ I-007 evidence [distance-weight test](CIVILIAN_BANGKOK_DISTANCE_WEIGHTING_VALIDATION_2026-12-29.md). I-001–004/I-006 no new technical evidence. Legacy I independent of UQPU A–H. Conditional methodology tests adverse denominator alternatives; model validation does not establish actual individual behavior. Reviewer reproduce means and find exact weights. No vehicle or hardware engineering.

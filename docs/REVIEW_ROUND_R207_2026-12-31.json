@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R207",
+  "base": "91d26ebebf5e78e0a8eefd867e33d57d8b5256c3",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_CUMULATIVE_EXCESS_REDUCTION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_CUMULATIVE_EXCESS_REDUCTION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R207_2026-12-31.md",
+    "docs/REVIEW_ROUND_R207_2026-12-31.json",
+    "scripts/civilian_r207_cumulative_reduction.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

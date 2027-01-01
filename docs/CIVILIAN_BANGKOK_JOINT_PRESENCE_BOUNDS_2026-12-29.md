@@ -1,0 +1,7 @@
+# Civilian Bangkok — joint mode presence nonidentification
+
+Given source totals and hypothetical 1–3, 1–4 or 1–5 trips/person-day, joint car+motorcycle presence can range 0 to 5,968 person-day rows. Upper bound follows each joint row requires at least one car trip. Constructive endpoints reproduce all aggregate counts and nonempty row caps; no individual records reconstructed, just synthetic existence checks. Source does not state these caps or actual joint presence. A service bundle cannot infer shared users from trip counts alone. No preference, current performance, route or vehicle design. Next independently weighted source and paired measures.
+
+Source: Thailand OTP / Chulalongkorn / Srinakharinwirot Universities, Innovative Big Data Analytic Systems Development Phase I Bangkok, executive summary indexed 2024 [Table3.6-2 PDF130](https://www.otp.go.th/uploads/tiny_uploads/PDF/2567-10/POTP-01102024-01_Exe%20Sum%20Rep%20eng%20Big%20Data_comp.pdf#page=130). [Love Money R12 §3](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d957125d2901aadfa3366dd9440f0bff3b455b70/research/integration/CROSS_PROJECT_INTEGRATION_R12.md), KitvisetLabs original hypothetical cap-four construction. Accessed 2026-12-29; selected public aggregate facts only.
+
+[Structured result](CIVILIAN_BANGKOK_JOINT_PRESENCE_BOUNDS_2026-12-29.json), reproduce `node scripts/civilian_bangkok_joint_presence_bounds.mjs`; V8 verified, independent review pending.

@@ -1,0 +1,17 @@
+{
+  "denominator": 1024000000,
+  "threshold": [
+    1275,
+    1538
+  ],
+  "fraction": 0.8289986996098829,
+  "lo0": -1795200,
+  "lo1": 370304,
+  "active": {
+    "a": -1795200,
+    "b": 370304
+  },
+  "checks": 810000,
+  "boundaryNumerator": 0,
+  "strictPositive": "population fraction > threshold"
+}

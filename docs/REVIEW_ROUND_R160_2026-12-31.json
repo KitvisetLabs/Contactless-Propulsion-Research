@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R160",
+  "base": "c0b892e856ecfa89c4c41d5a166ad2865f82272c",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_ACTIVE_WITNESS_RATIONAL_EQUALITY_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_ACTIVE_WITNESS_RATIONAL_EQUALITY_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R160_2026-12-31.md",
+    "docs/REVIEW_ROUND_R160_2026-12-31.json",
+    "scripts/civilian_r160_witness_rational_equality.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

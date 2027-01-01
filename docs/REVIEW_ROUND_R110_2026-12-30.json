@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R110",
+  "base": "310493f9e82f4d174bff2e18c2977eb48947d61a",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_OPEN_ROUNDING_TOLERANCE_BUDGET_2026-12-30.json",
+    "docs/CIVILIAN_2015_TO_2023_OPEN_ROUNDING_TOLERANCE_BUDGET_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R110_2026-12-30.md",
+    "docs/REVIEW_ROUND_R110_2026-12-30.json",
+    "scripts/civilian_r110_open_tolerance_budget.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

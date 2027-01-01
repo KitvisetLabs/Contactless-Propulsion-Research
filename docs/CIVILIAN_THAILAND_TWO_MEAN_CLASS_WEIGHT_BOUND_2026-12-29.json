@@ -1,0 +1,62 @@
+{
+  "source": "Thailand National Statistical Office, 2023 SES [Table D PDF p64](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=64) and [Table7 PDF p90](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_45133.pdf#page=90); official published historical aggregate facts, no report redistribution or blanket permission implied.",
+  "result": {
+    "means": [
+      23695,
+      1770
+    ],
+    "total": [
+      19729,
+      19384,
+      14304,
+      28223,
+      41179,
+      14664,
+      16977,
+      23997,
+      22867,
+      16664
+    ],
+    "travel": [
+      1759,
+      1618,
+      991,
+      2076,
+      3610,
+      1056,
+      1074,
+      1792,
+      1679,
+      948
+    ],
+    "triples": 120,
+    "feasible": 36,
+    "min": {
+      "classes": [
+        1,
+        7,
+        9
+      ],
+      "weights": [
+        0.035745750602690425,
+        0.9455572832893334,
+        0.01869696610797611
+      ],
+      "targetWeight": 0
+    },
+    "max": {
+      "classes": [
+        2,
+        4,
+        9
+      ],
+      "weights": [
+        0.19557211817953196,
+        0.30563125428936144,
+        0.49879662753110654
+      ],
+      "targetWeight": 0.30563125428936144
+    },
+    "previous": 0.30879038317054847
+  }
+}

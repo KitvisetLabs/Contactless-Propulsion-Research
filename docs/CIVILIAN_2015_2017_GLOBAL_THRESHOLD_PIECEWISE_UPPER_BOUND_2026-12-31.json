@@ -1,0 +1,23 @@
+{
+  "knot": [
+    "9",
+    "10"
+  ],
+  "leftSlope": [
+    "-163207",
+    "1989508"
+  ],
+  "rightSlope": [
+    "-126697",
+    "1989508"
+  ],
+  "peakUpperReduction": [
+    "32859",
+    "19895080"
+  ],
+  "integratedUpperReduction": [
+    "32859",
+    "39790160"
+  ],
+  "actualResidual": null
+}

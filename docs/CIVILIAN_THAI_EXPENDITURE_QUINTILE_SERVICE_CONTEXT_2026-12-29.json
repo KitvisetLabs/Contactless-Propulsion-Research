@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "group": 1,
+      "food": 46.6,
+      "housing": 22.4,
+      "transport": 14.1,
+      "nonconsumption": 9.2,
+      "clothing": 4.5,
+      "education_recreation_religious": 2.3,
+      "medical": 0.9,
+      "food_housing_transport": 83.1,
+      "seven_share_sum": 100
+    },
+    {
+      "group": 5,
+      "food": 28.5,
+      "housing": 21.6,
+      "transport": 24.1,
+      "nonconsumption": 15.2,
+      "clothing": 5,
+      "education_recreation_religious": 4,
+      "medical": 1.6,
+      "food_housing_transport": 74.2,
+      "seven_share_sum": 100
+    }
+  ],
+  "transport_Q5_minus_Q1_pp": 10.000000000000002,
+  "food_Q5_minus_Q1_pp": -18.1,
+  "scope": "ranked by consumption expenditure per person, not income; reported household expense shares",
+  "source": "National Statistical Office Thailand, The 2024 Household Socio-Economic Survey, published 2025 (p.ii), §§3.3.6–3.3.7 and Figure3.7, pp.34–35, https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260128091234_49296.pdf ; accessed 2026-12-29. Reuse licence unverified; source numerical facts only."
+}

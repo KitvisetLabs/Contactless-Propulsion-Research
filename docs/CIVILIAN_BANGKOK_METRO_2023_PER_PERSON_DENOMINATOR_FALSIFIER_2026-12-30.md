@@ -1,0 +1,7 @@
+# Historical civilian metro — common per-person denominator falsifier
+
+Assume both displayed per-person means are ratios of corresponding per-household means to a single same exact size in each region, all four money means independently rounded nearest baht. Then implied size interval for displayed a/b is [(2a−1)/(2b+1),(2a+1)/(2b−1)]. Exact rational cross products show disjoint income/expense size intervals for metro, Bangkok, Nonthaburi, Pathum Thani; Samut Prakan overlaps. Metro income2.3683764–2.3685805 vs expense2.3747179–2.3749676. Both individually compatible with displayed2.4 size. Hence this simplistic common ratio-of-means convention cannot explain both columns with mere monetary rounding; actual averaging/weighting definition matters. Not evidence of NSO error, survey error, causal individual burden or engineering. Historical public household statistics only.
+
+Source: Thailand NSO 2023 Household Socio-Economic Survey analytical report [Table3 p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/), per-household and per-person income and household size; [Table6 p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/), per-household and per-person total expenditure. No redistribution license established.
+
+[Structured result](CIVILIAN_BANGKOK_METRO_2023_PER_PERSON_DENOMINATOR_FALSIFIER_2026-12-30.json), reproduce `node scripts/civilian_bangkok_metro_2023_per_person_denominator_falsifier.mjs`; V8 independently evaluated, independent review pending.

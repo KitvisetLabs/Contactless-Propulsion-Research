@@ -1,0 +1,74 @@
+{
+  "source": {
+    "creator": "UK Department for Energy Security and Net Zero",
+    "title": "UK Energy in Brief 2026",
+    "version": "2026 edition, published July 30 2026, printed p.36; 2025 provisional DESNZ estimate",
+    "url": "https://assets.publishing.service.gov.uk/media/6a6cb5f00c36759b5ccaa2f5/UK_Energy_in_Brief_2026.pdf#page=38",
+    "rights": "Crown copyright 2026; Open Government Licence v3.0 except third-party materials https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "accessed": "2026-12-29",
+    "unit_source": "DESNZ DUKES 2026 Annexes A-J https://assets.publishing.service.gov.uk/media/6a6a3b710c36759b5ccaa1e5/DUKES_2026_Annexes_A-J.pdf#page=10"
+  },
+  "values": [
+    {
+      "year": 2000,
+      "toe_per_million_pkm": 38.8,
+      "provisional": false,
+      "MJ_per_pkm": 1.6244783999999999,
+      "kWh_per_pkm": 0.4512439999999999
+    },
+    {
+      "year": 2010,
+      "toe_per_million_pkm": 36.4,
+      "provisional": false,
+      "MJ_per_pkm": 1.5239951999999999,
+      "kWh_per_pkm": 0.423332
+    },
+    {
+      "year": 2020,
+      "toe_per_million_pkm": 38.1,
+      "provisional": false,
+      "MJ_per_pkm": 1.5951708,
+      "kWh_per_pkm": 0.443103
+    },
+    {
+      "year": 2023,
+      "toe_per_million_pkm": 30.3,
+      "provisional": false,
+      "MJ_per_pkm": 1.2686004000000002,
+      "kWh_per_pkm": 0.352389
+    },
+    {
+      "year": 2024,
+      "toe_per_million_pkm": 30.4,
+      "provisional": false,
+      "MJ_per_pkm": 1.2727872,
+      "kWh_per_pkm": 0.353552
+    },
+    {
+      "year": 2025,
+      "toe_per_million_pkm": 31.2,
+      "provisional": true,
+      "MJ_per_pkm": 1.3062816,
+      "kWh_per_pkm": 0.362856
+    }
+  ],
+  "relative_changes": {
+    "relative_change_2000_2025_pct": -19.58762886597938,
+    "relative_change_2024_2025_pct": 2.6315789473684292
+  },
+  "checks": {
+    "all_conversion_consistent": true,
+    "provisional": true,
+    "lower_long_run": true,
+    "higher_recent": true
+  },
+  "runtime": "JavaScript V8",
+  "unknown": {
+    "car_mode_energy": null,
+    "motorcycle_mode_energy": null,
+    "thai_mode_energy": null,
+    "lifecycle_energy": null,
+    "contactless_energy": null,
+    "occupancy": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "source": "Thailand NSO 2023 H1 [Table7 PDF28](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=28), 2025 H1 [Table7 PDF30](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=30), R79 official displayed figures. Original arithmetic; no redistribution license established.",
+  "result": {
+    "vertices": 30,
+    "rows": [
+      {
+        "period": "2023H1",
+        "equal": {
+          "exact": [
+            1142400,
+            1152000
+          ],
+          "den": 4000000,
+          "numeric": [
+            0.2856,
+            0.288
+          ]
+        },
+        "population": {
+          "exact": [
+            1555568,
+            1573872
+          ],
+          "den": 4000000,
+          "numeric": [
+            0.388892,
+            0.393468
+          ]
+        }
+      },
+      {
+        "period": "2025H1",
+        "equal": {
+          "exact": [
+            1032000,
+            1041600
+          ],
+          "den": 4000000,
+          "numeric": [
+            0.258,
+            0.2604
+          ]
+        },
+        "population": {
+          "exact": [
+            1466770,
+            1485046
+          ],
+          "den": 4000000,
+          "numeric": [
+            0.3666925,
+            0.3712615
+          ]
+        }
+      }
+    ],
+    "scope": "conditional displayed rounding only"
+  }
+}

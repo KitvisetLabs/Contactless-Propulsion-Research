@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R126",
+  "base": "1524f9f0f8c266d3722707ddb70dac05fbf2a082",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_DIRECT_VS_CUMULATIVE_GAP_2026-12-31.json",
+    "docs/CIVILIAN_2015_TO_2023_DIRECT_VS_CUMULATIVE_GAP_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R126_2026-12-31.md",
+    "docs/REVIEW_ROUND_R126_2026-12-31.json",
+    "scripts/civilian_r126_chain.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}

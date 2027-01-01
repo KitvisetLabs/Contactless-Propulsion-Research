@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R189",
+  "base": "ac0f435cb16b3aa7465982d478da83d549c525aa",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_GAP_INTEGRAL_THIRD_REFINEMENT_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_GAP_INTEGRAL_THIRD_REFINEMENT_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R189_2026-12-31.md",
+    "docs/REVIEW_ROUND_R189_2026-12-31.json",
+    "scripts/civilian_r189_gap_integral_third_refinement.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

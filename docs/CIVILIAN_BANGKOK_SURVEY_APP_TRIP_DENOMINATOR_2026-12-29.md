@@ -1,0 +1,7 @@
+# Civilian Bangkok — survey app observation denominator resolved
+
+Separate §3.6 survey-app stream reports 13,260 person-day samples and 31,055 main trips. Twelve mode counts reconcile precisely to 31,055. Private car 5,968 =19.22% of sample main trips, motorcycle 7,895=25.42%; combined 44.64%. Ratio 2.342 trips per person-day sample; not distinct persons or city mode shares. The printed starting date 2011-11-01 and ending 2022-05-11 preserved; cannot independently verify date or weighting and cannot join with §3.7 one-operator inferred data or BTDS city shares. No individual records, contemporary traffic performance, technical design or route advice. Next inspect sample selection and design weights from §3.6.
+
+Source: Thailand OTP / Chulalongkorn / Srinakharinwirot Universities, Innovative Big Data Analytic Systems Development Phase I Bangkok, executive summary indexed 2024 [Table 3.6-2 PDF130](https://www.otp.go.th/uploads/tiny_uploads/PDF/2567-10/POTP-01102024-01_Exe%20Sum%20Rep%20eng%20Big%20Data_comp.pdf#page=130), retrieved 2026-12-29 indexed primary page. Selected public facts only; rights not established. BTDS [2022 executive summary](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf), separate study; earlier comparator cited with canonical handoffs.
+
+[Structured result](CIVILIAN_BANGKOK_SURVEY_APP_TRIP_DENOMINATOR_2026-12-29.json), reproduce `node scripts/civilian_bangkok_survey_app_trip_denominator.mjs`; V8 verified, independent review pending.

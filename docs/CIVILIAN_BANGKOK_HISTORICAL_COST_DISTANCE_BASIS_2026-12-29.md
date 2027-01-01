@@ -1,0 +1,7 @@
+# Civilian historical trip-cost versus distance basis
+
+Compare reported 2017 and 2022 main-mode costs and distances: trip expense changes differ from ratio-of-means expense per reported trip-distance proxy. Motorcycle 20% nominal trip-cost increase larger on distance basis because mean reported distance falls; car both decline. Study boundaries, pandemic, price level and cost mix differ; not actual trend of comparable persons or vehicle-km expense. R06 paired denominator discipline; no technical vehicle work.
+
+Source: KitvisetLabs R06 context_and_operator_path / paired_denominator groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c20c9b1d91e2487bfd1e787de0cae15bbaf5f733/research/integration/CROSS_PROJECT_INTEGRATION_R06.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; Thailand OTP / A21 Consultant, PlanPro, TransConsult Bangkok Travel Demand Survey 2022 annual report Oct2023 PDF23 distance https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=23 and PDF28 expenses https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=28 ; selected historical public facts, reference-only rights.
+
+[Structured result](CIVILIAN_BANGKOK_HISTORICAL_COST_DISTANCE_BASIS_2026-12-29.json). Reproduce: `node scripts/civilian_bangkok_historical_cost_distance_basis.mjs`; V8 checked, independent review pending.

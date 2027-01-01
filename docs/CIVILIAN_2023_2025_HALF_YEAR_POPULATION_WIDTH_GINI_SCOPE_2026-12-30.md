@@ -1,0 +1,7 @@
+# Historical civilian income group curve — population-width denominator sensitivity
+
+Using displayed population group widths rather than equal household group widths in trapezoid construction, matched H1 grouped curve Gini-style area index .391180→.368977 vs equal-household .2868→.2592. Same direction but levels differ by >.1; neither population-width aggregate construct nor inferred per-person income from rounded shares is an official microdata Gini. Published official five-group Gini .286/.260 aligns more closely equal-group widths. FY2023 separately .390033 vs .2844; do not substitute. Individual distribution within groups not known, no transport spending by income group inferred. Historical public socioeconomic statistics only.
+
+Source: Thailand NSO 2023 H1 Household Socio-Economic Survey [Table7 PDF28](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=28), fresh direct official population and income shares; 2025 H1 [Table7 PDF30](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=30), includes 2023 full-year separate. Original arithmetic; no redistribution license established.
+
+[Structured result](CIVILIAN_2023_2025_HALF_YEAR_POPULATION_WIDTH_GINI_SCOPE_2026-12-30.json), reproduce `node scripts/civilian_2023_2025_half_year_population_width_gini.mjs`; V8 independently evaluated, independent review pending.

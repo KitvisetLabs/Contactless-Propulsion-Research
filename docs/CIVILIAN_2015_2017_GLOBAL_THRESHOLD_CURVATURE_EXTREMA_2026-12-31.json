@@ -1,0 +1,10 @@
+{
+  "checks": 10200,
+  "extremalF": "(3±sqrt(3))/6",
+  "absoluteCurvature": "sqrt(3)/18",
+  "squaredBound": [
+    1,
+    108
+  ],
+  "actualResidual": null
+}

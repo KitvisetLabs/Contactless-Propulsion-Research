@@ -1,0 +1,36 @@
+{
+  "source": "Thailand OTP, Bangkok Travel Demand Survey 2022 executive summary Oct 2023 [household income vs vehicle ownership chart PDF24](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=24), accessed 2026-12-29 official indexed page. Selected public aggregate ownership percentages, source rights not established; original conditional rounding.",
+  "result": {
+    "rows": [
+      {
+        "label": "lowest printed income",
+        "printed": [
+          47,
+          32,
+          13,
+          9
+        ],
+        "sum": 101,
+        "carAnyBounds": [
+          21,
+          22
+        ]
+      },
+      {
+        "label": "highest printed income",
+        "printed": [
+          0,
+          4,
+          39,
+          57
+        ],
+        "sum": 100,
+        "carAnyBounds": [
+          95,
+          96.5
+        ]
+      }
+    ],
+    "actualWeight": null
+  }
+}

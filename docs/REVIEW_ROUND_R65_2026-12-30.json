@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R65",
+  "base": "a0267eab36797fe1e15453b108fb7e5e813fb4b9",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_PER_PERSON_DENOMINATOR_FALSIFIER_2026-12-30.json",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_PER_PERSON_DENOMINATOR_FALSIFIER_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R65_2026-12-30.md",
+    "docs/REVIEW_ROUND_R65_2026-12-30.json",
+    "scripts/civilian_bangkok_metro_2023_per_person_denominator_falsifier.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

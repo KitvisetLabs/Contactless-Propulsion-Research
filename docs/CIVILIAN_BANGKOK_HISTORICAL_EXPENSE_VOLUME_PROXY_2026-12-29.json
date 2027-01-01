@@ -1,0 +1,42 @@
+{
+  "source": "KitvisetLabs R06 context_and_operator_path / paired_denominator groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c20c9b1d91e2487bfd1e787de0cae15bbaf5f733/research/integration/CROSS_PROJECT_INTEGRATION_R06.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; Thailand OTP main road traffic relief Bangkok report Fig3-2 PDF58 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project06/07_Summary_Report_Eng_compressed.pdf#page=58 shares ; OTP Bangkok Travel Demand Survey 2022 annual A21 Consultant/PlanPro/TransConsult PDF16 totals https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=16 and PDF28 expense means; historical facts, reference only.",
+  "result": {
+    "rows": [
+      {
+        "mode": "car",
+        "shares": [
+          0.399,
+          0.496
+        ],
+        "costs": [
+          61,
+          55
+        ],
+        "nominalMillionBahtDay": [
+          793.4514,
+          703.8240000000001
+        ],
+        "change": -89.62739999999997,
+        "relative": -0.11295890334304026
+      },
+      {
+        "mode": "motorcycle",
+        "shares": [
+          0.238,
+          0.319
+        ],
+        "costs": [
+          10,
+          12
+        ],
+        "nominalMillionBahtDay": [
+          77.588,
+          98.7624
+        ],
+        "change": 21.174400000000006,
+        "relative": 0.27290818167757913
+      }
+    ],
+    "scope": "conditional products of historical trip totals, mode shares and mean expenses; not comparable actual expenditures"
+  }
+}

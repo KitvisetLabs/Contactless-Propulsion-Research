@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R227",
+  "base": "2ea73d59ec7b478c717ddf362e038dd49069ae87",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PEAK_UPPER_KNOT_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PEAK_UPPER_KNOT_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R227_2026-12-31.md",
+    "docs/ETHICAL_METHODOLOGY_NONCOERCION_DIGNITY_2027-01-01.md",
+    "docs/REVIEW_ROUND_R227_2026-12-31.json",
+    "scripts/civilian_r227_peak_upper_knot.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "Non-force existing branch, no merge, no rebase."
+}

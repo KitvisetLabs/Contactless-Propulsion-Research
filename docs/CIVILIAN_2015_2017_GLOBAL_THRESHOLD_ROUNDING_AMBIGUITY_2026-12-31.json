@@ -1,0 +1,114 @@
+{
+  "rows": [
+    {
+      "digits": 1,
+      "lowerRounded": "7",
+      "upperRounded": "7",
+      "same": true
+    },
+    {
+      "digits": 2,
+      "lowerRounded": "75",
+      "upperRounded": "75",
+      "same": true
+    },
+    {
+      "digits": 3,
+      "lowerRounded": "747",
+      "upperRounded": "747",
+      "same": true
+    },
+    {
+      "digits": 4,
+      "lowerRounded": "7471",
+      "upperRounded": "7471",
+      "same": true
+    },
+    {
+      "digits": 5,
+      "lowerRounded": "74711",
+      "upperRounded": "74711",
+      "same": true
+    },
+    {
+      "digits": 6,
+      "lowerRounded": "747105",
+      "upperRounded": "747105",
+      "same": true
+    },
+    {
+      "digits": 7,
+      "lowerRounded": "7471054",
+      "upperRounded": "7471054",
+      "same": true
+    },
+    {
+      "digits": 8,
+      "lowerRounded": "74710538",
+      "upperRounded": "74710538",
+      "same": true
+    },
+    {
+      "digits": 9,
+      "lowerRounded": "747105380",
+      "upperRounded": "747105380",
+      "same": true
+    },
+    {
+      "digits": 10,
+      "lowerRounded": "7471053798",
+      "upperRounded": "7471053798",
+      "same": true
+    },
+    {
+      "digits": 11,
+      "lowerRounded": "74710537978",
+      "upperRounded": "74710537978",
+      "same": true
+    },
+    {
+      "digits": 12,
+      "lowerRounded": "747105379785",
+      "upperRounded": "747105379785",
+      "same": true
+    },
+    {
+      "digits": 13,
+      "lowerRounded": "7471053797847",
+      "upperRounded": "7471053797847",
+      "same": true
+    },
+    {
+      "digits": 14,
+      "lowerRounded": "74710537978466",
+      "upperRounded": "74710537978467",
+      "same": false
+    },
+    {
+      "digits": 15,
+      "lowerRounded": "747105379784664",
+      "upperRounded": "747105379784666",
+      "same": false
+    },
+    {
+      "digits": 16,
+      "lowerRounded": "7471053797846642",
+      "upperRounded": "7471053797846656",
+      "same": false
+    },
+    {
+      "digits": 17,
+      "lowerRounded": "74710537978466423",
+      "upperRounded": "74710537978466564",
+      "same": false
+    },
+    {
+      "digits": 18,
+      "lowerRounded": "747105379784664227",
+      "upperRounded": "747105379784665642",
+      "same": false
+    }
+  ],
+  "lastUnambiguousHalfUpDigits": 13,
+  "actualResidual": null
+}

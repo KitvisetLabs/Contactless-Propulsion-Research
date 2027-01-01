@@ -1,0 +1,9 @@
+# Historical civilian aggregate active witness identity comparison
+
+Retain exact residual vertex indices and tie IDs from two independent enumerations (810,000 lines each) at 9/10 and90001/100000 income fractions. At9/10 threshold10953/14120 exactly two zero-boundary witnesses (x,z,w,v)=(0,5,24,29),(0,11,24,29). At0.90001 threshold328589671/423600010 unique zero-boundary witness (0,11,24,29); original selected first at tie has z=[−1,1,1,0,−1], second z=[−1,0,1,1,−1]; other roles unchanged. Thus sampled exact witness-set change and tie at candidate, not proof of unique continuous crossing. These are synthetic residual vertices, not observed actual household residuals/covariance. Civilian history only, no engineering.
+
+สรุปไทย: ที่ 0.9 มีพยานคุมเกณฑ์สองชุดเสมอกัน แต่ที่ 0.90001 เหลือชุดเดียว โดยเปลี่ยนดัชนีส่วนคลาดเคลื่อนรายได้เดิม ไม่ใช่ข้อมูลรายครัวเรือนจริง.
+
+Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69); historical numeric facts only, source not reopened, no raw table redistribution. [R157 exact code](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/4d6a8cbd3593c3b4d6548a3171c87feb53b03645/scripts/civilian_r157_nine_tenths_threshold.mjs), [R158 exact code](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/364d92944bcacc7b291e274601c399331ca1ea68/scripts/civilian_r158_90001_100000_threshold.mjs). Next exact rational equality of two witness lines and local comparison.
+
+[Result](./CIVILIAN_2015_2017_THRESHOLD_ACTIVE_VERTEX_IDENTITY_2026-12-31.json), `node scripts/civilian_r159_active_vertex_identity.mjs`; V8 checked. Review pending.

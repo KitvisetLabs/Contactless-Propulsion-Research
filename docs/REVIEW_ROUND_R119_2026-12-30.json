@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R119",
+  "base": "9ba46b0407c4be00411ebaa5d1c7a7513aa51332",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_GROUPED_MATCHED_ROUNDING_TEMPORAL_SENSITIVITY_2026-12-30.json",
+    "docs/CIVILIAN_2015_TO_2023_GROUPED_MATCHED_ROUNDING_TEMPORAL_SENSITIVITY_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R119_2026-12-30.md",
+    "docs/REVIEW_ROUND_R119_2026-12-30.json",
+    "scripts/civilian_r119_matched_temporal.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

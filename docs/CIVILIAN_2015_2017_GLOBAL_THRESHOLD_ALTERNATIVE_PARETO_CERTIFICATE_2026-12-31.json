@@ -1,0 +1,52 @@
+{
+  "dominance": [
+    {
+      "candidate": "left",
+      "compared": "right",
+      "area": -1,
+      "betterWidth": false,
+      "dominates": false
+    },
+    {
+      "candidate": "left",
+      "compared": "midpoint",
+      "area": -1,
+      "betterWidth": false,
+      "dominates": false
+    },
+    {
+      "candidate": "right",
+      "compared": "left",
+      "area": 1,
+      "betterWidth": true,
+      "dominates": true
+    },
+    {
+      "candidate": "right",
+      "compared": "midpoint",
+      "area": -1,
+      "betterWidth": true,
+      "dominates": false
+    },
+    {
+      "candidate": "midpoint",
+      "compared": "left",
+      "area": 1,
+      "betterWidth": true,
+      "dominates": true
+    },
+    {
+      "candidate": "midpoint",
+      "compared": "right",
+      "area": 1,
+      "betterWidth": false,
+      "dominates": false
+    }
+  ],
+  "frontier": [
+    "right",
+    "midpoint"
+  ],
+  "globalPeakChange": 0,
+  "actualResidual": null
+}

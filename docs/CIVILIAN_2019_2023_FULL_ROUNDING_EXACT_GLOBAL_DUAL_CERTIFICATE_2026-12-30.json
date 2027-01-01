@@ -1,0 +1,53 @@
+{
+  "source": "Thailand NSO [2023 Household Socio-Economic Survey Table I PDF p69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), R85 official table transcription reused. R96 heterogeneous group rounding solver; historical numerical data only.",
+  "result": [
+    {
+      "period": "2019FY",
+      "minimumPP": "50383147/2295405700",
+      "value": 0.02194956081184254,
+      "nationalOffset": 0.5,
+      "pivot": 10305,
+      "slope": "-59080",
+      "mCoeff": "1722644/15541",
+      "constant": "35732852/1",
+      "exact": {
+        "feasible": true,
+        "bounds": [
+          "37802000/1",
+          "584207656233304797358696/15440110597639315"
+        ]
+      },
+      "below": {
+        "feasible": false,
+        "bounds": [
+          "945050001477/25000",
+          "58420765608257843770454100697/1544011059763931500000"
+        ]
+      }
+    },
+    {
+      "period": "2023FY",
+      "minimumPP": "10959611/1369126100",
+      "value": 0.008004822200088071,
+      "nationalOffset": 0.5,
+      "pivot": 12413,
+      "slope": "-66870",
+      "mCoeff": "2038746/18427",
+      "constant": "40690536/1",
+      "exact": {
+        "feasible": true,
+        "bounds": [
+          "43062000/1",
+          "528944450513413251997348/12279236961840665"
+        ]
+      },
+      "below": {
+        "feasible": false,
+        "bounds": [
+          "4306200006687/100000",
+          "26447222518723070326857951743/613961848092033250000"
+        ]
+      }
+    }
+  ]
+}

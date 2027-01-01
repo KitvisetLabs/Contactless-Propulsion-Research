@@ -1,0 +1,362 @@
+[
+  {
+    "from": 2015,
+    "to": 2017,
+    "cases": [
+      {
+        "mode": "population",
+        "sharedFraction": 0,
+        "populationChange": [
+          -19320,
+          124792
+        ],
+        "gapChange": [
+          -28728,
+          44600
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "population",
+        "sharedFraction": 0.5,
+        "populationChange": [
+          -2392,
+          107864
+        ],
+        "gapChange": [
+          -11820,
+          27652
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "population",
+        "sharedFraction": 1,
+        "populationChange": [
+          14536,
+          90960
+        ],
+        "gapChange": [
+          5088,
+          10704
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "income",
+        "sharedFraction": 0,
+        "populationChange": [
+          -19320,
+          124792
+        ],
+        "gapChange": [
+          -28728,
+          44600
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "income",
+        "sharedFraction": 0.5,
+        "populationChange": [
+          -272,
+          105744
+        ],
+        "gapChange": [
+          -27372,
+          43204
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "income",
+        "sharedFraction": 1,
+        "populationChange": [
+          18776,
+          86768
+        ],
+        "gapChange": [
+          -26024,
+          41968
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      }
+    ]
+  },
+  {
+    "from": 2017,
+    "to": 2019,
+    "cases": [
+      {
+        "mode": "population",
+        "sharedFraction": 0,
+        "populationChange": [
+          -401952,
+          -257376
+        ],
+        "gapChange": [
+          17376,
+          91296
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "population",
+        "sharedFraction": 0.5,
+        "populationChange": [
+          -384696,
+          -274632
+        ],
+        "gapChange": [
+          34612,
+          74020
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "population",
+        "sharedFraction": 1,
+        "populationChange": [
+          -368184,
+          -291192
+        ],
+        "gapChange": [
+          51208,
+          57544
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "income",
+        "sharedFraction": 0,
+        "populationChange": [
+          -401952,
+          -257376
+        ],
+        "gapChange": [
+          17376,
+          91296
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "income",
+        "sharedFraction": 0.5,
+        "populationChange": [
+          -382896,
+          -276432
+        ],
+        "gapChange": [
+          18756,
+          89876
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "income",
+        "sharedFraction": 1,
+        "populationChange": [
+          -363864,
+          -295408
+        ],
+        "gapChange": [
+          20136,
+          88592
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      }
+    ]
+  },
+  {
+    "from": 2019,
+    "to": 2021,
+    "cases": [
+      {
+        "mode": "population",
+        "sharedFraction": 0,
+        "populationChange": [
+          -59336,
+          85864
+        ],
+        "gapChange": [
+          71888,
+          146640
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "population",
+        "sharedFraction": 0.5,
+        "populationChange": [
+          -42096,
+          68624
+        ],
+        "gapChange": [
+          89108,
+          129380
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "population",
+        "sharedFraction": 1,
+        "populationChange": [
+          -24960,
+          51408
+        ],
+        "gapChange": [
+          106304,
+          112224
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "income",
+        "sharedFraction": 0,
+        "populationChange": [
+          -59336,
+          85864
+        ],
+        "gapChange": [
+          71888,
+          146640
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "income",
+        "sharedFraction": 0.5,
+        "populationChange": [
+          -40288,
+          66816
+        ],
+        "gapChange": [
+          73348,
+          145140
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "income",
+        "sharedFraction": 1,
+        "populationChange": [
+          -21272,
+          47880
+        ],
+        "gapChange": [
+          74728,
+          143880
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      }
+    ]
+  },
+  {
+    "from": 2021,
+    "to": 2023,
+    "cases": [
+      {
+        "mode": "population",
+        "sharedFraction": 0,
+        "populationChange": [
+          -296272,
+          -150512
+        ],
+        "gapChange": [
+          154680,
+          230536
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "population",
+        "sharedFraction": 0.5,
+        "populationChange": [
+          -278704,
+          -168080
+        ],
+        "gapChange": [
+          172228,
+          212948
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "population",
+        "sharedFraction": 1,
+        "populationChange": [
+          -261912,
+          -184920
+        ],
+        "gapChange": [
+          189104,
+          196192
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "income",
+        "sharedFraction": 0,
+        "populationChange": [
+          -296272,
+          -150512
+        ],
+        "gapChange": [
+          154680,
+          230536
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "income",
+        "sharedFraction": 0.5,
+        "populationChange": [
+          -277248,
+          -169536
+        ],
+        "gapChange": [
+          156300,
+          228876
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      },
+      {
+        "mode": "income",
+        "sharedFraction": 1,
+        "populationChange": [
+          -258320,
+          -188384
+        ],
+        "gapChange": [
+          157680,
+          227616
+        ],
+        "denominator": 16000000,
+        "vertexQuadruplesImplicit": 810000
+      }
+    ]
+  }
+]

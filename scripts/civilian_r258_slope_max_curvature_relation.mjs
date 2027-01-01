@@ -1,0 +1,1 @@
+let rows=[],checks=0;for(let d=1n;d<=100n;d++)for(let n=0n;n<=d;n++){let sn=n*(d-n),sd=d*d,cn=sn*(d-2n*n),cd=d**3n;if(sd-4n*sn!==(d-2n*n)**2n||cn*cn*sd**3n!==sn*sn*(sd-4n*sn)*cd*cd)throw Error("scope");checks+=2}console.log(JSON.stringify({checks,slopeMaximum:[1,4],curvatureSquaredRelation:"C^2=S^2(1-4S)",curvatureExtremalSlope:[1,6],actualResidual:null}));

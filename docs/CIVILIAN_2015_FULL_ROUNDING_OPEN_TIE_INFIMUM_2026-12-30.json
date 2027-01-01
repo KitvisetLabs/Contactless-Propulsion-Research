@@ -1,0 +1,32 @@
+{
+  "source": "Thailand NSO [Table I 2015/2017/2019 PDF page9](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), R105 official indexed source printed32; R107 exact optimum. Historical numeric facts only.",
+  "result": [
+    {
+      "period": "2015FY",
+      "strict": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "feasible": true,
+      "alpha": "7007980442902/49250543761561",
+      "populationUnits": [
+        "322938959641891864/640257068900293",
+        "7315201626162829539363/16749765179500565173",
+        "6697040058515753643642/16749765179500565173",
+        "221017666830358551/640257068900293",
+        "404372259167846465860/1288443475346197321"
+      ],
+      "populationPercent": [
+        25.219476311020863,
+        21.836728896700123,
+        19.991444616525193,
+        17.260072365150066,
+        15.692277810603759
+      ],
+      "maxAdjustmentPP": 0.03992763484993489
+    }
+  ]
+}

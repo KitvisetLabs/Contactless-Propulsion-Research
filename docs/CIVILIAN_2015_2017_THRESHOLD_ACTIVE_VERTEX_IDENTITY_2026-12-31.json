@@ -1,0 +1,139 @@
+{
+  "cases": [
+    {
+      "denominator": 640000000,
+      "threshold": [
+        10953,
+        14120
+      ],
+      "fraction": 0.7757082152974504,
+      "lo0": -1051488,
+      "lo1": 304032,
+      "active": {
+        "a": -1051488,
+        "b": 304032,
+        "x": 0,
+        "z": 5,
+        "w": 24,
+        "v": 29
+      },
+      "checks": 810000,
+      "boundaryNumerator": 0,
+      "comparisonArithmetic": "BigInt cross-products and boundary",
+      "ties": 2,
+      "tieIDs": [
+        [
+          0,
+          5,
+          24,
+          29
+        ],
+        [
+          0,
+          11,
+          24,
+          29
+        ]
+      ],
+      "activeVertices": {
+        "x": [
+          1,
+          1,
+          0,
+          -1,
+          -1
+        ],
+        "z": [
+          -1,
+          1,
+          1,
+          0,
+          -1
+        ],
+        "w": [
+          1,
+          -1,
+          -1,
+          0,
+          1
+        ],
+        "v": [
+          -1,
+          -1,
+          0,
+          1,
+          1
+        ]
+      },
+      "strictPositive": "population fraction > threshold"
+    },
+    {
+      "denominator": 6400000000000,
+      "threshold": [
+        328589671,
+        423600010
+      ],
+      "fraction": 0.7757074203090788,
+      "lo0": -10514869472,
+      "lo1": 3040330848,
+      "active": {
+        "a": -10514869472,
+        "b": 3040330848,
+        "x": 0,
+        "z": 11,
+        "w": 24,
+        "v": 29
+      },
+      "checks": 810000,
+      "boundaryNumerator": 0,
+      "comparisonArithmetic": "BigInt cross-products and boundary",
+      "ties": 1,
+      "tieIDs": [
+        [
+          0,
+          11,
+          24,
+          29
+        ]
+      ],
+      "activeVertices": {
+        "x": [
+          1,
+          1,
+          0,
+          -1,
+          -1
+        ],
+        "z": [
+          -1,
+          0,
+          1,
+          1,
+          -1
+        ],
+        "w": [
+          1,
+          -1,
+          -1,
+          0,
+          1
+        ],
+        "v": [
+          -1,
+          -1,
+          0,
+          1,
+          1
+        ]
+      },
+      "strictPositive": "population fraction > threshold"
+    }
+  ],
+  "vertexRoles": {
+    "x": "old population residual",
+    "z": "old income residual",
+    "w": "new independent income residual",
+    "v": "new independent population residual"
+  },
+  "actualResidual": null
+}

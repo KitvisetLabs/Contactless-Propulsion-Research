@@ -1,0 +1,59 @@
+{
+  "source": "Thailand OTP / A21 Consultant, PlanPro Corp., TransConsult, Bangkok Travel Demand Survey Executive Summary Report October 2023, Table4-36 and4-37 PDF p.74 (printed68), https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=74 ; source explicitly BTDM (2022) modeled outputs, indexed primary table verified; full viewer blocked; rights unverified, selected aggregate values only. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "year": 2022,
+        "trips": 3.78,
+        "boardings": 5.482,
+        "ratio": 1.4502645502645504
+      },
+      {
+        "year": 2027,
+        "trips": 4.06,
+        "boardings": 6.005,
+        "ratio": 1.4790640394088672
+      },
+      {
+        "year": 2032,
+        "trips": 4.46,
+        "boardings": 7.21,
+        "ratio": 1.6165919282511212
+      },
+      {
+        "year": 2037,
+        "trips": 4.5,
+        "boardings": 7.451,
+        "ratio": 1.6557777777777778
+      },
+      {
+        "year": 2042,
+        "trips": 4.7,
+        "boardings": 7.877,
+        "ratio": 1.6759574468085106
+      },
+      {
+        "year": 2047,
+        "trips": 4.79,
+        "boardings": 8.121,
+        "ratio": 1.6954070981210856
+      },
+      {
+        "year": 2052,
+        "trips": 5.01,
+        "boardings": 8.558,
+        "ratio": 1.708183632734531
+      },
+      {
+        "year": 2057,
+        "trips": 5.36,
+        "boardings": 9.197,
+        "ratio": 1.7158582089552237
+      }
+    ],
+    "modeled_trip_growth_pct": 41.79894179894182,
+    "modeled_boarding_growth_pct": 67.76723823422107,
+    "actual_linked_trip_transfer_count": null
+  },
+  "evidence": "textual or ideal mathematical controls; civilian official modeled aggregate facts"
+}

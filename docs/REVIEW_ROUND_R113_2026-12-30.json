@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R113",
+  "base": "e29525b890f5cc40668369faa8f05ff0006f3b5e",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_COMMON_RELATIVE_CAP_ADVERSE_CONTROL_2026-12-30.json",
+    "docs/CIVILIAN_2015_TO_2023_COMMON_RELATIVE_CAP_ADVERSE_CONTROL_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R113_2026-12-30.md",
+    "docs/REVIEW_ROUND_R113_2026-12-30.json",
+    "scripts/civilian_r113_relative_cap_control.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

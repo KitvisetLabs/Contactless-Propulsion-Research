@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R244",
+  "base": "b89d009b4e9fd8070878e5bd3384c9e8f4a1de5d",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_INDEPENDENT_OBJECTIVE_SCALING_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_INDEPENDENT_OBJECTIVE_SCALING_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R244_2026-12-31.md",
+    "docs/REVIEW_ROUND_R244_2026-12-31.json",
+    "scripts/civilian_r244_independent_objective_scaling.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}

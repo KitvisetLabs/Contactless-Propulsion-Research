@@ -1,0 +1,53 @@
+{
+  "source": "KitvisetLabs R04 matched-conditions-and-marginals group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0c3442f9d519aa532b3b10667f28ffc9db4a4466/research/integration/CROSS_PROJECT_INTEGRATION_R04.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 population PDF21 and participation/purpose PDF25 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=25 ; selected facts reference only.",
+  "result": [
+    {
+      "name": "work",
+      "conservative": [
+        1.0960608870081512,
+        1.1371338645268114
+      ],
+      "publishedRounded": [
+        1.1050000000000002,
+        1.115
+      ],
+      "overlap": true
+    },
+    {
+      "name": "study",
+      "conservative": [
+        0.09121240028355536,
+        0.1051536083348781
+      ],
+      "publishedRounded": [
+        0.095,
+        0.10500000000000001
+      ],
+      "overlap": true
+    },
+    {
+      "name": "shopping",
+      "conservative": [
+        0.47018599806216566,
+        0.49493059504771003
+      ],
+      "publishedRounded": [
+        0.475,
+        0.485
+      ],
+      "overlap": true
+    },
+    {
+      "name": "errand",
+      "conservative": [
+        0.36481739160044707,
+        0.3865470800591937
+      ],
+      "publishedRounded": [
+        0.375,
+        0.385
+      ],
+      "overlap": true
+    }
+  ]
+}

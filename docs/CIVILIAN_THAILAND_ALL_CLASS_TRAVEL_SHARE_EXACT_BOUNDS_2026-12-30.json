@@ -1,0 +1,148 @@
+{
+  "source": "Thailand NSO 2023 SES [Figure15 p58](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=58) and [Table7 p90](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_45133.pdf#page=90); historical facts only, no redistribution asserted.",
+  "result": {
+    "vertices": 24,
+    "rows": [
+      {
+        "class": 0,
+        "minWeight": 0,
+        "maxWeight": 0.13372610926904327,
+        "minTravelShare": 0,
+        "maxTravelShare": 0.13289504305324695,
+        "maxWitness": [
+          0,
+          3,
+          4,
+          7,
+          9
+        ]
+      },
+      {
+        "class": 1,
+        "minWeight": 0,
+        "maxWeight": 0.12357080619577915,
+        "minTravelShare": 0,
+        "maxTravelShare": 0.11295907594619811,
+        "maxWitness": [
+          0,
+          1,
+          3,
+          4,
+          8
+        ]
+      },
+      {
+        "class": 2,
+        "minWeight": 0,
+        "maxWeight": 0.2197637646228083,
+        "minTravelShare": 0,
+        "maxTravelShare": 0.12304287612497344,
+        "maxWitness": [
+          0,
+          2,
+          3,
+          4,
+          8
+        ]
+      },
+      {
+        "class": 3,
+        "minWeight": 0.05888783009312676,
+        "maxWeight": 0.3786840685106898,
+        "minTravelShare": 0.06906843800753172,
+        "maxTravelShare": 0.4441514837447412,
+        "maxWitness": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "class": 4,
+        "minWeight": 0,
+        "maxWeight": 0.2454956707674614,
+        "minTravelShare": 0,
+        "maxTravelShare": 0.5007002098703591,
+        "maxWitness": [
+          0,
+          3,
+          4,
+          6,
+          9
+        ]
+      },
+      {
+        "class": 5,
+        "minWeight": 0,
+        "maxWeight": 0.283361456442745,
+        "minTravelShare": 0,
+        "maxTravelShare": 0.16905632655567163,
+        "maxWitness": [
+          3,
+          4,
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "class": 6,
+        "minWeight": 0,
+        "maxWeight": 0.538444344370235,
+        "minTravelShare": 0,
+        "maxTravelShare": 0.3267170767534647,
+        "maxWitness": [
+          1,
+          3,
+          4,
+          6,
+          9
+        ]
+      },
+      {
+        "class": 7,
+        "minWeight": 0,
+        "maxWeight": 0.47370333548562665,
+        "minTravelShare": 0,
+        "maxTravelShare": 0.4795911735538096,
+        "maxWitness": [
+          0,
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "class": 8,
+        "minWeight": 0,
+        "maxWeight": 0.6279843546112829,
+        "minTravelShare": 0,
+        "maxTravelShare": 0.5956981533290079,
+        "maxWitness": [
+          0,
+          1,
+          3,
+          4,
+          8
+        ]
+      },
+      {
+        "class": 9,
+        "minWeight": 0,
+        "maxWeight": 0.3591944770139132,
+        "minTravelShare": 0,
+        "maxTravelShare": 0.1923821266718586,
+        "maxWitness": [
+          0,
+          3,
+          4,
+          8,
+          9
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R75",
+  "base": "303bb28585964dae0dfe48a802031c466afb2a26",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2025_CONDITIONAL_SECOND_HALF_WEIGHT_SENSITIVITY_2026-12-30.json",
+    "docs/CIVILIAN_2025_CONDITIONAL_SECOND_HALF_WEIGHT_SENSITIVITY_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R75_2026-12-30.md",
+    "docs/REVIEW_ROUND_R75_2026-12-30.json",
+    "scripts/civilian_2025_conditional_second_half_weight_sensitivity.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

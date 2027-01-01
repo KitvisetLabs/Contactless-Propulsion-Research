@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R122",
+  "base": "83c7f138054c13e1c004c39736aff2d54700da61",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_2017_EXACT_RESIDUAL_SHARING_THRESHOLDS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_EXACT_RESIDUAL_SHARING_THRESHOLDS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R122_2026-12-31.md",
+    "docs/REVIEW_ROUND_R122_2026-12-31.json",
+    "scripts/civilian_r122_threshold.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}

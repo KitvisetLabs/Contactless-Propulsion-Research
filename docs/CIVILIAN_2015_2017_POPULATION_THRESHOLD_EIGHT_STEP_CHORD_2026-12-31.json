@@ -1,0 +1,255 @@
+{
+  "rows": [
+    {
+      "incomeFraction": [
+        0,
+        8
+      ],
+      "threshold": [
+        "1197",
+        "1409"
+      ],
+      "chord": [
+        "1197",
+        "1409"
+      ],
+      "offset": [
+        "0",
+        "1"
+      ],
+      "offsetDecimal": 0,
+      "step": null
+    },
+    {
+      "incomeFraction": [
+        1,
+        8
+      ],
+      "threshold": [
+        "28389",
+        "33826"
+      ],
+      "chord": [
+        "9463",
+        "11272"
+      ],
+      "offset": [
+        "-47315",
+        "190643336"
+      ],
+      "offsetDecimal": -0.00024818596334256343,
+      "step": [
+        "489621",
+        "47660834"
+      ]
+    },
+    {
+      "incomeFraction": [
+        2,
+        8
+      ],
+      "threshold": [
+        "1275",
+        "1538"
+      ],
+      "chord": [
+        "4675",
+        "5636"
+      ],
+      "offset": [
+        "-2125",
+        "4334084"
+      ],
+      "offsetDecimal": -0.0004902996803938271,
+      "step": [
+        "133533",
+        "13006097"
+      ]
+    },
+    {
+      "incomeFraction": [
+        3,
+        8
+      ],
+      "threshold": [
+        "9237",
+        "11282"
+      ],
+      "chord": [
+        "9237",
+        "11272"
+      ],
+      "offset": [
+        "-46185",
+        "63585352"
+      ],
+      "offsetDecimal": -0.0007263465333965597,
+      "step": [
+        "44511",
+        "4337929"
+      ]
+    },
+    {
+      "incomeFraction": [
+        4,
+        8
+      ],
+      "threshold": [
+        "6843",
+        "8464"
+      ],
+      "chord": [
+        "2281",
+        "2818"
+      ],
+      "offset": [
+        "-11405",
+        "11925776"
+      ],
+      "offsetDecimal": -0.0009563318982345468,
+      "step": [
+        "489621",
+        "47745424"
+      ]
+    },
+    {
+      "incomeFraction": [
+        5,
+        8
+      ],
+      "threshold": [
+        "27033",
+        "33866"
+      ],
+      "chord": [
+        "9011",
+        "11272"
+      ],
+      "offset": [
+        "-225275",
+        "190868776"
+      ],
+      "offsetDecimal": -0.0011802611444419805,
+      "step": [
+        "1468863",
+        "143320912"
+      ]
+    },
+    {
+      "incomeFraction": [
+        6,
+        8
+      ],
+      "threshold": [
+        "1483",
+        "1882"
+      ],
+      "chord": [
+        "4449",
+        "5636"
+      ],
+      "offset": [
+        "-7415",
+        "5303476"
+      ],
+      "offsetDecimal": -0.0013981396352128303,
+      "step": [
+        "163207",
+        "15933953"
+      ]
+    },
+    {
+      "incomeFraction": [
+        7,
+        8
+      ],
+      "threshold": [
+        "26355",
+        "33886"
+      ],
+      "chord": [
+        "8785",
+        "11272"
+      ],
+      "offset": [
+        "-307475",
+        "190981496"
+      ],
+      "offsetDecimal": -0.001609972727410199,
+      "step": [
+        "163207",
+        "15943363"
+      ]
+    },
+    {
+      "incomeFraction": [
+        8,
+        8
+      ],
+      "threshold": [
+        "1084",
+        "1409"
+      ],
+      "chord": [
+        "1084",
+        "1409"
+      ],
+      "offset": [
+        "0",
+        "1"
+      ],
+      "offsetDecimal": 0,
+      "step": [
+        "401771",
+        "47745374"
+      ]
+    }
+  ],
+  "sourcePins": [
+    {
+      "ref": "58c5f45d9dacbaad702f98328096da3650abc446",
+      "path": "docs/CIVILIAN_2015_2017_COMPOSITION_GAP_SHARING_THRESHOLD_2026-12-31.json",
+      "sha": "65532aa2ee30451f2629b0453da6b6428920dccc"
+    },
+    {
+      "ref": "0fffc112b43fef5ebd3990bcde5c67e12c39a1a1",
+      "path": "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_EIGHTH_2026-12-31.json",
+      "sha": "bfbb5bdf105c5d8092379d0e7ad090aeb4b4dced"
+    },
+    {
+      "ref": "2eeca01c03721837acfff31ea38097bfadc5bc18",
+      "path": "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_QUARTER_2026-12-31.json",
+      "sha": "a1aa4f59298d2d47592f0895dd03d4f9204b6751"
+    },
+    {
+      "ref": "e824c4db5e9d5e9fcc3c4b790fe49e94a53d2431",
+      "path": "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_THREE_EIGHTHS_2026-12-31.json",
+      "sha": "ae9a205523efa9bb09c3a2f446badd39a8303a8d"
+    },
+    {
+      "ref": "8bcf9e1ac5a9f1a9ff48f76538fb341a4760d5bc",
+      "path": "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_HALF_2026-12-31.json",
+      "sha": "26ecceb0b26a22494b09378c7dcd448c0ee23aee"
+    },
+    {
+      "ref": "03355d3ba0050701c6c90b39b6b997bbdb82dcbd",
+      "path": "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_FIVE_EIGHTHS_2026-12-31.json",
+      "sha": "fd444f55105bcd3427b19c5250206b954d65b21b"
+    },
+    {
+      "ref": "cf85e2d1d5ecfc036055dc523e562cabcd63a694",
+      "path": "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_THREE_QUARTERS_2026-12-31.json",
+      "sha": "0f0d68ec160ce9ced974513d3332d64145821e71"
+    },
+    {
+      "ref": "df2807768682fa23214ea0a82ae1fa95b9d230ce",
+      "path": "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_SEVEN_EIGHTHS_2026-12-31.json",
+      "sha": "1bad8bef9a819e2d1d78526a51768a9897446301"
+    },
+    {
+      "ref": "3e8c0851993623a9f32d2884b62655bbb8eeb1bb",
+      "path": "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_FULL_2026-12-31.json",
+      "sha": "e107837456ce78801d1adb5d6c162fd0f4f667a2"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "00:30 ICT",
+  "base": "e18efb80d0568f486cc4928b7d191064c094a6c3",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_0030_2026-12-30.md",
+    "docs/CIVILIAN_THAILAND_FOUR_MEAN_ROUNDING_ENVELOPE_2026-12-30.json",
+    "docs/CIVILIAN_THAILAND_FOUR_MEAN_ROUNDING_ENVELOPE_2026-12-30.md",
+    "docs/REVIEW_ROUND_0030_2026-12-30.json",
+    "scripts/civilian_thailand_four_mean_rounding_envelope.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

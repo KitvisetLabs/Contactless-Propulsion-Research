@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R289",
+  "base": "3773cacb23bf15407aec9e9cdb6b9ba5aab7ae2a",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RECIPROCAL_RELATIVE_LOSS_QUOTIENT_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RECIPROCAL_RELATIVE_LOSS_QUOTIENT_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R289_2026-12-31.md",
+    "docs/REVIEW_ROUND_R289_2026-12-31.json",
+    "scripts/civilian_r289_reciprocal_relative_loss_quotient.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

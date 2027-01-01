@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R66",
+  "base": "3b5a4b2a7a111d0650180a246b1e463e7a7c41a7",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_COMMON_DENOMINATOR_MINIMUM_TOLERANCE_2026-12-30.json",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_COMMON_DENOMINATOR_MINIMUM_TOLERANCE_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R66_2026-12-30.md",
+    "docs/REVIEW_ROUND_R66_2026-12-30.json",
+    "scripts/civilian_bangkok_metro_2023_common_denominator_minimum_tolerance.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

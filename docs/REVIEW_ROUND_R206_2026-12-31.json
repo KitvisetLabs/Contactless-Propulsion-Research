@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R206",
+  "base": "503749db529159ca877ad923f7d480cb251f9680",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SIXTH_REVISED_EXCESS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SIXTH_REVISED_EXCESS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R206_2026-12-31.md",
+    "docs/REVIEW_ROUND_R206_2026-12-31.json",
+    "scripts/civilian_r206_sixth_revised_excess.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

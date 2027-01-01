@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R86",
+  "base": "470dedc521dc5aa5077855f00a3c735855fa085a",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2019_2021_2023_GROUPED_SHARE_MEAN_ROUNDING_ENDPOINTS_2026-12-30.json",
+    "docs/CIVILIAN_2019_2021_2023_GROUPED_SHARE_MEAN_ROUNDING_ENDPOINTS_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R86_2026-12-30.md",
+    "docs/REVIEW_ROUND_R86_2026-12-30.json",
+    "scripts/civilian_r86_annual_mean_endpoints.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

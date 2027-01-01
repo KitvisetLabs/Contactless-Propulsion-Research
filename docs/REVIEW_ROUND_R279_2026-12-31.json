@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R279",
+  "base": "ca8d22662e3c203759f0a5e5ba98b9b84743ed08",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RELATIVE_ROUNDING_MARGIN_LOSS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RELATIVE_ROUNDING_MARGIN_LOSS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R279_2026-12-31.md",
+    "docs/REVIEW_ROUND_R279_2026-12-31.json",
+    "scripts/civilian_r279_relative_rounding_margin_loss.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

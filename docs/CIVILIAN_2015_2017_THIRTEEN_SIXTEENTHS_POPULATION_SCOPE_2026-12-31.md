@@ -1,0 +1,7 @@
+# Historical population-sharing fraction 13/16 in 2015–17
+
+Refine previous population fraction to13/16 (0.8125), income fraction0,1/2,1. Enumerate 810,000 vertex quadruples each; scale32,000; denominator1,024,000,000. Lower bounds −80160,8704,93408, upper1091808,1004544,923360. At this fraction income half and full yield positive lower bounds; income independent remains ambiguous. This conditional grid differs from .75 all ambiguous and .875 all positive. Not actual historical residual coupling, official Gini or engineering.
+
+สรุปไทย: ที่สัดส่วนสมมติประชากร 13/16 หากรายได้มีส่วนคลาดเคลื่อนร่วมครึ่งหนึ่งหรือทั้งหมด ขอบล่างเป็นบวก แต่กรณีรายได้อิสระยังสรุปไม่ได้.
+
+Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), historical numerical facts inherited [R133 code](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/b92f4cbd127485104cc74afe6b0473dc54ca7f00/scripts/civilian_r133_refined.mjs), no source table reopening or rights transfer. [Result](./CIVILIAN_2015_2017_THIRTEEN_SIXTEENTHS_POPULATION_SCOPE_2026-12-31.json), `node scripts/civilian_r134_fraction.mjs`; V8 checked. Next threshold along income fraction at fixed13/16. Review pending.

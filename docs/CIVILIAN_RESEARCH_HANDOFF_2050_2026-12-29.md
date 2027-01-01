@@ -1,0 +1,1 @@
+I-005/I-007 source and civilian service: one operator/inferred mode methodology and missing coverage control. I-001–004/I-006 no new technical evidence, no technical design or tests. Conventional modes comparator only to personal no-contact civilian mission. Next calibration/sample dates/expense construction from public aggregates. Review pending.

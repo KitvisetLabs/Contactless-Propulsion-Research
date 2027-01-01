@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R231",
+  "base": "27506110f7fbb70ff62b1c7600beaae7fa52dfda",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_DOMINANT_WITNESS_SWITCH_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_DOMINANT_WITNESS_SWITCH_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R231_2026-12-31.md",
+    "docs/REVIEW_ROUND_R231_2026-12-31.json",
+    "scripts/civilian_r231_dominant_witness_switch.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R225",
+  "base": "347deb4ccc7b28fd88a6c8cc4cf9dc0cfe606d2c",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SIX_PIECE_PEAK_WIDTH_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SIX_PIECE_PEAK_WIDTH_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R225_2026-12-31.md",
+    "docs/ETHICAL_METHODOLOGY_CIVILIAN_RESEARCH_2027-01-01.md",
+    "docs/REVIEW_ROUND_R225_2026-12-31.json",
+    "scripts/civilian_r225_six_piece_peak.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

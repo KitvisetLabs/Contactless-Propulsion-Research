@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "round": "R129",
+  "base": "200f254124ecced2ddf601979979664f4f41dfa0",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_GLOBAL_INCOME_RESIDUAL_CHAIN_2026-12-31.json",
+    "docs/CIVILIAN_2015_TO_2023_GLOBAL_INCOME_RESIDUAL_CHAIN_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R129_2026-12-31.md",
+    "docs/REVIEW_ROUND_R129_2026-12-31.json",
+    "scripts/civilian_r129_income_chain.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge."
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R80",
+  "base": "26183fe32e1917b586e91c58f70c041e1f31db04",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2023_2025_HALF_YEAR_GROUPED_GINI_ROUNDING_ROBUSTNESS_2026-12-30.json",
+    "docs/CIVILIAN_2023_2025_HALF_YEAR_GROUPED_GINI_ROUNDING_ROBUSTNESS_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R80_2026-12-30.md",
+    "docs/REVIEW_ROUND_R80_2026-12-30.json",
+    "scripts/civilian_2023_2025_half_year_gini_rounding.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

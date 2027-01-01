@@ -1,0 +1,126 @@
+{
+  "source": "Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), numerical facts; [R117](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/fb9fc32e930285fbbc07a8432adc6001c83373d6/docs/CIVILIAN_2015_TO_2023_GROUPED_COMPOSITION_ROUNDED_SHARE_ENVELOPE_2026-12-30.md).",
+  "result": {
+    "envelopes": [
+      {
+        "year": 2015,
+        "denominator": 4000000,
+        "gapBounds": [
+          326911,
+          336091
+        ],
+        "populationIndexBounds": [
+          1672876,
+          1690916
+        ],
+        "vertexPairs": 900
+      },
+      {
+        "year": 2017,
+        "denominator": 4000000,
+        "gapBounds": [
+          328909,
+          338061
+        ],
+        "populationIndexBounds": [
+          1686086,
+          1704074
+        ],
+        "vertexPairs": 900
+      },
+      {
+        "year": 2019,
+        "denominator": 4000000,
+        "gapBounds": [
+          342405,
+          351733
+        ],
+        "populationIndexBounds": [
+          1603586,
+          1621742
+        ],
+        "vertexPairs": 900
+      },
+      {
+        "year": 2021,
+        "denominator": 4000000,
+        "gapBounds": [
+          369705,
+          379065
+        ],
+        "populationIndexBounds": [
+          1606908,
+          1625052
+        ],
+        "vertexPairs": 900
+      },
+      {
+        "year": 2023,
+        "denominator": 4000000,
+        "gapBounds": [
+          417735,
+          427339
+        ],
+        "populationIndexBounds": [
+          1550984,
+          1569280
+        ],
+        "vertexPairs": 900
+      }
+    ],
+    "differences": [
+      {
+        "from": 2015,
+        "to": 2017,
+        "denominator": 4000000,
+        "gapChange": [
+          -7182,
+          11150
+        ],
+        "populationIndexChange": [
+          -4830,
+          31198
+        ]
+      },
+      {
+        "from": 2017,
+        "to": 2019,
+        "denominator": 4000000,
+        "gapChange": [
+          4344,
+          22824
+        ],
+        "populationIndexChange": [
+          -100488,
+          -64344
+        ]
+      },
+      {
+        "from": 2019,
+        "to": 2021,
+        "denominator": 4000000,
+        "gapChange": [
+          17972,
+          36660
+        ],
+        "populationIndexChange": [
+          -14834,
+          21466
+        ]
+      },
+      {
+        "from": 2021,
+        "to": 2023,
+        "denominator": 4000000,
+        "gapChange": [
+          38670,
+          57634
+        ],
+        "populationIndexChange": [
+          -74068,
+          -37628
+        ]
+      }
+    ]
+  }
+}

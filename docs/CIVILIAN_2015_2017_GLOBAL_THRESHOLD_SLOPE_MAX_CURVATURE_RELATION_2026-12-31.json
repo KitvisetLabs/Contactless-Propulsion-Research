@@ -1,0 +1,13 @@
+{
+  "checks": 10300,
+  "slopeMaximum": [
+    1,
+    4
+  ],
+  "curvatureSquaredRelation": "C^2=S^2(1-4S)",
+  "curvatureExtremalSlope": [
+    1,
+    6
+  ],
+  "actualResidual": null
+}

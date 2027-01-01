@@ -1,0 +1,38 @@
+{
+  "source": "Thailand National Statistical Office, 2023 SES [Table D PDF p64](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=64) and [Table7 PDF p90](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_45133.pdf#page=90); historical published aggregate facts, no report redistribution license asserted. Prior 23:50 two-mean control.",
+  "result": {
+    "eps": 1,
+    "vertices": 144,
+    "min": {
+      "ids": [
+        1,
+        7,
+        9
+      ],
+      "w": [
+        0.03822489999732562,
+        0.9447740722770045,
+        0.017001027725669915
+      ],
+      "t": 23696.000000000004,
+      "r": 1771,
+      "targetWeight": 0
+    },
+    "max": {
+      "ids": [
+        2,
+        4,
+        9
+      ],
+      "w": [
+        0.19855080069215897,
+        0.30595879623224537,
+        0.4954904030755956
+      ],
+      "t": 23696,
+      "r": 1771,
+      "targetWeight": 0.30595879623224537
+    },
+    "previous": 0.30563125428936144
+  }
+}

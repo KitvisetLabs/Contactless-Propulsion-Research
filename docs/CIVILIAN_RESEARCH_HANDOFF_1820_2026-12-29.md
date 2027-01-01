@@ -1,0 +1,3 @@
+# 18:20 ICT handoff
+
+I-005 civilian service and I-007 sources: [LM028 calibration sensitivity](CIVILIAN_LM028_CALIBRATION_VARIABLE_SENSITIVITY_2026-12-29.md), model control only; no actual trip prediction. I-001–004/I-006 no new technical evidence. Scope personal automobile/motorcycle service comparison only, legacy I independent of UQPU A–H. LM016 historical instruction excluded. Reviewer verify source and endpoint; seek independently observed reopening rates.

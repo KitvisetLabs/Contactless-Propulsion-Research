@@ -1,0 +1,65 @@
+{
+  "source": "Thailand OTP / A21 Consultant, PlanPro Corp., TransConsult, Bangkok Travel Demand Survey Executive Summary Report October 2023 §4.5.2.1 Table4-7 PDF p.51 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=51 ; primary indexed table; survey-derived model inputs, rights unverified, selected factual values only. Accessed 2026-12-29.",
+  "result": {
+    "raw": {
+      "young": {
+        "none": [
+          0.0589,
+          1.7278,
+          0.0715,
+          0.6336
+        ],
+        "both": [
+          0.0472,
+          1.6235,
+          0.1134,
+          0.1297
+        ]
+      },
+      "working": {
+        "none": [
+          1.1373,
+          0.0676,
+          0.3289,
+          0.3022
+        ],
+        "both": [
+          2.0253,
+          0.0241,
+          0.6809,
+          0.1703
+        ]
+      }
+    },
+    "totals": {
+      "young": {
+        "none": 2.4918,
+        "both": 1.9137999999999997
+      },
+      "working": {
+        "none": 1.8359999999999999,
+        "both": 2.9006
+      }
+    },
+    "rows": [
+      {
+        "w": 0.2,
+        "none": 1.9671599999999998,
+        "both": 2.70324
+      },
+      {
+        "w": 0.5,
+        "none": 2.1639,
+        "both": 2.4071999999999996
+      },
+      {
+        "w": 0.8,
+        "none": 2.36064,
+        "both": 2.11116
+      }
+    ],
+    "crossover": 0.6481188359917204,
+    "observed_weights": null
+  },
+  "evidence": "textual or ideal mathematical controls; civilian official model facts and synthetic weights"
+}

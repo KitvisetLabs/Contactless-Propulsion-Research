@@ -1,0 +1,59 @@
+{
+  "source": "Thailand NSO Statistical Yearbook 2024 [Table8.4 pp239–240](https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2024_webPage/File%20SYB/2024/8/T%208.4%202024.pdf#page=1), verified direct table in R58, fresh reopen unavailable; separate 2023 survey [Table2 p21/PDF31](https://nso.go.th/nsoweb/storage/survey_detail/2024/20240508083032_89794.pdf#page=31) differs on metro and northeast combined values. No redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "name": "national",
+        "nominalDelta": -54,
+        "share2022": 21.012873234400143,
+        "share2023": 19.611732433002743,
+        "shareDeclines": true,
+        "absoluteIncreases": false
+      },
+      {
+        "name": "metro",
+        "nominalDelta": 425,
+        "share2022": 19.984807679027693,
+        "share2023": 19.357552342971086,
+        "shareDeclines": true,
+        "absoluteIncreases": true
+      },
+      {
+        "name": "central",
+        "nominalDelta": -59,
+        "share2022": 22.638345444382338,
+        "share2023": 21.13253501116298,
+        "shareDeclines": true,
+        "absoluteIncreases": false
+      },
+      {
+        "name": "north",
+        "nominalDelta": -42,
+        "share2022": 19.223388644316515,
+        "share2023": 17.741680291123885,
+        "shareDeclines": true,
+        "absoluteIncreases": false
+      },
+      {
+        "name": "northeast",
+        "nominalDelta": -448,
+        "share2022": 21.187170379937573,
+        "share2023": 18.681730563289783,
+        "shareDeclines": true,
+        "absoluteIncreases": false
+      },
+      {
+        "name": "south",
+        "nominalDelta": -46,
+        "share2022": 22.075135801342036,
+        "share2023": 20.590637493014658,
+        "shareDeclines": true,
+        "absoluteIncreases": false
+      }
+    ],
+    "alternate2023Published": {
+      "metro": 6212,
+      "northeast": 3498
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "source": "Thailand NSO [Table I 2015/2017/2019 PDF page9](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), R105 official indexed source printed32. Selective historical numeric data only; R96/R102 solver reused.",
+  "result": [
+    {
+      "period": "2015FY",
+      "cases": [
+        {
+          "dm": -0.5,
+          "bracket": [
+            0.02075,
+            0.0208
+          ],
+          "lower": {
+            "feasible": false,
+            "bounds": [
+              "9639099005983/261605",
+              "6818853122297/184825"
+            ]
+          },
+          "upper": {
+            "feasible": true,
+            "bounds": [
+              "48195466305686/1308025",
+              "34094313762094/924125"
+            ]
+          }
+        },
+        {
+          "dm": 0,
+          "bracket": [
+            0.01765,
+            0.0177
+          ],
+          "lower": {
+            "feasible": false,
+            "bounds": [
+              "48198113160263/1308025",
+              "18445061869/500"
+            ]
+          },
+          "upper": {
+            "feasible": true,
+            "bounds": [
+              "48198084436034/1308025",
+              "9222545821/250"
+            ]
+          }
+        },
+        {
+          "dm": 0.5,
+          "bracket": [
+            0.01455,
+            0.0146
+          ],
+          "lower": {
+            "feasible": false,
+            "bounds": [
+              "48200731290611/1308025",
+              "18443215943/500"
+            ]
+          },
+          "upper": {
+            "feasible": true,
+            "bounds": [
+              "48200702566382/1308025",
+              "4610811429/125"
+            ]
+          }
+        }
+      ],
+      "best": {
+        "dm": 0.5,
+        "bracket": [
+          0.01455,
+          0.0146
+        ],
+        "lower": {
+          "feasible": false,
+          "bounds": [
+            "48200731290611/1308025",
+            "18443215943/500"
+          ]
+        },
+        "upper": {
+          "feasible": true,
+          "bounds": [
+            "48200702566382/1308025",
+            "4610811429/125"
+          ]
+        }
+      }
+    }
+  ]
+}

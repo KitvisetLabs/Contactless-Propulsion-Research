@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R57",
+  "base": "09d148440b7f2e31d7b0e6a9d16f4c8b4f1584b8",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_FULL_ROUNDING_MIXTURE_RANGE_2026-12-30.json",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_FULL_ROUNDING_MIXTURE_RANGE_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R57_2026-12-30.md",
+    "docs/REVIEW_ROUND_R57_2026-12-30.json",
+    "scripts/civilian_bangkok_metro_2023_full_rounding_mixture.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

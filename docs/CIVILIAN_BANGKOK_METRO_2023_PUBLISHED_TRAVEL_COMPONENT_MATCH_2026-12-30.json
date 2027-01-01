@@ -1,0 +1,23 @@
+{
+  "source": "Thailand NSO, 2023 Household Socio-Economic Survey main results, [Table2 p21/PDF31](https://nso.go.th/nsoweb/storage/survey_detail/2024/20240508083032_89794.pdf#page=31), fresh direct source search; 2024 Statistical Yearbook [Table8.4](https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2024_webPage/File%20SYB/2024/8/T%208.4%202024.pdf#page=1) separate publication; 2023 income [p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/) and expense [p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/), province travel extracts R54. No redistribution license established.",
+  "result": {
+    "travel": 5001,
+    "communication": 1211,
+    "combined": 6212,
+    "yearbookCombined": 6213,
+    "conditionalWeights": [
+      0.5873087044321157,
+      0.1252381272851489,
+      0.12520178854822311,
+      0.16225137973451229
+    ],
+    "exactNumerators": [
+      "6415269572",
+      "1367996662",
+      "1367599728",
+      "1772298506"
+    ],
+    "denominator": "10923164468",
+    "inPriorBounds": true
+  }
+}

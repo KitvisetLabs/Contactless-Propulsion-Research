@@ -1,0 +1,245 @@
+{
+  "concepts": [
+    {
+      "id": "D-ALG",
+      "source": {
+        "creator": "Traditional anonymous Dhammasaṅgaṇī, Mahāsaṅgīti Tipiṭaka Pāli digital edition, SuttaCentral 2016 archive",
+        "version": "sc2016",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/ds2.1.1.html",
+        "locus": "Kāmāvacarakusala, list (6), individual definitions alobha, adosa, amoha",
+        "rights": "Ancient Pāli source public domain per https://suttacentral.net/licensing?lang=en",
+        "accessed": "2026-12-29"
+      },
+      "term": "alobha",
+      "meaning": "non-greed, doctrinal wholesome root",
+      "application": "avoid overstating commercial promise or excluding users solely because of presumed income",
+      "limit": "ethical practice, no inferred adoption or physical result"
+    },
+    {
+      "id": "D-ADS",
+      "source": {
+        "creator": "Traditional anonymous Dhammasaṅgaṇī, Mahāsaṅgīti Tipiṭaka Pāli digital edition, SuttaCentral 2016 archive",
+        "version": "sc2016",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/ds2.1.1.html",
+        "locus": "Kāmāvacarakusala, list (6), individual definitions alobha, adosa, amoha",
+        "rights": "Ancient Pāli source public domain per https://suttacentral.net/licensing?lang=en",
+        "accessed": "2026-12-29"
+      },
+      "term": "adosa",
+      "meaning": "non-ill-will, doctrinal wholesome root",
+      "application": "civilian passenger welfare, inclusive and non-coercive communication",
+      "limit": "does not replace evidence or lawful independent safety review"
+    },
+    {
+      "id": "D-AMH",
+      "source": {
+        "creator": "Traditional anonymous Dhammasaṅgaṇī, Mahāsaṅgīti Tipiṭaka Pāli digital edition, SuttaCentral 2016 archive",
+        "version": "sc2016",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/ds2.1.1.html",
+        "locus": "Kāmāvacarakusala, list (6), individual definitions alobha, adosa, amoha",
+        "rights": "Ancient Pāli source public domain per https://suttacentral.net/licensing?lang=en",
+        "accessed": "2026-12-29"
+      },
+      "term": "amoha",
+      "meaning": "non-delusion, doctrinal wholesome root",
+      "application": "label claims by evidence class; report uncertainty and contradictory findings",
+      "limit": "no substitute for measurement"
+    },
+    {
+      "id": "P-8",
+      "source": {
+        "creator": "Traditional anonymous Paṭṭhāna; Mahāsaṅgīti Tipiṭaka, Chaṭṭha Saṅgāyana/VRI edition, Dhamma Society corrections, prepared by Blake Walshe and Bhikkhu Sujato",
+        "version": "SuttaCentral sc2016; 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli source public domain per https://suttacentral.net/licensing?lang=en; original English annotation only",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (8)"
+      },
+      "term": "nissaya",
+      "meaning": "dependence/support, multiple scoped examples",
+      "application": "explicit dependency/provenance record in public evidence",
+      "limit": "analogy only; not model of physical force"
+    },
+    {
+      "id": "P-13",
+      "source": {
+        "creator": "Traditional anonymous Paṭṭhāna; Mahāsaṅgīti Tipiṭaka, Chaṭṭha Saṅgāyana/VRI edition, Dhamma Society corrections, prepared by Blake Walshe and Bhikkhu Sujato",
+        "version": "SuttaCentral sc2016; 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli source public domain per https://suttacentral.net/licensing?lang=en; original English annotation only",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (13)"
+      },
+      "term": "kamma/cetanā",
+      "meaning": "volition is named within the canonical condition account",
+      "application": "state civilian research purpose and responsible reviewer; record intentional data/publication choices",
+      "limit": "no prediction of outcome or individual blame"
+    },
+    {
+      "id": "P-22",
+      "source": {
+        "creator": "Traditional anonymous Paṭṭhāna; Mahāsaṅgīti Tipiṭaka, Chaṭṭha Saṅgāyana/VRI edition, Dhamma Society corrections, prepared by Blake Walshe and Bhikkhu Sujato",
+        "version": "SuttaCentral sc2016; 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli source public domain per https://suttacentral.net/licensing?lang=en; original English annotation only",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (22)"
+      },
+      "term": "natthi",
+      "meaning": "specific preceding ceased mental phenomena condition current mental phenomena in the doctrinal example",
+      "application": "as a methodological contrast, distinguish known absence from unavailable observation in research data",
+      "limit": "does not define missing data or physical vacuum; not evidence of causation"
+    }
+  ],
+  "lanes": [
+    {
+      "lane": "I-001",
+      "concept_ids": [
+        "D-AMH",
+        "P-8"
+      ],
+      "next": "preserve source and evidence classification; no engineering development here",
+      "evidence_class": "GOVERNANCE_ANALOGY; no technical result"
+    },
+    {
+      "lane": "I-002",
+      "concept_ids": [
+        "D-AMH",
+        "P-8"
+      ],
+      "next": "source-specific scope; no material or hardware work here",
+      "evidence_class": "GOVERNANCE_ANALOGY; no technical result"
+    },
+    {
+      "lane": "I-003",
+      "concept_ids": [
+        "D-ALG",
+        "D-ADS"
+      ],
+      "next": "civilian purpose, no overclaim or hazardous design",
+      "evidence_class": "GOVERNANCE_ANALOGY; no technical result"
+    },
+    {
+      "lane": "I-004",
+      "concept_ids": [
+        "D-AMH",
+        "P-22"
+      ],
+      "next": "unknown/absent distinction; no doctrine-based physical cause",
+      "evidence_class": "GOVERNANCE_ANALOGY; no technical result"
+    },
+    {
+      "lane": "I-005",
+      "concept_ids": [
+        "D-ALG",
+        "D-ADS",
+        "P-8"
+      ],
+      "next": "civilian access, choice and public service evidence",
+      "evidence_class": "GOVERNANCE_ANALOGY; no technical result"
+    },
+    {
+      "lane": "I-006",
+      "concept_ids": [
+        "D-ADS",
+        "P-13"
+      ],
+      "next": "ethics and authorized independent review, no tests/devices/instructions",
+      "evidence_class": "GOVERNANCE_ANALOGY; no technical result"
+    },
+    {
+      "lane": "I-007",
+      "concept_ids": [
+        "P-8",
+        "D-AMH"
+      ],
+      "next": "preserve cross-lane provenance and evidence ownership",
+      "evidence_class": "GOVERNANCE_ANALOGY; no technical result"
+    }
+  ],
+  "case_validation": [
+    {
+      "id": "C1",
+      "claim": "Thai registration counts indicate vehicle registration stock, not trips",
+      "source_class": "OFFICIAL_AGGREGATE",
+      "assertion_domain": "registration_stock",
+      "allowed_domain": "registration_stock",
+      "result": "retain",
+      "actual": "retain"
+    },
+    {
+      "id": "C2",
+      "claim": "Thai registration stock proves contactless demand",
+      "source_class": "OFFICIAL_AGGREGATE",
+      "assertion_domain": "contactless_demand",
+      "allowed_domain": "registration_stock",
+      "result": "reject inference",
+      "actual": "reject inference"
+    },
+    {
+      "id": "C3",
+      "claim": "Household vehicle means prove households owning a vehicle as a percentage",
+      "source_class": "OFFICIAL_AGGREGATE",
+      "assertion_domain": "ownership_probability",
+      "allowed_domain": "mean_vehicle_count",
+      "result": "reject inference",
+      "actual": "reject inference"
+    },
+    {
+      "id": "C4",
+      "claim": "Doctrine supplies causal evidence of physical propulsion",
+      "source_class": "TEXTUAL_DOCTRINAL",
+      "assertion_domain": "physical_propulsion",
+      "allowed_domain": "doctrinal_meaning",
+      "result": "reject inference",
+      "actual": "reject inference"
+    },
+    {
+      "id": "C5",
+      "claim": "Unmeasured contactless noise is zero",
+      "source_class": "MISSING",
+      "assertion_domain": "numeric_measurement",
+      "allowed_domain": "unknown",
+      "result": "reject inference",
+      "actual": "reject inference"
+    },
+    {
+      "id": "C6",
+      "claim": "Intentional civilian access focus is research governance, not empirical validation",
+      "source_class": "GOVERNANCE_ANALOGY",
+      "assertion_domain": "governance",
+      "allowed_domain": "governance",
+      "result": "retain",
+      "actual": "retain"
+    }
+  ],
+  "structure_checks": {
+    "all_lanes": true,
+    "all_refs": true,
+    "all_concepts_sourced": true,
+    "case_results": true,
+    "no_physical_claim": true
+  },
+  "prior_file_checks": {
+    "ref": "810a1dde3044f09a7a9f83f48b6712aa4c653d0e",
+    "sources": [
+      "docs/CIVILIAN_THAI_REGISTRATION_COMPARATOR_2026-12-29.json",
+      "docs/CIVILIAN_THAI_HOUSEHOLD_MOBILITY_ACCESS_2026-12-29.json",
+      "docs/CIVILIAN_PERSONAL_MOBILITY_ACCESS_EVIDENCE_2026-12-29.json"
+    ],
+    "checks": {
+      "registration_has_2025": true,
+      "household_has_mean": true,
+      "unknowns_preserved": true
+    },
+    "registration_count": 23160671,
+    "mean_cars_type3_2022": 0.02,
+    "unavailable": [
+      "household vehicle-ownership percentage",
+      "contactless demand",
+      "contactless energy/noise feasibility"
+    ]
+  },
+  "evidence_class": "TEXTUAL_DOCTRINAL plus GOVERNANCE_ANALOGY; existing empirical aggregate evidence remains separate",
+  "runtime": "JavaScript V8"
+}

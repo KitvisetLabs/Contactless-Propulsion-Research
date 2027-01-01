@@ -1,0 +1,70 @@
+{
+  "source": "Thailand NSO 2025 first-half Household Socio-Economic Survey [Table1 PDF24](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=24), fresh official total/work income rows; [Table2 PDF25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), broad travel component sums. Original arithmetic; no redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "name": "national",
+        "totalIncomePP": 12.091932791019858,
+        "workIncomePP": 17.353181076672104,
+        "totalExpensePP": 15.483988355167394,
+        "workShareOfIncome": 69.68136123050691
+      },
+      {
+        "name": "metro",
+        "totalIncomePP": 12.787060553401952,
+        "workIncomePP": 16.530153792984276,
+        "totalExpensePP": 15.691227609736893,
+        "workShareOfIncome": 77.35596845341531
+      },
+      {
+        "name": "central",
+        "totalIncomePP": 12.532173913043477,
+        "workIncomePP": 16.62820749492339,
+        "totalExpensePP": 16.164924402171476,
+        "workShareOfIncome": 75.36695652173913
+      },
+      {
+        "name": "north",
+        "totalIncomePP": 10.44709054145136,
+        "workIncomePP": 17.26570622308035,
+        "totalExpensePP": 13.486078886310905,
+        "workShareOfIncome": 60.50775106717592
+      },
+      {
+        "name": "northeast",
+        "totalIncomePP": 11.440382941688425,
+        "workIncomePP": 20.277670651754725,
+        "totalExpensePP": 14.864864864864865,
+        "workShareOfIncome": 56.418624891209745
+      },
+      {
+        "name": "south",
+        "totalIncomePP": 12.371241648106905,
+        "workIncomePP": 17.260633132647115,
+        "totalExpensePP": 16.713681241184766,
+        "workShareOfIncome": 71.67316258351893
+      }
+    ],
+    "rankTotalIncome": [
+      "metro",
+      "central",
+      "south",
+      "northeast",
+      "north"
+    ],
+    "rankWorkIncome": [
+      "northeast",
+      "north",
+      "south",
+      "central",
+      "metro"
+    ],
+    "rankTotalExpense": [
+      "south",
+      "central",
+      "metro",
+      "northeast",
+      "north"
+    ]
+  }
+}

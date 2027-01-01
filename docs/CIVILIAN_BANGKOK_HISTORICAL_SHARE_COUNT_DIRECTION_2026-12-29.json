@@ -1,0 +1,38 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Thailand OTP Main road traffic relief plan Bangkok executive report, Figure3-2 PDF58 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project06/07_Summary_Report_Eng_compressed.pdf#page=58 (2017 and 2022 shares), OTP Bangkok Travel Demand Survey 2022 annual PDF16 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=16 (total trips); reference only, selected facts, official indexed pages.",
+  "result": {
+    "totals": [
+      32.6,
+      25.8
+    ],
+    "rows": [
+      {
+        "mode": "car",
+        "shares": [
+          39.9,
+          49.6
+        ],
+        "nominalMillionTrips": [
+          13.0074,
+          12.796800000000001
+        ],
+        "shareChange": 9.700000000000003,
+        "nominalCountChange": -0.21059999999999945
+      },
+      {
+        "mode": "motorcycle",
+        "shares": [
+          23.8,
+          31.9
+        ],
+        "nominalMillionTrips": [
+          7.758800000000001,
+          8.2302
+        ],
+        "shareChange": 8.099999999999998,
+        "nominalCountChange": 0.47139999999999915
+      }
+    ],
+    "scope": "conditional cross-report products, not comparable trend"
+  }
+}

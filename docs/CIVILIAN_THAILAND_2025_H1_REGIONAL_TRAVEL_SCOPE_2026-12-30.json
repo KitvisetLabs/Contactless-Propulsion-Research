@@ -1,0 +1,100 @@
+{
+  "source": "Thailand NSO 2025 first-half SES [Table2 PDF p25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25) and [Table1 PDF p24](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=24), direct source rows for region expenditure/income; historic facts only, no report redistribution asserted.",
+  "result": {
+    "rows": [
+      {
+        "region": "national",
+        "total": 21984,
+        "income": 28151,
+        "vehicle": 1372,
+        "travel": 2032,
+        "communication": 806,
+        "combined": 4210,
+        "reconciled": 4210,
+        "difference": 0,
+        "vehicleTravel": 3404,
+        "shareTotal": 0.15483988355167394,
+        "shareIncome": 0.12091932791019858,
+        "travelOnlyShare": 0.09243085880640466
+      },
+      {
+        "region": "Bangkok+3",
+        "total": 30482,
+        "income": 37405,
+        "vehicle": 1670,
+        "travel": 3113,
+        "communication": 1188,
+        "combined": 5971,
+        "reconciled": 5971,
+        "difference": 0,
+        "vehicleTravel": 4783,
+        "shareTotal": 0.15691227609736894,
+        "shareIncome": 0.12787060553401952,
+        "travelOnlyShare": 0.10212584476084247
+      },
+      {
+        "region": "central",
+        "total": 22289,
+        "income": 28750,
+        "vehicle": 1557,
+        "travel": 2046,
+        "communication": 827,
+        "combined": 4431,
+        "reconciled": 4430,
+        "difference": 1,
+        "vehicleTravel": 3603,
+        "shareTotal": 0.16164924402171474,
+        "shareIncome": 0.1253217391304348,
+        "travelOnlyShare": 0.0917941585535466
+      },
+      {
+        "region": "north",
+        "total": 17240,
+        "income": 22255,
+        "vehicle": 895,
+        "travel": 1430,
+        "communication": 612,
+        "combined": 2938,
+        "reconciled": 2937,
+        "difference": 1,
+        "vehicleTravel": 2325,
+        "shareTotal": 0.13486078886310904,
+        "shareIncome": 0.10447090541451359,
+        "travelOnlyShare": 0.08294663573085846
+      },
+      {
+        "region": "northeast",
+        "total": 17686,
+        "income": 22980,
+        "vehicle": 1164,
+        "travel": 1465,
+        "communication": 613,
+        "combined": 3242,
+        "reconciled": 3242,
+        "difference": 0,
+        "vehicleTravel": 2629,
+        "shareTotal": 0.14864864864864866,
+        "shareIncome": 0.11440382941688425,
+        "travelOnlyShare": 0.08283387990500961
+      },
+      {
+        "region": "south",
+        "total": 21270,
+        "income": 28736,
+        "vehicle": 1531,
+        "travel": 2024,
+        "communication": 733,
+        "combined": 4288,
+        "reconciled": 4288,
+        "difference": 0,
+        "vehicleTravel": 3555,
+        "shareTotal": 0.16713681241184766,
+        "shareIncome": 0.12371241648106904,
+        "travelOnlyShare": 0.09515749882463563
+      }
+    ],
+    "highestAbsolute": "Bangkok+3",
+    "highestShare": "south",
+    "scope": "first-half 2025 regional monthly household means, broad category incl tourism"
+  }
+}

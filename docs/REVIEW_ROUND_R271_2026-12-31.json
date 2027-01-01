@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R271",
+  "base": "bc19d963b325866785bebc8a0a55e7039aa44dfd",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SHARED_DECIMAL_PREFIX_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SHARED_DECIMAL_PREFIX_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R271_2026-12-31.md",
+    "docs/REVIEW_ROUND_R271_2026-12-31.json",
+    "scripts/civilian_r271_shared_decimal_prefix.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

@@ -1,0 +1,9 @@
+# Historical civilian aggregate all-witness interval certificate
+
+For each of 810,000 synthetic residual vertex combinations, build affine population endpoint pair a(t),b(t) as functions of income fraction t. Independent reference A(t),B(t) from R160. At reference crossing, other-line sign numerator q=a(B−A)−A(b−a) is quadratic; exact BigInt test endpoints and internal minimum when convex. All b endpoints ≥325632 so every b(t)>0. For z5 reference on [0,9/10], 810,000 tested, 262 interior minima checked, zero failing; two endpoint-equality witnesses, one identical. Therefore z5 is an exact global crossing bound on that interval under these enumerated synthetic affine assumptions. z11 reference on [9/10,1] fails 780 lines, first ID (0,0,0,29), so cannot claim global dominance there. This is interval verification of a historical aggregate residual model, not observed household covariance or engineering.
+
+สรุปไทย: ตรวจพยานทั้งหมดด้วยอสมการกำลังสองแบบจำนวนเต็ม พบพยาน z5 คุมเกณฑ์ทุกกรณีสมมติช่วง 0 ถึง 0.9 แต่ z11 ไม่คุมได้ทั้งช่วง 0.9 ถึง 1 เพราะมี 780 กรณีไม่ผ่าน.
+
+Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69); historical numeric facts only, source not reopened, no raw table redistribution. [R160 witness code](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/e5b1122798d665c5c6035836e7767be99b915051/scripts/civilian_r160_witness_rational_equality.mjs). Next z11 certify bounded [0.9,0.99] or locate failure earlier.
+
+[Result](./CIVILIAN_2015_2017_ALL_WITNESS_INTERVAL_CERTIFICATE_2026-12-31.json), `node scripts/civilian_r161_all_witness_interval.mjs`; V8 checked. Review pending.

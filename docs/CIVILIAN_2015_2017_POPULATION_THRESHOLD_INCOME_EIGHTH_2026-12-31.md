@@ -1,0 +1,7 @@
+# Historical direct eighth income sharing threshold
+
+Fix income fraction1/8, vary population fraction continuously. Enumerate 810,000 affine lines, 2015–17 composition-gap change. Endpoint minima −1816896 and347968 over1.024b; max crossing 28389/33826≈.839266, exact zero boundary. Strict positive iff population fraction higher. Lies between zero .849539 and quarter .828999, but direct calculation not interpolation. Historical conditional arithmetic only; no official Gini, actual residual coupling or engineering.
+
+สรุปไทย: ที่สัดส่วนรายได้ 1/8 คำนวณเกณฑ์ประชากรโดยตรงได้ 28389/33826 ไม่ใช้วิธีประมาณจากเส้นเชื่อม.
+
+Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), numerical facts inherited [R140 code](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/cf85e2d1d5ecfc036055dc523e562cabcd63a694/scripts/civilian_r140_threequarter_income_threshold.mjs), source tables not reopened; no rights transfer. [R141 chord](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/2ee479aaa884473327c034a7e166459bb72c8346/docs/CIVILIAN_2015_2017_THRESHOLD_CHORD_COMPARISON_2026-12-31.md). [Result](./CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_EIGHTH_2026-12-31.json), `node scripts/civilian_r142_eighth_threshold.mjs`; V8 checked. Next three-eighths direct threshold. Review pending.

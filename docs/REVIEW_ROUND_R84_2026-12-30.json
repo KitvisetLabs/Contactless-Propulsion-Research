@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R84",
+  "base": "1957104943eb82faa4c41d2a3fad6b7e94f082c7",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2023H1_Q1_FULL_ROUNDING_IDENTITY_REPAIR_THRESHOLD_2026-12-30.json",
+    "docs/CIVILIAN_2023H1_Q1_FULL_ROUNDING_IDENTITY_REPAIR_THRESHOLD_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R84_2026-12-30.md",
+    "docs/REVIEW_ROUND_R84_2026-12-30.json",
+    "scripts/civilian_r84_q1_identity_threshold.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

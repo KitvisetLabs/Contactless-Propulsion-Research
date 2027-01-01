@@ -1,0 +1,41 @@
+{
+  "source": "KitvisetLabs cross-project integration R01 coverage group, https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4993d27ce8cc7bf72de7588daff79083079498c1/research/integration/CROSS_PROJECT_INTEGRATION_R01.md ; underlying LM-CROSS-EVIDENCE-R50 stages/denominator https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0cbc069734da5b135722e2ee7a9e49fccf116a85/research/LM-CROSS-EVIDENCE-R50.md ; project-owned records Apache-2.0 where authorized, source-specific rights retained; method transfer only. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 population composition PDF21 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=21 and age trip/participation PDF24/25 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=25 ; selected numeric facts, reference-only rights.",
+  "result": {
+    "rows": [
+      {
+        "age": "under22",
+        "weight": 0.091,
+        "rate": 1.09,
+        "participate": 0.53,
+        "tripContribution": 0.09919,
+        "travelerContribution": 0.04823,
+        "tripShare": 0.05965634002730514,
+        "travelerShare": 0.06016416346489696
+      },
+      {
+        "age": "22-60",
+        "weight": 0.77,
+        "rate": 1.85,
+        "participate": 0.89,
+        "tripContribution": 1.4245,
+        "travelerContribution": 0.6853,
+        "tripShare": 0.856744191641256,
+        "travelerShare": 0.8548725113517289
+      },
+      {
+        "age": "over60",
+        "weight": 0.139,
+        "rate": 1,
+        "participate": 0.49,
+        "tripContribution": 0.139,
+        "travelerContribution": 0.06811,
+        "tripShare": 0.0835994683314388,
+        "travelerShare": 0.08496332518337409
+      }
+    ],
+    "trips": 1.6626900000000002,
+    "travelers": 0.80164,
+    "tripPerTraveler": 2.0741105733246847,
+    "scope": "rounded aggregate population and survey age strata; conditional compatibility"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R50",
+  "base": "1c547502331aa60b223de477dca445e1fe047712",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R50_2026-12-30.md",
+    "docs/CIVILIAN_THAILAND_2025_H1_REGIONAL_NONCASH_INCOME_SCOPE_2026-12-30.json",
+    "docs/CIVILIAN_THAILAND_2025_H1_REGIONAL_NONCASH_INCOME_SCOPE_2026-12-30.md",
+    "docs/REVIEW_ROUND_R50_2026-12-30.json",
+    "scripts/civilian_thailand_2025_h1_regional_noncash_scope.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

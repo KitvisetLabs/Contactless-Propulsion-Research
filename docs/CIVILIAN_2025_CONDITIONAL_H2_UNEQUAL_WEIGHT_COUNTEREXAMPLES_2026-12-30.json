@@ -1,0 +1,51 @@
+{
+  "source": "Thailand NSO 2025 full-year Household Socio-Economic Survey [key results PDF2](https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260402154814_97144.pdf#page=2), half-year [income PDF12](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=12), [Table2 PDF25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), R75 values. Original arithmetic; no redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "scope": "expense",
+        "commonDirection": "lower",
+        "counterexample": {
+          "lambdaB": 0.81,
+          "lambdaDen": 0.5,
+          "h2ratio": 15.49195880846674,
+          "distance": 31,
+          "sign": "38046400"
+        }
+      },
+      {
+        "scope": "consumption",
+        "commonDirection": "lower",
+        "counterexample": {
+          "lambdaB": 0.83,
+          "lambdaDen": 0.5,
+          "h2ratio": 17.86868871933381,
+          "distance": 33,
+          "sign": "23936800"
+        }
+      },
+      {
+        "scope": "income",
+        "commonDirection": "higher",
+        "counterexample": {
+          "lambdaB": 0.49,
+          "lambdaDen": 0.63,
+          "h2ratio": 12.090782777978347,
+          "distance": 14,
+          "sign": "-17456600"
+        }
+      },
+      {
+        "scope": "minusNoncash",
+        "commonDirection": "higher",
+        "counterexample": null
+      },
+      {
+        "scope": "work",
+        "commonDirection": "higher",
+        "counterexample": null
+      }
+    ],
+    "scope": "hypothetical unequal weights, no actual H2"
+  }
+}

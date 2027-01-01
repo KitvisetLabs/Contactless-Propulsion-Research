@@ -1,0 +1,63 @@
+{
+  "source": "Thailand OTP, Bangkok Travel Demand Survey 2022 executive summary Oct2023 [Table4-28 PDF68](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=68), [Table4-6 PDF50](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=50), accessed official indexed pages 2026-12-29. Selected historical civilian aggregate mode percentages/totals, original arithmetic.",
+  "result": {
+    "rows": [
+      {
+        "label": "car",
+        "shareChange": -0.011199999999999988,
+        "rawProduct": 12.77696,
+        "adjustedProduct": 14.879999999999999,
+        "modelProduct": 14.956080000000002,
+        "modelVsRaw": 2.179120000000001,
+        "modelVsAdjusted": 0.07608000000000281
+      },
+      {
+        "label": "motorcycle",
+        "shareChange": -0.011800000000000033,
+        "rawProduct": 8.21744,
+        "adjustedProduct": 9.57,
+        "modelProduct": 9.47712,
+        "modelVsRaw": 1.2596799999999995,
+        "modelVsAdjusted": -0.09288000000000096
+      },
+      {
+        "label": "taxi",
+        "shareChange": -0.0013000000000000025,
+        "rawProduct": 1.18496,
+        "adjustedProduct": 1.38,
+        "modelProduct": 1.378995,
+        "modelVsRaw": 0.19403499999999996,
+        "modelVsAdjusted": -0.0010049999999999226
+      },
+      {
+        "label": "public",
+        "shareChange": 0.018600000000000005,
+        "rawProduct": 2.67904,
+        "adjustedProduct": 3.1199999999999997,
+        "modelProduct": 3.78221,
+        "modelVsRaw": 1.10317,
+        "modelVsAdjusted": 0.6622100000000004
+      },
+      {
+        "label": "specialBus",
+        "shareChange": 0.006700000000000001,
+        "rawProduct": 0.30912,
+        "adjustedProduct": 0.36,
+        "modelProduct": 0.576895,
+        "modelVsRaw": 0.26777500000000004,
+        "modelVsAdjusted": 0.21689500000000006
+      },
+      {
+        "label": "walkBike",
+        "shareChange": 0,
+        "rawProduct": 0.56672,
+        "adjustedProduct": 0.6599999999999999,
+        "modelProduct": 0.6787,
+        "modelVsRaw": 0.11197999999999997,
+        "modelVsAdjusted": 0.01870000000000005
+      }
+    ],
+    "surveyModeDenominatorUnresolved": true,
+    "modelIncludesTourists": true
+  }
+}

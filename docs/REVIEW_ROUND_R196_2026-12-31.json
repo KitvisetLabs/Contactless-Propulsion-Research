@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R196",
+  "base": "2efa79efc4aba9c38689087cea3d51cdf3c934b0",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_THIRD_SUPPORTING_TANGENT_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_THIRD_SUPPORTING_TANGENT_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R196_2026-12-31.md",
+    "docs/REVIEW_ROUND_R196_2026-12-31.json",
+    "scripts/civilian_r196_third_tangent.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

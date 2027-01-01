@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R264",
+  "base": "92b9034d4b421ebbfb89fd90ca08801e9a1071d3",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_DIRECT_HALF_WIDTH_BOUNDS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_DIRECT_HALF_WIDTH_BOUNDS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R264_2026-12-31.md",
+    "docs/REVIEW_ROUND_R264_2026-12-31.json",
+    "scripts/civilian_r264_direct_half_widths.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

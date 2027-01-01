@@ -1,0 +1,7 @@
+# Historical civilian metro — independent debt holdout
+
+Fresh official Appendix6 mean debt per ALL households, 2023: Bangkok161050, Nonthaburi267543, Pathum Thani362493, Samut Prakan211962, metro207985 baht. Using R58 exact displayed mean income/expense/travel fit, held-out weighted debt prediction 207868.550 differs from official by 116.450, exact equality rejected. Under R59 independent input rounding box, holding debt means exactly displayed, vertex prediction range207542.221–208194.879 includes official value; continuous convex combinations give feasible matching debt, so rounding-model consistency not refuted. No actual weights or debt causal effect inferred; stock debt is not monthly outlay. Historical household statistics only.
+
+Source: Thailand NSO, 2023 Household Socio-Economic Survey analytical report [Appendix Table6 p146](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/146/), fresh official debt averages; R58 [Table2](https://nso.go.th/nsoweb/storage/survey_detail/2024/20240508083032_89794.pdf#page=31), income [p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/), expense [p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/). Source rights not redistribution licensed.
+
+[Structured result](CIVILIAN_BANGKOK_METRO_2023_DEBT_HOLDOUT_CONSISTENCY_2026-12-30.json), reproduce `node scripts/civilian_bangkok_metro_2023_debt_holdout.mjs`; V8 independently evaluated, independent review pending.

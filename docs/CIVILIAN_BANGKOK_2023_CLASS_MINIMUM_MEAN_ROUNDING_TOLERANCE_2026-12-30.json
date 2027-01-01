@@ -1,0 +1,36 @@
+{
+  "source": "Thailand NSO [2023 province income analytical report, Bangkok Appendix1.1 p157](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/157/), published historical coarse class percentages and means. No report redistribution asserted.",
+  "result": {
+    "tested": 1365,
+    "active": [
+      2,
+      4,
+      11,
+      12
+    ],
+    "epsilon": 0.411692588366017,
+    "primalNumerators": [
+      "28001210000",
+      "69461714000",
+      "15517334000",
+      "20215742000",
+      "54835806000"
+    ],
+    "denominator": "133196000000",
+    "dualNumerators": [
+      "-832046068000000",
+      "-102999178000",
+      "-7829380000",
+      "-86224000000",
+      "-46972000000"
+    ],
+    "dualDenominator": "133196000000",
+    "exactGap": 0,
+    "weights": [
+      0.21022560737559687,
+      0.5215,
+      0.1165,
+      0.15177439262440315
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "source": "Thailand OTP / A21 Consultant, PlanPro Corp., TransConsult, Bangkok Travel Demand Survey Executive Summary Report October 2023, §4.5.2.1 Table4-7 PDF p.51, https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=51 ; primary indexed table, source labels trip production model with BTDS survey 2022 input, direct PDF viewer unavailable; rights unverified, selected factual values only. Accessed 2026-12-29.",
+  "result": {
+    "labels": [
+      "no vehicle",
+      "motorcycle only",
+      "car only",
+      "both"
+    ],
+    "rows": [
+      {
+        "age": "22to60",
+        "purpose": "HBW",
+        "rate": [
+          1.1373,
+          1.3911,
+          1.2931,
+          2.0253
+        ],
+        "order": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "multi_minus_none": 0.8880000000000001
+      },
+      {
+        "age": "under22",
+        "purpose": "HBE",
+        "rate": [
+          1.7278,
+          1.4992,
+          1.1433,
+          1.6235
+        ],
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "multi_minus_none": -0.10430000000000006
+      },
+      {
+        "age": "over60",
+        "purpose": "HBO",
+        "rate": [
+          0.3122,
+          0.2783,
+          0.3617,
+          0.5036
+        ],
+        "order": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "multi_minus_none": 0.19140000000000007
+      }
+    ],
+    "actual_mode_choices": null
+  },
+  "evidence": "textual or ideal mathematical controls; civilian selected official modeling facts"
+}

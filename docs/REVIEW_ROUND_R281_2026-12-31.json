@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R281",
+  "base": "b6b273c8f8a2ab35c70f57f61c20ecdae2de0d79",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SHARED_ROUNDING_ENDPOINT_CANCELLATION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SHARED_ROUNDING_ENDPOINT_CANCELLATION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R281_2026-12-31.md",
+    "docs/REVIEW_ROUND_R281_2026-12-31.json",
+    "scripts/civilian_r281_shared_rounding_endpoint_cancellation.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

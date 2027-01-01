@@ -1,0 +1,7 @@
+undefined
+
+Source: # Historical Bangkok survey: relative vs percentage-point denominator audit
+
+Annual source reports 2017 neither22.6%, 2022 neither8.9%, so any household vehicle77.4→91.1% =13.7 percentage points or17.70% relative. Source text approx14% higher likely percentage-point shorthand, not an exact relative percentage. Annual p.29 states 32.65→25.80 million trips/day and describes 26% reduction; actual forward reduction20.98%, reverse gap26.55%, discrepancy retained without asserting source intention. Source describes changed study area and pandemic conditions, so not a comparable causal trend or contactless demand. Conditional research method (Ancient anonymous Paṭṭhāna, SuttaCentral archive 2016 (Dhamma Society Fund World Tipiṭaka 2005, VRI/CST lineage; Blake Walshe/Bhikkhu Sujato), Vipākattika 1.4.7.1 Hetusabhāga line819 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.4.html ; Kusalattika matching line2429 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29.) distinguishes baseline and scope. Civilian comparison only.
+
+[Structured result](CIVILIAN_BANGKOK_HISTORICAL_CHANGE_DENOMINATOR_AUDIT_2026-12-29.json). Reproduce: `node scripts/civilian_bangkok_historical_change_denominator.mjs`; V8 checked, independent review pending. No new empirical or technical design claim.

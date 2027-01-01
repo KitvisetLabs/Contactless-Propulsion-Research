@@ -1,0 +1,74 @@
+{
+  "source": "Thailand NSO household socio-economic survey [2023 H1 PDF p28](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=28), [2025 H1 PDF p30](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=30) (2023 FY also). Historical aggregate facts, exact R81–82 source transcription reused; fresh visual verification pending; no report redistribution.",
+  "unit": "weightedSumBounds numerator in half-baht times population/2000 units; meanBounds and target in baht",
+  "result": [
+    {
+      "period": "2023H1 lower",
+      "feasible": false,
+      "reason": "empty individual interval",
+      "empty": [
+        1
+      ]
+    },
+    {
+      "period": "2023H1 upper",
+      "feasible": false,
+      "reason": "empty individual interval",
+      "empty": [
+        1
+      ]
+    },
+    {
+      "period": "2023FY lower",
+      "feasible": true,
+      "weightedSumBounds": [
+        "11705964468660513/272117062",
+        "5795581164695988/134522815"
+      ],
+      "meanBounds": [
+        10754.530038124283,
+        10770.62869353423
+      ],
+      "target": 10764.5
+    },
+    {
+      "period": "2023FY upper",
+      "feasible": true,
+      "weightedSumBounds": [
+        "11706368130317003/272117062",
+        "5795814370618452/134522815"
+      ],
+      "meanBounds": [
+        10754.900891070369,
+        10771.062088275607
+      ],
+      "target": 10765.5
+    },
+    {
+      "period": "2025H1 lower",
+      "feasible": true,
+      "weightedSumBounds": [
+        "21347442646/475",
+        "12378206752/275"
+      ],
+      "meanBounds": [
+        11235.496129473684,
+        11252.915229090908
+      ],
+      "target": 11245.5
+    },
+    {
+      "period": "2025H1 upper",
+      "feasible": true,
+      "weightedSumBounds": [
+        "21347935058/475",
+        "4306156599851822/95664525"
+      ],
+      "meanBounds": [
+        11235.755293684211,
+        11253.274397828825
+      ],
+      "target": 11246.5
+    }
+  ]
+}

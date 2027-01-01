@@ -1,0 +1,52 @@
+{
+  "source": "Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), historical numerical facts; [R111](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/f892cfb5b03052b316aed134d54d8f862c3e516b/docs/CIVILIAN_2015_TO_2023_OPEN_TOLERANCE_SCALE_SENSITIVITY_2026-12-30.md).",
+  "result": {
+    "bindingYear": 2023,
+    "commonLambda": [
+      "1752918257518122614200580",
+      "1096564880652354817520144000"
+    ],
+    "cases": [
+      {
+        "year": 2015,
+        "relativeExtraPercent": [
+          "26161723264530991227508375206567061132372939384000",
+          "94009432823714065770486588320104935713810246720000"
+        ],
+        "atMostHalfPercent": true
+      },
+      {
+        "year": 2017,
+        "relativeExtraPercent": [
+          "734250960171759089334156056132863545468920000",
+          "19511348999806482799457956789255201979535360000"
+        ],
+        "atMostHalfPercent": true
+      },
+      {
+        "year": 2019,
+        "relativeExtraPercent": [
+          "539055976495830062452419508961017335597667392343560000",
+          "5269558450527458363172143302385945024551997507222720000"
+        ],
+        "atMostHalfPercent": true
+      },
+      {
+        "year": 2021,
+        "relativeExtraPercent": [
+          "66421583798339210576201621553913284617507520000",
+          "1569818954315554633644238799190590739049072320000"
+        ],
+        "atMostHalfPercent": true
+      },
+      {
+        "year": 2023,
+        "relativeExtraPercent": [
+          "961094299924346946138554484969643668117303241760000",
+          "1922188599848693892277108969939287336234606483520000"
+        ],
+        "atMostHalfPercent": true
+      }
+    ]
+  }
+}

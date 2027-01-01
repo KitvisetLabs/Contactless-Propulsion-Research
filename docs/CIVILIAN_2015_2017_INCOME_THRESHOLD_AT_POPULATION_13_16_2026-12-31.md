@@ -1,0 +1,7 @@
+# Historical income-sharing threshold at population 13/16
+
+At fixed population 13/16, let income sharing λ continuously vary [0,1]. Enumerate 810,000 affine lines for 2015–17 composition-gap changes, endpoint lower bounds −80160 and93408 over1.024b. Each line positive at λ1. Max negative endpoint crossing is 2505/5554≈0.451026, active line a=−80160,b=97568. Exact min at threshold zero, strict robust positive iff λ>2505/5554. Distinguish active line full endpoint97568 from overall full lower93408. Conditional historical socioeconomic arithmetic only, not actual residual dependence or official Gini, no engineering.
+
+สรุปไทย: เมื่อกำหนดประชากรใช้ส่วนคลาดเคลื่อนร่วม 13/16 เกณฑ์บวกของแบบจำลองเกิดเมื่อสัดส่วนร่วมของรายได้สูงกว่า 2505/5554 เท่านั้น ไม่ใช่ข้อยืนยันจากข้อมูลจริง.
+
+Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), historical numerical facts inherited [R134 code](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/aa55c409317ae0a9b3f47cccd509826c88b6fcd4/scripts/civilian_r134_fraction.mjs), no source table reopening or rights transfer. [Result](./CIVILIAN_2015_2017_INCOME_THRESHOLD_AT_POPULATION_13_16_2026-12-31.json), `node scripts/civilian_r135_threshold.mjs`; V8 checked. Next threshold under population 3/4 and7/8 controls. Review pending.

@@ -1,0 +1,110 @@
+{
+  "rows": [
+    {
+      "z": 5,
+      "derivativeNumerator": "-385053622272",
+      "den0": "2164224",
+      "den1": "2169344",
+      "strictlyDecreasing": true,
+      "constant": false
+    },
+    {
+      "z": 11,
+      "derivativeNumerator": "-373949202432",
+      "den0": "2164224",
+      "den1": "2169344",
+      "strictlyDecreasing": true,
+      "constant": false
+    },
+    {
+      "z": 9,
+      "derivativeNumerator": "-352467025920",
+      "den0": "2164224",
+      "den1": "2168832",
+      "strictlyDecreasing": true,
+      "constant": false
+    },
+    {
+      "z": 7,
+      "derivativeNumerator": "-250350403584",
+      "den0": "2164224",
+      "den1": "2167296",
+      "strictlyDecreasing": true,
+      "constant": false
+    },
+    {
+      "z": 6,
+      "derivativeNumerator": "-169780707328",
+      "den0": "2164224",
+      "den1": "2166272",
+      "strictlyDecreasing": true,
+      "constant": false
+    },
+    {
+      "z": 15,
+      "derivativeNumerator": "-79307997184",
+      "den0": "2164224",
+      "den1": "2165248",
+      "strictlyDecreasing": true,
+      "constant": false
+    },
+    {
+      "z": 24,
+      "derivativeNumerator": "0",
+      "den0": "2164224",
+      "den1": "2164224",
+      "strictlyDecreasing": false,
+      "constant": true
+    }
+  ],
+  "matches": [
+    {
+      "exact": [
+        9,
+        10
+      ],
+      "continuousAtEquality": true
+    },
+    {
+      "bracket": [
+        959994717,
+        959994718
+      ],
+      "continuousAtUniqueRoot": true
+    },
+    {
+      "bracket": [
+        974844869,
+        974844870
+      ],
+      "continuousAtUniqueRoot": true
+    },
+    {
+      "bracket": [
+        978780677,
+        978780678
+      ],
+      "continuousAtUniqueRoot": true
+    },
+    {
+      "bracket": [
+        981124829,
+        981124830
+      ],
+      "continuousAtUniqueRoot": true
+    },
+    {
+      "exact": [
+        100039,
+        100798
+      ],
+      "continuousAtEquality": true
+    }
+  ],
+  "sourcePin": {
+    "ref": "c6d385907dc6fe1242b0a9f88dca327add5d585b",
+    "path": "docs/CIVILIAN_2015_2017_GLOBAL_PIECEWISE_THRESHOLD_LEDGER_2026-12-31.json",
+    "sha": "42888280589b17830753712c66d3a684b47640c9"
+  },
+  "actualResidual": null
+}

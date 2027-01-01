@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R230",
+  "base": "923295c431f6306c543c71d18b5c7b1868bc0a1c",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_OUTSIDE_PEAK_BOUNDS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_OUTSIDE_PEAK_BOUNDS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R230_2026-12-31.md",
+    "docs/REVIEW_ROUND_R230_2026-12-31.json",
+    "scripts/civilian_r230_outside_peak_bounds.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}

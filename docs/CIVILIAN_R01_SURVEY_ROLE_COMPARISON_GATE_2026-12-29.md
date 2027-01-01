@@ -1,0 +1,7 @@
+# Civilian survey evidence role gate — cross-project method
+
+R01 coverage group and LM R50 record role boundaries inspire a typed comparison gate for like-role subtraction, not a ban on explicitly labeled cross-role validation analysis. Actual observed car and motorcycle trip shares permit same-unit subtraction; stated questionnaire count, adjusted model share and synthetic equal value do not enter that same estimand. Five positive/negative tests preserve purpose and scope. No operational or hardware work; service comparison only.
+
+Source: KitvisetLabs cross-project integration R01 coverage group, https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4993d27ce8cc7bf72de7588daff79083079498c1/research/integration/CROSS_PROJECT_INTEGRATION_R01.md ; underlying LM-CROSS-EVIDENCE-R50 stages/denominator https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0cbc069734da5b135722e2ee7a9e49fccf116a85/research/LM-CROSS-EVIDENCE-R50.md ; project-owned records Apache-2.0 where authorized, source-specific rights retained; method transfer only. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 report Oct2023 mode share p25, stated preference Table3-4 p30, validation Table4-28 p68 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=68 ; selected public numeric facts, reference-only rights.
+
+[Structured result](CIVILIAN_R01_SURVEY_ROLE_COMPARISON_GATE_2026-12-29.json). Reproduce: `node scripts/civilian_r01_survey_role_gate.mjs`; V8 checked, independent review pending.

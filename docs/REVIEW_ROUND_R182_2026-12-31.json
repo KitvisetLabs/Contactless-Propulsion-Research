@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R182",
+  "base": "3ae5e8ec1aabe02a884afa3da0c60b7a0829d410",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_MAX_CHORD_GAP_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_MAX_CHORD_GAP_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R182_2026-12-31.md",
+    "docs/REVIEW_ROUND_R182_2026-12-31.json",
+    "scripts/civilian_r182_max_chord_gap.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R276",
+  "base": "37af305aacf9d749846941b5a3f072c26847b5cd",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ROUNDING_MARGIN_COMPARISON_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ROUNDING_MARGIN_COMPARISON_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R276_2026-12-31.md",
+    "docs/REVIEW_ROUND_R276_2026-12-31.json",
+    "scripts/civilian_r276_rounding_margin_comparison.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

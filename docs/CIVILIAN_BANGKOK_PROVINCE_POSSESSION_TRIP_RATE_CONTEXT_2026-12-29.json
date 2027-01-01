@@ -1,0 +1,100 @@
+{
+  "source": "Thailand OTP / A21 Consultant, PlanPro Corp., TransConsult, Bangkok Travel and Transport Information Report in the Form of Annual Report, 2023, PDF pp.14 and16 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=14 and #page=16. Primary parsed ownership table and indexed trip rate chart; rights unverified, selected aggregate facts only. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "area": "Bangkok",
+        "none": 12,
+        "m": 27,
+        "c": 31,
+        "b": 31,
+        "rate": 1.73,
+        "anyCar": 62,
+        "anyMotor": 58,
+        "printedSum": 101
+      },
+      {
+        "area": "Nonthaburi",
+        "none": 8,
+        "m": 22,
+        "c": 32,
+        "b": 38,
+        "rate": 1.61,
+        "anyCar": 70,
+        "anyMotor": 60,
+        "printedSum": 100
+      },
+      {
+        "area": "Pathum Thani",
+        "none": 6,
+        "m": 22,
+        "c": 27,
+        "b": 45,
+        "rate": 1.48,
+        "anyCar": 72,
+        "anyMotor": 67,
+        "printedSum": 100
+      },
+      {
+        "area": "Samut Prakan",
+        "none": 6,
+        "m": 25,
+        "c": 24,
+        "b": 46,
+        "rate": 1.61,
+        "anyCar": 70,
+        "anyMotor": 71,
+        "printedSum": 101
+      },
+      {
+        "area": "Samut Sakhon",
+        "none": 6,
+        "m": 23,
+        "c": 23,
+        "b": 47,
+        "rate": 1.8,
+        "anyCar": 70,
+        "anyMotor": 70,
+        "printedSum": 99
+      },
+      {
+        "area": "Nakhon Pathom",
+        "none": 4,
+        "m": 25,
+        "c": 21,
+        "b": 50,
+        "rate": 1.56,
+        "anyCar": 71,
+        "anyMotor": 75,
+        "printedSum": 100
+      },
+      {
+        "area": "Chachoengsao",
+        "none": 1,
+        "m": 31,
+        "c": 25,
+        "b": 43,
+        "rate": 1.42,
+        "anyCar": 68,
+        "anyMotor": 74,
+        "printedSum": 100
+      },
+      {
+        "area": "Phra Nakhon Si Ayutthaya",
+        "none": 4,
+        "m": 31,
+        "c": 15,
+        "b": 50,
+        "rate": 1.48,
+        "anyCar": 65,
+        "anyMotor": 81,
+        "printedSum": 100
+      }
+    ],
+    "comparison": [
+      "Chachoengsao",
+      "Samut Sakhon"
+    ]
+  },
+  "evidence": "textual or ideal mathematical controls; civilian survey selected public aggregate facts"
+}

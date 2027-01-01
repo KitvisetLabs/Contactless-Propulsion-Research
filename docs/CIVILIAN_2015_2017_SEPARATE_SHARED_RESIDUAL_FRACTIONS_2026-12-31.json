@@ -1,0 +1,83 @@
+[
+  {
+    "populationFraction": 0,
+    "incomeFraction": 0,
+    "bounds": [
+      -28728,
+      44600
+    ],
+    "checks": 810000
+  },
+  {
+    "populationFraction": 0,
+    "incomeFraction": 0.5,
+    "bounds": [
+      -27372,
+      43204
+    ],
+    "checks": 810000
+  },
+  {
+    "populationFraction": 0,
+    "incomeFraction": 1,
+    "bounds": [
+      -26024,
+      41968
+    ],
+    "checks": 810000
+  },
+  {
+    "populationFraction": 0.5,
+    "incomeFraction": 0,
+    "bounds": [
+      -11820,
+      27652
+    ],
+    "checks": 810000
+  },
+  {
+    "populationFraction": 0.5,
+    "incomeFraction": 0.5,
+    "bounds": [
+      -10444,
+      26276
+    ],
+    "checks": 810000
+  },
+  {
+    "populationFraction": 0.5,
+    "incomeFraction": 1,
+    "bounds": [
+      -9108,
+      25020
+    ],
+    "checks": 810000
+  },
+  {
+    "populationFraction": 1,
+    "incomeFraction": 0,
+    "bounds": [
+      5088,
+      10704
+    ],
+    "checks": 810000
+  },
+  {
+    "populationFraction": 1,
+    "incomeFraction": 0.5,
+    "bounds": [
+      6484,
+      9348
+    ],
+    "checks": 810000
+  },
+  {
+    "populationFraction": 1,
+    "incomeFraction": 1,
+    "bounds": [
+      7800,
+      8072
+    ],
+    "checks": 810000
+  }
+]

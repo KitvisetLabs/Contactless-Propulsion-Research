@@ -1,0 +1,17 @@
+{
+  "denominator": 1024000000,
+  "threshold": [
+    2505,
+    5554
+  ],
+  "fraction": 0.4510262873604609,
+  "checks": 810000,
+  "lo0": -80160,
+  "lo1": 93408,
+  "active": {
+    "a": -80160,
+    "b": 97568
+  },
+  "boundaryNumerator": 0,
+  "strictPositive": "income-sharing fraction > threshold"
+}

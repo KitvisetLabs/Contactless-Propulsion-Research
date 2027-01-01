@@ -1,0 +1,60 @@
+{
+  "source": {
+    "creator": "Thailand Office of Transport and Traffic Policy and Planning; consultants A21 Consultant, PlanPro Corp., TransConsult",
+    "title": "Bangkok Travel Demand Survey Executive Summary Report",
+    "version": "October 2023; survey Nov 2021–Mar 2022; Chapter 3.1.2",
+    "url": "https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=25",
+    "rights": "Public official report; specific redistribution license not located; attributed individual factual values and original arithmetic only, no report, chart or copied table",
+    "accessed": "2026-12-29",
+    "geography": "urban parts of Bangkok and seven nearby provinces, 77 districts, 6630 km²"
+  },
+  "survey": {
+    "sample_households": 74704,
+    "field_period": "2021-11-01 to 2022-03-31",
+    "reported_trips_million_per_day": 25.8,
+    "average_trip_rate_all_persons": 1.66,
+    "traveling_share": 0.8,
+    "reported_trip_rate_travelers": 2.08
+  },
+  "source_percent_tenths": {
+    "main_modes": {
+      "car": 496,
+      "motorcycle": 319,
+      "public_transport": 104,
+      "school_bus": 12,
+      "motorcycle_taxi": 25,
+      "taxi_grab": 20,
+      "walk_bike": 22
+    },
+    "household_ownership": {
+      "both": 372,
+      "none": 89,
+      "motorcycle_only": 255,
+      "car_only": 284
+    }
+  },
+  "derived": {
+    "mode_sum_pct": 99.8,
+    "unallocated_rounding_pct": 0.2,
+    "car_motorcycle_combined_pct": 81.5,
+    "car_minus_motorcycle_pp": 17.7,
+    "household_ownership_any_car_pct": 65.6,
+    "household_ownership_any_motorcycle_pct": 62.7,
+    "household_no_vehicle_pct": 8.9,
+    "trip_rate_approx_travelers": 2.0749999999999997
+  },
+  "checks": {
+    "mode_rounding_not_redistributed": true,
+    "household_sum_100": true,
+    "mode_combined": true,
+    "households_distinct": true,
+    "trip_rate_consistent": true
+  },
+  "unknown": {
+    "contactless_demand": null,
+    "disability_specific_access": null,
+    "current_national_trip_mode": null,
+    "physical_performance": null
+  },
+  "runtime": "JavaScript V8"
+}

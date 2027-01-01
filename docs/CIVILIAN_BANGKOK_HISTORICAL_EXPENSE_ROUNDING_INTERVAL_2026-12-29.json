@@ -1,0 +1,41 @@
+{
+  "source": "KitvisetLabs R07 directed-context/resource-yield groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b95cda32e36ffc5b3038aee4522cc22776122518/research/integration/CROSS_PROJECT_INTEGRATION_R07.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; Thailand OTP Bangkok road relief report Fig3-2 PDF58 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project06/07_Summary_Report_Eng_compressed.pdf#page=58 shares ; OTP Bangkok Travel Demand Survey 2022 annual A21 Consultant/PlanPro/TransConsult PDF16 totals https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=16 and PDF28 expense means; selected historical facts reference-only.",
+  "result": [
+    {
+      "mode": "car",
+      "intervals": [
+        [
+          784.7560875000001,
+          802.1860125000001
+        ],
+        [
+          695.3723124999999,
+          712.3161375000001
+        ]
+      ],
+      "delta": [
+        -106.81370000000015,
+        -72.43995000000007
+      ],
+      "direction": "negative"
+    },
+    {
+      "mode": "motorcycle",
+      "intervals": [
+        [
+          73.4409375,
+          81.76376249999998
+        ],
+        [
+          94.3158125,
+          103.23843750000002
+        ]
+      ],
+      "delta": [
+        12.552050000000023,
+        29.797500000000014
+      ],
+      "direction": "positive"
+    }
+  ]
+}

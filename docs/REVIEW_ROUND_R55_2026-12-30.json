@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R55",
+  "base": "985295cbfd51de90c116ebea0c440e983dad442d",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_CONDITIONAL_MIXTURE_RANGE_2026-12-30.json",
+    "docs/CIVILIAN_BANGKOK_METRO_2023_CONDITIONAL_MIXTURE_RANGE_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R55_2026-12-30.md",
+    "docs/REVIEW_ROUND_R55_2026-12-30.json",
+    "scripts/civilian_bangkok_metro_2023_conditional_mixture_range.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

@@ -1,0 +1,7 @@
+# Civilian historical full-year grouped-share joint point mean
+
+Use newly observed official Table I annual 2019,2021,2023, same historical full-year table. Apply R82 exact simultaneous population sum/income share sum solver to printed group monetary means. Outcomes: 2019FY feasible (9445.97071502216–9460.002190729656); 2021FY feasible (9808.73014456732–9819.99001247576); 2023FY feasible (10754.715464597326–10770.845390904919). Unlike the separate 2023H1 Q1 failure, these results use full-year populations and income shares. The solver intersects rounding-compatible population intervals and computes exact constrained weighted mean extrema, not actual survey weights. Do not infer individual income, current inequality, policy effects or vehicle engineering. Next test annual rounding of group and national means; verify printed table image where possible.
+
+Source: Thailand National Statistical Office, [2023 Household Socio-Economic Survey Table I, PDF page69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), official indexed table read Dec30 2026; [figures 17/18 p60](https://www.nso.go.th/nsoweb/storage/survey_detail/2024/20240702120458_45133.pdf#page=60). Historical numerical facts reproduced selectively in script; rights not asserted for complete report.
+
+[Structured result](CIVILIAN_2019_2021_2023_GROUPED_SHARE_JOINT_POINT_MEAN_2026-12-30.json), reproduce `node scripts/civilian_r85_historical_joint_mean.mjs`; V8 independently evaluated, independent review pending.

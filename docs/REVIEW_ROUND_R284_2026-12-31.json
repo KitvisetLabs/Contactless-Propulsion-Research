@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R284",
+  "base": "b7ef3202cf88f69a7b31bcdcd9999e006ca58ef1",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ROUNDING_CENTER_GAP_QUOTIENT_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ROUNDING_CENTER_GAP_QUOTIENT_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R284_2026-12-31.md",
+    "docs/REVIEW_ROUND_R284_2026-12-31.json",
+    "scripts/civilian_r284_rounding_center_gap_quotient.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R112",
+  "base": "f892cfb5b03052b316aed134d54d8f862c3e516b",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2015_TO_2023_COMMON_RELATIVE_TOLERANCE_MIXTURE_2026-12-30.json",
+    "docs/CIVILIAN_2015_TO_2023_COMMON_RELATIVE_TOLERANCE_MIXTURE_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R112_2026-12-30.md",
+    "docs/REVIEW_ROUND_R112_2026-12-30.json",
+    "scripts/civilian_r112_common_relative_tolerance.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

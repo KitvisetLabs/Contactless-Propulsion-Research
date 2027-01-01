@@ -1,0 +1,7 @@
+# Historical population threshold with full income sharing
+
+Hold income residual identical across 2015 and2017; allow population shared fraction λ continuously. Enumerate 27,000 affine lines. Endpoint minima −1665536 and499200 over1.024b. Max negative crossing 1084/1409≈.76934, active endpoints−1665024,499200; exact min at threshold0, conditional strict positive iff λ>1084/1409. Distinguish active negative endpoint from overall minimum. Historical conditional socioeconomic arithmetic, not actual residual correlation or official Gini, no engineering.
+
+สรุปไทย: เมื่อสมมติส่วนคลาดเคลื่อนรายได้ร่วมเต็มที่ เกณฑ์ส่วนคลาดเคลื่อนประชากรต้องสูงกว่า 1084/1409 จึงรับประกันเครื่องหมายบวกในแบบจำลองเท่านั้น.
+
+Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), historical numerical facts inherited [R136 code](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/1ad17ac225cac6093ac22608f64b2e9db4081557/scripts/civilian_r136_flanks.mjs), tables not reopened, no rights transfer. [Result](./CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_FULL_2026-12-31.json), `node scripts/civilian_r137_population_threshold.mjs`; V8 checked. Next half-income-sharing population threshold. Review pending.

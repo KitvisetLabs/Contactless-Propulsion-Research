@@ -1,0 +1,43 @@
+{
+  "source": "Thailand OTP, A21 Consultant, PlanPro, TransConsult, Bangkok Travel Demand Survey 2022 executive summary (Oct 2023), §4.5.1 Table4-6 printed p44/PDF p50 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=50 ; source via official indexed page, rights not established; limited numeric facts and original math.",
+  "result": {
+    "deltaSum": 4.24,
+    "net": 4.239999999999998,
+    "uniform": 1.1645962732919255,
+    "rows": [
+      {
+        "name": "work",
+        "raw": 13.62,
+        "adjusted": 14.98,
+        "delta": 1.3600000000000012,
+        "factor": 1.0998531571218797,
+        "contribution": 0.3207547169811325
+      },
+      {
+        "name": "education",
+        "raw": 1.24,
+        "adjusted": 4.6,
+        "delta": 3.3599999999999994,
+        "factor": 3.7096774193548385,
+        "contribution": 0.7924528301886794
+      },
+      {
+        "name": "other-home",
+        "raw": 9.9,
+        "adjusted": 6.93,
+        "delta": -2.9700000000000006,
+        "factor": 0.7,
+        "contribution": -0.700471698113208
+      },
+      {
+        "name": "non-home",
+        "raw": 1,
+        "adjusted": 3.49,
+        "delta": 2.49,
+        "factor": 3.49,
+        "contribution": 0.5872641509433965
+      }
+    ],
+    "uniformMaxAbsResidual": 4.599503105590063
+  }
+}

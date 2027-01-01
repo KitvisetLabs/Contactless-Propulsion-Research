@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R161",
+  "base": "e5b1122798d665c5c6035836e7767be99b915051",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_ALL_WITNESS_INTERVAL_CERTIFICATE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_ALL_WITNESS_INTERVAL_CERTIFICATE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R161_2026-12-31.md",
+    "docs/REVIEW_ROUND_R161_2026-12-31.json",
+    "scripts/civilian_r161_all_witness_interval.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

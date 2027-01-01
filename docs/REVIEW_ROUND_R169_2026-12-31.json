@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R169",
+  "base": "d31dde81f2f98bf663eba79c03f1ea058da6f6a4",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_FOURTH_WITNESS_ROOT_ISOLATION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_FOURTH_WITNESS_ROOT_ISOLATION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R169_2026-12-31.md",
+    "docs/REVIEW_ROUND_R169_2026-12-31.json",
+    "scripts/civilian_r169_fourth_witness_root.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

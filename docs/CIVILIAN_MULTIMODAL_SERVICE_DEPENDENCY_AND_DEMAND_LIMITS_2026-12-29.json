@@ -1,0 +1,43 @@
+{
+  "sources": [
+    {
+      "creator": "UK DfT",
+      "version": "NTS 2025, 3 Dec 2026 update",
+      "url": "https://www.gov.uk/government/statistics/national-travel-survey-2025/nts-2025-mode-share-and-multi-modal-trips"
+    },
+    {
+      "creator": "UK DfT",
+      "version": "NTS 2025 quality report",
+      "url": "https://www.gov.uk/government/statistics/national-travel-survey-2025/nts-2025-quality-report"
+    }
+  ],
+  "rights": "Crown copyright 2026 OGL v3 https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "accessed": "2026-12-29",
+  "facts": {
+    "all_single_mode_pct": 93,
+    "all_multimodal_pct": 7,
+    "multimodal_starts_walk_pct": 56,
+    "public_single_mode_pct": 48,
+    "public_multimodal_pct": 52,
+    "multimodal_public_more_than_one_public_mode_england_pct": 21,
+    "multimodal_public_more_than_one_public_mode_london_pct": 27
+  },
+  "derived": {
+    "all_trips_multimodal_start_walk_approx_pct": 3.9200000000000004,
+    "london_minus_england_multi_public_pp": 6,
+    "public_multimodal_minus_all_multimodal_pp": 45
+  },
+  "checks": {
+    "all_partition": true,
+    "public_partition": true,
+    "chain_product": true,
+    "relative_condition_not_general": true
+  },
+  "runtime": "JavaScript V8",
+  "unknown": {
+    "thai_matched_data": null,
+    "contactless_preference": null,
+    "mode_specific_occupancy": null,
+    "energy": null
+  }
+}

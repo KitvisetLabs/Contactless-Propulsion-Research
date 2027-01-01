@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R219",
+  "base": "6e9f1c5cba55e1e7826f6fa98ff9364a4a5fbd78",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FOUR_PIECE_ACTIVE_SUPPORTS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FOUR_PIECE_ACTIVE_SUPPORTS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R219_2026-12-31.md",
+    "docs/REVIEW_ROUND_R219_2026-12-31.json",
+    "scripts/civilian_r219_four_piece_active.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

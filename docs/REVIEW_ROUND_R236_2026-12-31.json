@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R236",
+  "base": "b4a6e8f0fa7332616f7c3c1181e9406c246d5358",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_REFINED_SWITCH_KNOT_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_REFINED_SWITCH_KNOT_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R236_2026-12-31.md",
+    "docs/REVIEW_ROUND_R236_2026-12-31.json",
+    "scripts/civilian_r236_refined_switch_knot.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}

@@ -1,0 +1,7 @@
+# Civilian joint age-purpose-mode cannot be recovered from marginals
+
+Combine previous compatible rounded age-purpose contributions and reported main-mode marginal only under same trip-population assumption. Fréchet bounds for youth-study/motorcycle span 0–100% of youth-study trips; working-age work/car also wide. These are mathematical conditional bounds, not observed mode preferences, age-specific demand or safety/access design. Need actual cross-tab and survey weights. R03 matched-conditions discipline prevents substituting a marginal for paired evidence. No technical engineering.
+
+Source: KitvisetLabs R03 matched-conditions group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2973cf100f65356aa91fa7a0c800a04bc883f63b/research/integration/CROSS_PROJECT_INTEGRATION_R03.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. Methods only. ; Thailand OTP A21 Consultant/PlanPro/TransConsult Bangkok Travel Demand Survey 2022 executive report Oct2023 population PDF21, age purpose/participation and main mode PDF25 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=25 ; selected public facts, reference-only rights.
+
+[Structured result](CIVILIAN_BANGKOK_AGE_PURPOSE_MODE_JOINT_BOUNDS_2026-12-29.json). Reproduce: `node scripts/civilian_bangkok_age_purpose_mode_bounds.mjs`; V8 checked, independent review pending.

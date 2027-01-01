@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R256",
+  "base": "7b3d5524221bd21ffcb40beefd9f887e3849c631",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_CENTERED_CURVATURE_SYMMETRY_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_CENTERED_CURVATURE_SYMMETRY_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R256_2026-12-31.md",
+    "docs/REVIEW_ROUND_R256_2026-12-31.json",
+    "scripts/civilian_r256_centered_curvature_symmetry.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

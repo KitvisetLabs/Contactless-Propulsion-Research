@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R159",
+  "base": "364d92944bcacc7b291e274601c399331ca1ea68",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_THRESHOLD_ACTIVE_VERTEX_IDENTITY_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_THRESHOLD_ACTIVE_VERTEX_IDENTITY_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R159_2026-12-31.md",
+    "docs/REVIEW_ROUND_R159_2026-12-31.json",
+    "scripts/civilian_r159_active_vertex_identity.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge; README untouched, civilian artifacts only."
+}

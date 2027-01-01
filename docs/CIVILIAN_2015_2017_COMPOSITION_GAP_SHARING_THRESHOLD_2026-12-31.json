@@ -1,0 +1,32 @@
+[
+  {
+    "mode": "population",
+    "from": 2015,
+    "to": 2017,
+    "threshold": [
+      1197,
+      1409
+    ],
+    "fraction": 0.8495386799148332,
+    "active": {
+      "a": -28728,
+      "b": 5088
+    },
+    "checks": 27000,
+    "independentMin": -28728,
+    "fullMin": 5088,
+    "boundaryMargin": 0,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "income",
+    "from": 2015,
+    "to": 2017,
+    "threshold": null,
+    "checks": 27000,
+    "independentMin": -28728,
+    "fullMin": -26024,
+    "constantWitness": -26024,
+    "strictPositivePossible": false
+  }
+]

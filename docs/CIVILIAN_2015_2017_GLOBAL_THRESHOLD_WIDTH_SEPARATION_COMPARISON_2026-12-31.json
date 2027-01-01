@@ -1,0 +1,15 @@
+{
+  "ratioBounds": [
+    [
+      "5828427124",
+      "3732050808"
+    ],
+    [
+      "5828427126",
+      "3732050807"
+    ]
+  ],
+  "widthDifference": "2 log((3+2sqrt(2))/(2+sqrt(3)))>0",
+  "checks": 6,
+  "actualResidual": null
+}

@@ -1,0 +1,143 @@
+{
+  "source": "Thailand NSO 2025 full-year Household Socio-Economic Survey [key results PDF2](https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260402154814_97144.pdf#page=2), 2025 half-year [income PDF12](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=12), [Table2 PDF25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25). R74 source values. Original arithmetic; no redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "scope": "expense",
+        "direction": "lower",
+        "cases": [
+          {
+            "hypotheticalH1Weight": 0.45,
+            "conditionalH2Ratio": 15.152627881729357,
+            "conditionalH2Broad": 3451.2727272727275,
+            "numerator": "37964",
+            "denominator": "250544"
+          },
+          {
+            "hypotheticalH1Weight": 0.5,
+            "conditionalH2Ratio": 15.12075603780189,
+            "conditionalH2Broad": 3456,
+            "numerator": "34560",
+            "denominator": "228560"
+          },
+          {
+            "hypotheticalH1Weight": 0.55,
+            "conditionalH2Ratio": 15.082100534428006,
+            "conditionalH2Broad": 3461.777777777778,
+            "numerator": "31156",
+            "denominator": "206576"
+          }
+        ]
+      },
+      {
+        "scope": "consumption",
+        "direction": "lower",
+        "cases": [
+          {
+            "hypotheticalH1Weight": 0.45,
+            "conditionalH2Ratio": 17.405257704545246,
+            "conditionalH2Broad": 3451.2727272727275,
+            "numerator": "37964",
+            "denominator": "218118"
+          },
+          {
+            "hypotheticalH1Weight": 0.5,
+            "conditionalH2Ratio": 17.361599517733346,
+            "conditionalH2Broad": 3456,
+            "numerator": "34560",
+            "denominator": "199060"
+          },
+          {
+            "hypotheticalH1Weight": 0.55,
+            "conditionalH2Ratio": 17.308696570038112,
+            "conditionalH2Broad": 3461.777777777778,
+            "numerator": "31156",
+            "denominator": "180002"
+          }
+        ]
+      },
+      {
+        "scope": "income",
+        "direction": "higher",
+        "cases": [
+          {
+            "hypotheticalH1Weight": 0.45,
+            "conditionalH2Ratio": 12.136789844022237,
+            "conditionalH2Broad": 3451.2727272727275,
+            "numerator": "37964",
+            "denominator": "312801"
+          },
+          {
+            "hypotheticalH1Weight": 0.5,
+            "conditionalH2Ratio": 12.141226067099947,
+            "conditionalH2Broad": 3456,
+            "numerator": "34560",
+            "denominator": "284650"
+          },
+          {
+            "hypotheticalH1Weight": 0.55,
+            "conditionalH2Ratio": 12.14663604926335,
+            "conditionalH2Broad": 3461.777777777778,
+            "numerator": "31156",
+            "denominator": "256499"
+          }
+        ]
+      },
+      {
+        "scope": "minusNoncash",
+        "direction": "higher",
+        "cases": [
+          {
+            "hypotheticalH1Weight": 0.45,
+            "conditionalH2Ratio": 14.337128722219076,
+            "conditionalH2Broad": 3451.2727272727275,
+            "numerator": "37964",
+            "denominator": "264795"
+          },
+          {
+            "hypotheticalH1Weight": 0.5,
+            "conditionalH2Ratio": 14.37185511706242,
+            "conditionalH2Broad": 3456,
+            "numerator": "34560",
+            "denominator": "240470"
+          },
+          {
+            "hypotheticalH1Weight": 0.55,
+            "conditionalH2Ratio": 14.414397742256355,
+            "conditionalH2Broad": 3461.777777777778,
+            "numerator": "31156",
+            "denominator": "216145"
+          }
+        ]
+      },
+      {
+        "scope": "work",
+        "direction": "higher",
+        "cases": [
+          {
+            "hypotheticalH1Weight": 0.45,
+            "conditionalH2Ratio": 17.808758959732803,
+            "conditionalH2Broad": 3451.2727272727275,
+            "numerator": "37964",
+            "denominator": "213176"
+          },
+          {
+            "hypotheticalH1Weight": 0.5,
+            "conditionalH2Ratio": 17.854928704277743,
+            "conditionalH2Broad": 3456,
+            "numerator": "34560",
+            "denominator": "193560"
+          },
+          {
+            "hypotheticalH1Weight": 0.55,
+            "conditionalH2Ratio": 17.91151175090834,
+            "conditionalH2Broad": 3461.777777777778,
+            "numerator": "31156",
+            "denominator": "173944"
+          }
+        ]
+      }
+    ],
+    "scope": "common weight conditional scenarios, not observed second half"
+  }
+}

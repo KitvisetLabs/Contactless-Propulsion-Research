@@ -1,0 +1,18 @@
+{
+  "denominator": 262144000000,
+  "threshold": [
+    4486283,
+    5783554
+  ],
+  "fraction": 0.7756965699637282,
+  "lo0": -430683168,
+  "lo1": 124538016,
+  "active": {
+    "a": -430683168,
+    "b": 124538016
+  },
+  "checks": 810000,
+  "boundaryNumerator": 0,
+  "comparisonArithmetic": "BigInt cross-products and boundary",
+  "strictPositive": "population fraction > threshold"
+}

@@ -1,0 +1,25 @@
+{
+  "values": [
+    {
+      "year": 2023,
+      "total_baht_per_month": 23695,
+      "vehicle_transport_baht_per_month": 3803,
+      "reported_share_pct": 16,
+      "computed_ratio_pct": 16.04979953576704
+    },
+    {
+      "year": 2024,
+      "total_baht_per_month": 22282,
+      "vehicle_transport_baht_per_month": 3713,
+      "reported_share_pct": 16.7,
+      "computed_ratio_pct": 16.663674715016604
+    }
+  ],
+  "transport_nominal_change_baht": -90,
+  "transport_nominal_change_pct": -2.366552721535631,
+  "total_nominal_change_pct": -5.963283393120911,
+  "ratio_change_pp": 0.6138751792495647,
+  "reported_ratio_change_pp": 0.6999999999999993,
+  "scope": "national average household nominal expenditure, not affordability distribution",
+  "source": "National Statistical Office of Thailand, 2024 Household Socio-Economic Survey, executive summary pp.xii–xiii and §3.3.2 (2024, nationwide 57,600 sample households, Jan–Dec), https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260128091234_49296.pdf#page=12 ; NSO Statistical Yearbook Thailand 2025 figure 8.2, https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2025/290/ ; accessed 2026-12-29. Reuse licence not verified, numerical facts and references only."
+}

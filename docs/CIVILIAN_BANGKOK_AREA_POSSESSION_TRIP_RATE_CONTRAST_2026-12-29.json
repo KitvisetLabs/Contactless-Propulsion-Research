@@ -1,0 +1,46 @@
+{
+  "source": "# Geographic ownership and population trip rates do not identify behavior\n\nCBD, urban and suburban household possession shares differ; any car57,67,70%, any motorcycle56,63,73%, overlapping categories. Population average daily trips/person 1.77,1.66,1.55 respectively, opposite area ordering. Suburban minus CBD +13pp car, +17pp motorcycle, −0.22 trips/person/day. This is cross-denominator descriptive contrast not household association, causal transport access or mode preference. Source printed urban category sum99%; preserve rounding. Conditional method from Paṭṭhāna (Ancient anonymous Paṭṭhāna, SuttaCentral archive 2016 (Dhamma Society Fund World Tipiṭaka 2005, VRI/CST lineage; Blake Walshe/Bhikkhu Sujato), Vipākattika 1.4.7.1/.2 Suddha lines816 and857 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.4.html ; Kusalattika matching lines2426,2830 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29.) tests alternative conditions, no technical vehicle design.",
+  "result": {
+    "rows": [
+      {
+        "area": "CBD",
+        "none": 13,
+        "m": 30,
+        "c": 31,
+        "b": 26,
+        "rate": 1.77,
+        "anyMotor": 56,
+        "anyCar": 57,
+        "printedSum": 100
+      },
+      {
+        "area": "Urban",
+        "none": 8,
+        "m": 24,
+        "c": 28,
+        "b": 39,
+        "rate": 1.66,
+        "anyMotor": 63,
+        "anyCar": 67,
+        "printedSum": 99
+      },
+      {
+        "area": "Suburban",
+        "none": 5,
+        "m": 25,
+        "c": 22,
+        "b": 48,
+        "rate": 1.55,
+        "anyMotor": 73,
+        "anyCar": 70,
+        "printedSum": 100
+      }
+    ],
+    "suburban_minus_cbd": {
+      "anyCar": 13,
+      "anyMotor": 17,
+      "trip_rate": -0.21999999999999997
+    }
+  },
+  "evidence": "textual or ideal mathematical controls; civilian survey selected aggregate facts"
+}

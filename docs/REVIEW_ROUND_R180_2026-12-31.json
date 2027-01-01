@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R180",
+  "base": "168a774d948d7435ca9b23adc14875eb938255e4",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_CONVEXITY_CERTIFICATE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_CONVEXITY_CERTIFICATE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R180_2026-12-31.md",
+    "docs/REVIEW_ROUND_R180_2026-12-31.json",
+    "scripts/civilian_r180_threshold_convexity.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

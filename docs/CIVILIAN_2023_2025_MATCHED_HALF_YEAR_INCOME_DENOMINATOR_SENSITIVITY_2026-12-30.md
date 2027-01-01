@@ -1,0 +1,7 @@
+# Historical national matched first-half income-denominator sensitivity
+
+National broad vehicle+travel aggregate 3880→3404 (2025 headline3405 separate). Jan–Jun total income29502→28151, noncash4232→3826, work income20799→19616. Ratio of displayed broad mean to total expense15.9264→15.4840%, total income13.1517→12.0919%, income minus noncash15.3542→13.9938%, work income18.6547→17.3532%. All decline by exact cross-product; robust to these four denominator scopes. Subtraction of noncash is a defined proxy, not official recurring cash income, liquidity or individual burden. Nominal household statistics only.
+
+Source: Thailand NSO 2023 first-half household survey [income PDF12](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=12), directly read report lines162–169; 2025 first-half [income PDF12](https://www.nso.go.th/nsoweb/storage/survey_detail/2025/20251001104758_58836.pdf#page=12), freshly verified; R69 expense [2023 Table2](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20231102091434_51782.pdf#page=23) and [2025 Table2](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25). No redistribution license established.
+
+[Structured result](CIVILIAN_2023_2025_MATCHED_HALF_YEAR_INCOME_DENOMINATOR_SENSITIVITY_2026-12-30.json), reproduce `node scripts/civilian_2023_2025_matched_half_year_income_denominator.mjs`; V8 independently evaluated, independent review pending.

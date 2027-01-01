@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R49",
+  "base": "6ee10364bf868e4e17c193ce519a75b429a40331",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R49_2026-12-30.md",
+    "docs/CIVILIAN_THAILAND_2025_H1_EXACT_MINIMUM_ROUNDING_TOLERANCE_2026-12-30.json",
+    "docs/CIVILIAN_THAILAND_2025_H1_EXACT_MINIMUM_ROUNDING_TOLERANCE_2026-12-30.md",
+    "docs/REVIEW_ROUND_R49_2026-12-30.json",
+    "scripts/civilian_thailand_2025_h1_exact_minimum_tolerance.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

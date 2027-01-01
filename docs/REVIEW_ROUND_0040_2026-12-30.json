@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "00:40 ICT",
+  "base": "65b0d7d1f17bc40f2f2225816fe0b1bd00e2c390",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_0040_2026-12-30.md",
+    "docs/CIVILIAN_THAILAND_EXACT_FOUR_MEAN_DUAL_CERTIFICATE_2026-12-30.json",
+    "docs/CIVILIAN_THAILAND_EXACT_FOUR_MEAN_DUAL_CERTIFICATE_2026-12-30.md",
+    "docs/REVIEW_ROUND_0040_2026-12-30.json",
+    "scripts/civilian_thailand_exact_four_mean_dual.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

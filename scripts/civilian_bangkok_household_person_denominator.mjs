@@ -1,0 +1,1 @@
+const B=3103483,T=5883543,O=T-B;const rows=[[1,4],[2,4],[2,3]].map(([lo,hi])=>({lo,hi,low:B*lo/(B*lo+O*hi),high:B*hi/(B*hi+O*lo)}));if(rows.some(r=>r.low>=B/T||r.high<=B/T))throw Error("bound");const result={B,T,householdShare:B/T,rows,actualHouseholdSize:null};if(typeof console!=="undefined")console.log(JSON.stringify(result));

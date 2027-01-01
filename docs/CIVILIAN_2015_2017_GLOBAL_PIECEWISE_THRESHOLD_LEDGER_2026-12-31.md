@@ -1,0 +1,9 @@
+# Historical civilian aggregate seven-piece global threshold ledger
+
+Aggregate 15 independently re-read exact result blob pins R160–R177 (selection in JSON). Active synthetic residual witness z sequence5,11,9,7,6,15,24. Boundary cuts: exact9/10, root brackets [.959994717,.959994718], [.974844869,.974844870], [.978780677,.978780678], [.981124829,.981124830], exact100039/100798. For each witness recompute affine endpoint pair A(t), B(t), threshold −A/(B−A), and independently recompute adjacent equality polynomial and bracket signs. Previous interval proofs establish global coverage [0,1] for the enumerated residual model. New independent sampled cross-product checks at seven interior rational samples (1/2,.93,.97,.977,.98,.99,.999), 810,000 combinations each, total5,670,000, zero negative checks and exactly one equality at each sample. Final constant1084/1409. Piecewise conditional proof does not establish actual residuals, measured covariance or official Gini; civilian historical arithmetic only, no engineering.
+
+สรุปไทย: รวมรูปแบบเกณฑ์แบบเจ็ดช่วงพร้อมหลักฐานเดิมและตรวจซ้ำที่ตัวอย่างภายในแต่ละช่วงครบ 5,670,000 กรณี ไม่พบข้อผิดเงื่อนไข เป็นข้อพิสูจน์ภายใต้แบบจำลองสมมติของข้อมูลประวัติศาสตร์ ไม่ใช่ความสัมพันธ์ที่วัดจริง.
+
+Thai NSO Table I [2015–19](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017–21](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [2019–23](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69); historical numeric facts only, source not reopened, no raw table redistribution. All 15 exact source pins in result. Next independent continuity/monotonic derivative of seven-piece threshold.
+
+[Result](./CIVILIAN_2015_2017_GLOBAL_PIECEWISE_THRESHOLD_LEDGER_2026-12-31.json), `node scripts/civilian_r178_piecewise_ledger.mjs`; V8 checked. Review pending.

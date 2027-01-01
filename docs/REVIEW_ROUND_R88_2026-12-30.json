@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R88",
+  "base": "6d2accdff5534f95f1a76ee3e0b60faa830f801a",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2019_2021_2023_GROUPED_SHARE_RENORMALIZED_POINT_RESIDUAL_2026-12-30.json",
+    "docs/CIVILIAN_2019_2021_2023_GROUPED_SHARE_RENORMALIZED_POINT_RESIDUAL_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R88_2026-12-30.md",
+    "docs/REVIEW_ROUND_R88_2026-12-30.json",
+    "scripts/civilian_r88_annual_normalized_residuals.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

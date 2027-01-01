@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R90",
+  "base": "2adb62c6f876c313f133436667ea24c22f5b509f",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2019_2021_2023_GROUPED_SHARE_MINIMAX_WEIGHT_ADJUSTMENT_2026-12-30.json",
+    "docs/CIVILIAN_2019_2021_2023_GROUPED_SHARE_MINIMAX_WEIGHT_ADJUSTMENT_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R90_2026-12-30.md",
+    "docs/REVIEW_ROUND_R90_2026-12-30.json",
+    "scripts/civilian_r90_annual_minimax_adjustment.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

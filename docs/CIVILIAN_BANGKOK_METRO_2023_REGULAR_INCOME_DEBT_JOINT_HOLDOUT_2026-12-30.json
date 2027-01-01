@@ -1,0 +1,44 @@
+{
+  "source": "Thailand NSO 2023 Household Socio-Economic Survey [Table3 p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/), regular income and total income; [Appendix Table6 p146](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/146/), mean debt all households and prevalence; R58 [Table2](https://nso.go.th/nsoweb/storage/survey_detail/2024/20240508083032_89794.pdf#page=31), expense [p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/). No redistribution license established.",
+  "result": {
+    "exactDebtAndRegularIncomeSlice": [
+      {
+        "edge": [
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "n": "10882483003317270593291368392646000173407226495762432",
+        "d": "30357979074000885318602322758596663920232953544704",
+        "percent": 35.847191859477974
+      },
+      {
+        "edge": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "n": "10890366697374256680350858697664053045585177984368640",
+        "d": "30357979074000885318602322758596663920232953544704",
+        "percent": 35.87316095985112
+      }
+    ],
+    "range": [
+      35.847191859477974,
+      35.87316095985112
+    ],
+    "displayedIncidence": 35.9,
+    "exactInfeasible": true,
+    "roundingOverlap": true
+  }
+}

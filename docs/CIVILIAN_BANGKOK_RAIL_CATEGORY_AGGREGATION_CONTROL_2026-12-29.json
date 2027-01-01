@@ -1,0 +1,40 @@
+{
+  "source": "Thailand Office of Transport and Traffic Policy and Planning (OTP), Chulalongkorn and Srinakharinwirot Universities, Innovative Big Data Analytic Systems Development for Freight and Passenger Trip Transportation, Phase I Bangkok, executive summary, indexed 2024, Figure 3.7-4(a), printed 3-86 [PDF p.138](https://www.otp.go.th/uploads/tiny_uploads/PDF/2567-10/POTP-01102024-01_Exe%20Sum%20Rep%20eng%20Big%20Data_comp.pdf#page=138), retrieved 2026-12-29 via official indexed page; publicly available selected facts, rights not separately established, no figure reproduction. Original hypothetical weighting.",
+  "result": {
+    "source": {
+      "private_car": 73.68,
+      "bus": 16.96,
+      "mass_transit_rail": 40.93,
+      "commuter_rail": 1.84,
+      "vessel": 5.76
+    },
+    "ratios": {
+      "pc_to_bus": 4.34433962264151,
+      "rrt_to_srt": 22.244565217391305
+    },
+    "railMix": [
+      {
+        "mass_transit_fraction": 0,
+        "synthetic_mean": 1.84
+      },
+      {
+        "mass_transit_fraction": 0.25,
+        "synthetic_mean": 11.6125
+      },
+      {
+        "mass_transit_fraction": 0.5,
+        "synthetic_mean": 21.385
+      },
+      {
+        "mass_transit_fraction": 0.75,
+        "synthetic_mean": 31.1575
+      },
+      {
+        "mass_transit_fraction": 1,
+        "synthetic_mean": 40.93
+      }
+    ],
+    "busCrossingFraction": 0.3867996930161167,
+    "unknown_actual_weights": true
+  }
+}

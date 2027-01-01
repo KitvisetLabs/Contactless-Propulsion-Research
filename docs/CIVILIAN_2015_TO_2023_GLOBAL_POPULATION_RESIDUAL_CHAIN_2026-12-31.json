@@ -1,0 +1,74 @@
+[
+  {
+    "from": 2015,
+    "to": 2019,
+    "direct": 59272,
+    "globalChain": 56544,
+    "pairwiseChain": 56296,
+    "conditionalWidthRange": [
+      2712,
+      2792
+    ],
+    "checks": 30
+  },
+  {
+    "from": 2015,
+    "to": 2021,
+    "direct": 168400,
+    "globalChain": 162896,
+    "pairwiseChain": 162600,
+    "conditionalWidthRange": [
+      5472,
+      5632
+    ],
+    "checks": 30
+  },
+  {
+    "from": 2015,
+    "to": 2023,
+    "direct": 360448,
+    "globalChain": 352008,
+    "pairwiseChain": 351704,
+    "conditionalWidthRange": [
+      8392,
+      8632
+    ],
+    "checks": 30
+  },
+  {
+    "from": 2017,
+    "to": 2021,
+    "direct": 160360,
+    "globalChain": 157584,
+    "pairwiseChain": 157512,
+    "conditionalWidthRange": [
+      2760,
+      2840
+    ],
+    "checks": 30
+  },
+  {
+    "from": 2017,
+    "to": 2023,
+    "direct": 352400,
+    "globalChain": 346696,
+    "pairwiseChain": 346616,
+    "conditionalWidthRange": [
+      5680,
+      5840
+    ],
+    "checks": 30
+  },
+  {
+    "from": 2019,
+    "to": 2023,
+    "direct": 298400,
+    "globalChain": 295464,
+    "pairwiseChain": 295408,
+    "conditionalWidthRange": [
+      2920,
+      3000
+    ],
+    "checks": 30
+  }
+]

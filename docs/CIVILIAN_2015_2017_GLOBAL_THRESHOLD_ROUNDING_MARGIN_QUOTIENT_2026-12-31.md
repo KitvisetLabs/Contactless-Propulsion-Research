@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — rounding margin quotient
+
+Exact same-source ratio enclosure [R268](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/023b12a92f536831b902b2d6e30647596310fcf0/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_REFINED_ATANH_RATIO_2026-12-31.json) blob a0f42505cdb53161f89159d2dd07da165932f80c. Divide exact 12-decimal by 13-decimal strict cell margins, conditional on same enclosure; more than elevenfold. No actual household or welfare inference. Historical NSO metadata: [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). Next reciprocal margin quotient.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ROUNDING_MARGIN_QUOTIENT_2026-12-31.json), `node scripts/civilian_r277_rounding_margin_quotient.mjs`; V8 checked.

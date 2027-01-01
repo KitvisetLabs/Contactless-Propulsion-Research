@@ -1,0 +1,71 @@
+{
+  "rows": [
+    {
+      "alpha": [
+        "1",
+        "100"
+      ],
+      "positive": [
+        "198",
+        "-99",
+        "1"
+      ],
+      "negative": [
+        "198",
+        "99",
+        "1"
+      ],
+      "product": [
+        "9801",
+        "1"
+      ]
+    },
+    {
+      "alpha": [
+        "1",
+        "2"
+      ],
+      "positive": [
+        "2",
+        "-1",
+        "1"
+      ],
+      "negative": [
+        "2",
+        "1",
+        "1"
+      ],
+      "product": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "alpha": [
+        "99",
+        "100"
+      ],
+      "positive": [
+        "2",
+        "-1",
+        "99"
+      ],
+      "negative": [
+        "2",
+        "1",
+        "99"
+      ],
+      "product": [
+        "1",
+        "9801"
+      ]
+    }
+  ],
+  "checks": 3,
+  "center": "log((1-alpha)/alpha)",
+  "offsets": [
+    "-log(2+sqrt(3))",
+    "+log(2+sqrt(3))"
+  ],
+  "actualResidual": null
+}

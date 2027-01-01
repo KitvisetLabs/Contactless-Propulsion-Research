@@ -1,0 +1,7 @@
+# Civilian 2023 Bangkok metropolitan province comparisons
+
+Four distinct province aggregates, not a travel cohort or pooled metro rate. Compare absolute broad monthly travel cost, share total expenditure, ratio mean income and illustrative ratio of mean travel to median income. Last mixes summary statistics, not median household travel burden. Pathum Thani highest absolute and budget share; other order may change by denominator. No current prices, engineering or individual prediction. Next published metropolitan mixture weights.
+
+Source: Thailand NSO 2023 provincial income analytical report [Table3 p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/) income/median, [Table15 p91](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/91/) expenditure/identity, appendix broad travel [Bangkok p157](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/157/), [Nonthaburi p158](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/158/), [Pathum Thani p159](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/159/), [Samut Prakan p160](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/160/). Published historical aggregate facts, no redistribution asserted.
+
+[Structured result](CIVILIAN_BANGKOK_METRO_2023_PROVINCE_TRAVEL_DENOMINATOR_COMPARISON_2026-12-30.json), reproduce `node scripts/civilian_bangkok_metro_2023_province_travel_scope.mjs`; V8 verified, independent review pending.

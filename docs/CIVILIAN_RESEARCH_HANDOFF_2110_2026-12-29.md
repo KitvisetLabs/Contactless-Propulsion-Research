@@ -1,0 +1,1 @@
+I-005/I-007 civilian service/source: R12 hypothetical cap-four reversal also under cap3/5, cap2 impossible. I-001–004/I-006 no new technical evidence, no design/testing. No actual individual/sample presence, weight or preference. Review pending.

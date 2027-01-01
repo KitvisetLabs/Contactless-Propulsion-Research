@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R251",
+  "base": "2b08471ca82304b5c0a8fdedb5c1e2c99c4e0cb0",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LOG_RATIO_CURVATURE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LOG_RATIO_CURVATURE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R251_2026-12-31.md",
+    "docs/REVIEW_ROUND_R251_2026-12-31.json",
+    "scripts/civilian_r251_log_ratio_curvature.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

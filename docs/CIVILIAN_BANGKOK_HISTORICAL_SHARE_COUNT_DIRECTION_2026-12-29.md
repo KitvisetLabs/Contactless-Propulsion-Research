@@ -1,0 +1,7 @@
+# Civilian service historical share/count direction adverse example
+
+Reported car and motorcycle main-mode shares rose from 2017 to 2022. Conditional products using reported total trips 32.6 and 25.8m/day show car nominal count falls while motorcycle nominal count increases. This is arithmetic under comparable-mode/coverage assumptions, NOT proven historical trends: study boundaries, survey method and pandemic context differ. No causal explanation or forecast. A service share cannot determine count direction without its denominator. No hardware or operational work.
+
+Source: Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Thailand OTP Main road traffic relief plan Bangkok executive report, Figure3-2 PDF58 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project06/07_Summary_Report_Eng_compressed.pdf#page=58 (2017 and 2022 shares), OTP Bangkok Travel Demand Survey 2022 annual PDF16 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=16 (total trips); reference only, selected facts, official indexed pages.
+
+[Structured result](CIVILIAN_BANGKOK_HISTORICAL_SHARE_COUNT_DIRECTION_2026-12-29.json). Reproduce: `node scripts/civilian_bangkok_share_count_direction.mjs`; V8 checked, independent review pending.

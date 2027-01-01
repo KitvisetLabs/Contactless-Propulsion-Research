@@ -1,0 +1,5 @@
+const data={total_motor_vehicle_miles_billion:342.6,car_taxi_miles_billion:262.4,motorcycle_scooter_miles_billion:3.0,car_taxi_change_percent:2.5,motorcycle_scooter_change_percent:2.3};
+const earlier_reported={car_taxi_change_percent:2,motorcycle_change_percent:0};
+const result={data,earlier_reported,source_discrepancy_pp:{car_taxi:data.car_taxi_change_percent-earlier_reported.car_taxi_change_percent,motorcycle:data.motorcycle_scooter_change_percent-earlier_reported.motorcycle_change_percent},shares_percent:{car_taxi:100*data.car_taxi_miles_billion/data.total_motor_vehicle_miles_billion,motorcycle_scooter:100*data.motorcycle_scooter_miles_billion/data.total_motor_vehicle_miles_billion},revision_cause:"unresolved",preference_inference_allowed:false};
+if(result.source_discrepancy_pp.motorcycle!==2.3||result.source_discrepancy_pp.car_taxi!==0.5||Math.abs(result.shares_percent.car_taxi-76.59)>0.01||Math.abs(result.shares_percent.motorcycle_scooter-0.876)>0.002)throw Error("source contrast failed");
+if(typeof console!=="undefined")console.log(JSON.stringify(result,null,2));

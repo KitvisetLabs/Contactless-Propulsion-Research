@@ -1,0 +1,3 @@
+# R197 — Kanutsanan Pongpanna
+
+Original A I-005 [historical civilian third revised excess](./CIVILIAN_2015_2017_GLOBAL_THRESHOLD_THIRD_REVISED_EXCESS_2026-12-31.md); I-007 source scope. No engineering activity, PR #5 unmerged, README untouched.

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R212",
+  "base": "7ad17a511c9ee396a5d217e0e1fd795e8dc82772",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PEAK_ACTIVE_SUPPORTS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PEAK_ACTIVE_SUPPORTS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R212_2026-12-31.md",
+    "docs/REVIEW_ROUND_R212_2026-12-31.json",
+    "scripts/civilian_r212_peak_active_supports.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

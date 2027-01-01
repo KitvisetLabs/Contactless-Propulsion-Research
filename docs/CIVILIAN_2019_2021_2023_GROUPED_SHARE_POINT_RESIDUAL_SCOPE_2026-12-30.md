@@ -1,0 +1,7 @@
+# Civilian historical point-share residual scope
+
+Contrast R85–86 existence of rounded joint solutions with rigid point application of printed shares/means. Compute implied income share p_i*g_i/m and difference from reported income share in percentage points, exact rational. 2019FY point weighted mean 9457.313 vs 9450; 2/5 point income residual outside ±.05pp; population sum 100%; 2021FY point weighted mean 9806.188 vs 9817; 1/5 point income residual outside ±.05pp; population sum 100%; 2023FY point weighted mean 10768.52 vs 10765; 3/5 point income residual outside ±.05pp; population sum 100%. Population totals are retained exactly as published, and weighted point means are conditional as-printed. These residuals do not refute the rounding-compatible joint results and cannot establish reporting errors or actual survey weights. Civilian historical socioeconomic only, no technical or causal claims. Next check normalized point-weight variants separately where totals differ.
+
+Source: Thailand NSO [2023 Household Socio-Economic Survey Table I, PDF page69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), official indexed table observed R85; exact transcription reused. Historical numerical facts, no report redistribution.
+
+[Structured result](CIVILIAN_2019_2021_2023_GROUPED_SHARE_POINT_RESIDUAL_SCOPE_2026-12-30.json), reproduce `node scripts/civilian_r87_annual_point_residuals.mjs`; V8 independently evaluated, independent review pending.

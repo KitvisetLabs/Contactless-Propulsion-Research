@@ -1,0 +1,27 @@
+{
+  "source": "KitvisetLabs R06 context_and_operator_path / paired_denominator groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c20c9b1d91e2487bfd1e787de0cae15bbaf5f733/research/integration/CROSS_PROJECT_INTEGRATION_R06.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; Thailand OTP / A21 Consultant, PlanPro, TransConsult Bangkok Travel Demand Survey 2022 annual report Oct2023 PDF23 distance https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=23 and PDF28 expenses https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=28 ; selected historical public facts, reference-only rights.",
+  "result": [
+    {
+      "mode": "car",
+      "cost17": 61,
+      "cost22": 55,
+      "km17": 15.5,
+      "km22": 15.3,
+      "costPerTripChange": -0.09836065573770492,
+      "ratioMeans17": 3.935483870967742,
+      "ratioMeans22": 3.594771241830065,
+      "ratioMeansChange": -0.08657452051859005
+    },
+    {
+      "mode": "motorcycle",
+      "cost17": 10,
+      "cost22": 12,
+      "km17": 9.7,
+      "km22": 8.7,
+      "costPerTripChange": 0.19999999999999996,
+      "ratioMeans17": 1.0309278350515465,
+      "ratioMeans22": 1.3793103448275863,
+      "ratioMeansChange": 0.33793103448275863
+    }
+  ]
+}

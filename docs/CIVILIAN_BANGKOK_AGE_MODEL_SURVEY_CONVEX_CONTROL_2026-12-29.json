@@ -1,0 +1,21 @@
+{
+  "source": "Thailand OTP, A21 Consultant, PlanPro, TransConsult, Bangkok Travel Demand Survey 2022 executive summary Oct 2023, model modification PDF p50 and table4-7 p51 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=51 ; survey age chart p24 same PDF and annual report p16 https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/5_Report_eng.pdf#page=16 ; table verified via official search-indexed pages; reference rights not established; selected numeric facts only.",
+  "result": [
+    {
+      "age": "under22",
+      "survey": 1.09,
+      "modelMin": 1.3765,
+      "modelMax": 2.4918,
+      "inside": false,
+      "gap": 0.2865
+    },
+    {
+      "age": "over60",
+      "survey": 1,
+      "modelMin": 0.4628,
+      "modelMax": 0.7283000000000001,
+      "inside": false,
+      "gap": 0.27169999999999994
+    }
+  ]
+}

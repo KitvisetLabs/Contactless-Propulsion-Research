@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R240",
+  "base": "3eb28f8388a505f17f16ff3ece229e712fea86a2",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NORMALIZED_OBJECTIVE_THRESHOLD_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NORMALIZED_OBJECTIVE_THRESHOLD_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R240_2026-12-31.md",
+    "docs/REVIEW_ROUND_R240_2026-12-31.json",
+    "scripts/civilian_r240_normalized_objective_threshold.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}

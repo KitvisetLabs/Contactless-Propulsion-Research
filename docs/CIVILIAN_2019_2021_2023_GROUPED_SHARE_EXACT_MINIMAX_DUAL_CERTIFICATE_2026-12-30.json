@@ -1,0 +1,65 @@
+{
+  "source": "Thailand NSO [2023 Household Socio-Economic Survey Table I PDF p69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), R85 official table transcription reused. Historical numerical facts only.",
+  "result": [
+    {
+      "period": "2019FY",
+      "side": "min",
+      "optimumPP": "57680173/2295553400",
+      "value": 0.02512691405915454,
+      "certificates": [
+        {
+          "pivot": 5153,
+          "intercept": "146987260346/7771",
+          "slope": "-29540",
+          "choices": [
+            "upper-radius",
+            "pivot",
+            "lower-income",
+            "lower-radius",
+            "lower-radius"
+          ]
+        }
+      ]
+    },
+    {
+      "period": "2021FY",
+      "side": "max",
+      "optimumPP": "253095561/6523844840",
+      "value": 0.0387954599177745,
+      "certificates": [
+        {
+          "pivot": 8030,
+          "intercept": "237495010439/12109",
+          "slope": "26938",
+          "choices": [
+            "lower-radius",
+            "lower-radius",
+            "pivot",
+            "upper-income",
+            "upper-radius"
+          ]
+        }
+      ]
+    },
+    {
+      "period": "2023FY",
+      "side": "min",
+      "optimumPP": "66643697/6161401800",
+      "value": 0.010816320565232412,
+      "certificates": [
+        {
+          "pivot": 6207,
+          "intercept": "198444063697/9214",
+          "slope": "-33435",
+          "choices": [
+            "upper-radius",
+            "pivot",
+            "lower-income",
+            "lower-radius",
+            "lower-radius"
+          ]
+        }
+      ]
+    }
+  ]
+}

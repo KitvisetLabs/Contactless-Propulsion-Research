@@ -1,0 +1,7 @@
+# Historical civilian metro — household-size held-out precision
+
+Official 2023 displayed province sizes 2.3,2.2,2.8,2.4 persons/household, metro2.4. At R63 exact conditional multi-control witness, weighted displayed sizes give2.366702312, not exact2.4 but within nearest tenth interval [2.35,2.45]. Dividing displayed metro income39087 by displayed2.4 gives16286.25 versus reported per-person16503; if ratio of means, implied size2.368478458 lies inside rounding interval. Conditional witness ratio16515.385 is also not exact reported value. Source aggregation definition not established here; rounding and ratio definition must be accounted for; no claim of survey error or actual weights. Historical public household statistics only.
+
+Source: Thailand NSO 2023 Household Socio-Economic Survey [Table3 p45](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/45/), household size and per-person income; [Table6 p58](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/58/), [Appendix Table6 p146](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/146/), R58 [Table2](https://nso.go.th/nsoweb/storage/survey_detail/2024/20240508083032_89794.pdf#page=31). No redistribution license established.
+
+[Structured result](CIVILIAN_BANGKOK_METRO_2023_HOUSEHOLD_SIZE_HOLDOUT_2026-12-30.json), reproduce `node scripts/civilian_bangkok_metro_2023_household_size_holdout.mjs`; V8 independently evaluated, independent review pending.

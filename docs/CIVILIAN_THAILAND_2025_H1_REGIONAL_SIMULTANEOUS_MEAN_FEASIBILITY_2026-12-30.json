@@ -1,0 +1,8 @@
+{
+  "source": "Thailand NSO first-half2025 SES [Table1 p24](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=24), [Table2 p25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), [Table3 p26](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=26), official historical aggregates only.",
+  "result": {
+    "candidateCount": 0,
+    "witness": null,
+    "scope": "floating feasibility from displayed means and exact-numerator hypothetical rounded prevalence; no survey weight inference"
+  }
+}

@@ -1,0 +1,3 @@
+# 18:15 ICT research handoff
+
+I-005 conventional personal mobility service evidence and I-007 source fidelity: [calibration decomposition](CIVILIAN_BANGKOK_MODEL_CALIBRATION_PURPOSE_DECOMPOSITION_2026-12-29.md). I-001–004 and I-006 unchanged, no new technical evidence/hardware work. Legacy I separate from UQPU A–H. Conditional method rejects uniform adjustment if purpose dependence is demonstrated. Reviewer reproduce and verify Table4-6; next source comparable unadjusted joint age-purpose data if available. No technical design or operational guidance.

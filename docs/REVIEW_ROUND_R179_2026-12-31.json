@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R179",
+  "base": "c6d385907dc6fe1242b0a9f88dca327add5d585b",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_CONTINUITY_MONOTONICITY_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_CONTINUITY_MONOTONICITY_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R179_2026-12-31.md",
+    "docs/REVIEW_ROUND_R179_2026-12-31.json",
+    "scripts/civilian_r179_threshold_monotonicity.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}

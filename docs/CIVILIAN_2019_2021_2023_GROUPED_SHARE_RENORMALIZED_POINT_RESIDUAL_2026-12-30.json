@@ -1,0 +1,134 @@
+{
+  "source": "Thailand NSO [2023 Household Socio-Economic Survey Table I PDF page69](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69), official indexed table observed R85; exact numerical transcription reused, not full report redistribution.",
+  "result": [
+    {
+      "period": "2019FY",
+      "conditionalMean": 9457.313,
+      "reportedMean": 9450,
+      "diffs": [
+        {
+          "group": 1,
+          "n": "2956899",
+          "d": "94573130",
+          "residualPP": 0.03126574112541268,
+          "inside": true
+        },
+        {
+          "group": 2,
+          "n": "-1217560",
+          "d": "94573130",
+          "residualPP": -0.012874269890401217,
+          "inside": true
+        },
+        {
+          "group": 3,
+          "n": "-6256645",
+          "d": "94573130",
+          "residualPP": -0.06615668742273836,
+          "inside": false
+        },
+        {
+          "group": 4,
+          "n": "3325957",
+          "d": "94573130",
+          "residualPP": 0.035168096900250634,
+          "inside": true
+        },
+        {
+          "group": 5,
+          "n": "1191349",
+          "d": "94573130",
+          "residualPP": 0.012597119287476264,
+          "inside": true
+        }
+      ],
+      "outside": 1
+    },
+    {
+      "period": "2021FY",
+      "conditionalMean": 9806.188,
+      "reportedMean": 9817,
+      "diffs": [
+        {
+          "group": 1,
+          "n": "2438960",
+          "d": "98061880",
+          "residualPP": 0.024871642273225844,
+          "inside": true
+        },
+        {
+          "group": 2,
+          "n": "-923124",
+          "d": "98061880",
+          "residualPP": -0.009413688581128569,
+          "inside": true
+        },
+        {
+          "group": 3,
+          "n": "3113732",
+          "d": "98061880",
+          "residualPP": 0.031752725931829984,
+          "inside": true
+        },
+        {
+          "group": 4,
+          "n": "6138956",
+          "d": "98061880",
+          "residualPP": 0.06260287891686352,
+          "inside": false
+        },
+        {
+          "group": 5,
+          "n": "-10768524",
+          "d": "98061880",
+          "residualPP": -0.10981355854079078,
+          "inside": false
+        }
+      ],
+      "outside": 2
+    },
+    {
+      "period": "2023FY",
+      "conditionalMean": 10768.52,
+      "reportedMean": 10765,
+      "diffs": [
+        {
+          "group": 1,
+          "n": "1922760",
+          "d": "107685200",
+          "residualPP": 0.01785537845497803,
+          "inside": true
+        },
+        {
+          "group": 2,
+          "n": "-4978080",
+          "d": "107685200",
+          "residualPP": -0.0462280796246838,
+          "inside": true
+        },
+        {
+          "group": 3,
+          "n": "-6276400",
+          "d": "107685200",
+          "residualPP": -0.058284703933316744,
+          "inside": false
+        },
+        {
+          "group": 4,
+          "n": "4921720",
+          "d": "107685200",
+          "residualPP": 0.04570470222463254,
+          "inside": true
+        },
+        {
+          "group": 5,
+          "n": "4410000",
+          "d": "107685200",
+          "residualPP": 0.04095270287838997,
+          "inside": true
+        }
+      ],
+      "outside": 1
+    }
+  ]
+}

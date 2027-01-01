@@ -1,0 +1,170 @@
+[
+  {
+    "mode": "population",
+    "from": 2015,
+    "to": 2019,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 25256,
+    "fullMin": 59272,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "income",
+    "from": 2015,
+    "to": 2019,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 25256,
+    "fullMin": 27968,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "population",
+    "from": 2015,
+    "to": 2021,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 134456,
+    "fullMin": 168400,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "income",
+    "from": 2015,
+    "to": 2021,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 134456,
+    "fullMin": 137168,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "population",
+    "from": 2015,
+    "to": 2023,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 326576,
+    "fullMin": 360448,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "income",
+    "from": 2015,
+    "to": 2023,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 326576,
+    "fullMin": 329288,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "population",
+    "from": 2017,
+    "to": 2021,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 126576,
+    "fullMin": 160360,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "income",
+    "from": 2017,
+    "to": 2021,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 126576,
+    "fullMin": 129368,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "population",
+    "from": 2017,
+    "to": 2023,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 318696,
+    "fullMin": 352400,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "income",
+    "from": 2017,
+    "to": 2023,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 318696,
+    "fullMin": 321488,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "population",
+    "from": 2019,
+    "to": 2023,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 264008,
+    "fullMin": 298400,
+    "strictPositivePossible": true
+  },
+  {
+    "mode": "income",
+    "from": 2019,
+    "to": 2023,
+    "threshold": [
+      0,
+      1
+    ],
+    "strictPositiveAtZero": true,
+    "checks": 27000,
+    "independentMin": 264008,
+    "fullMin": 266848,
+    "strictPositivePossible": true
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "round": "R97",
+  "base": "6b99098d619aa67e7477159bb41bae98f5b8a2dc",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "docs/CIVILIAN_2021_FULL_ROUNDING_EXACT_GLOBAL_MINIMAX_CERTIFICATE_2026-12-30.json",
+    "docs/CIVILIAN_2021_FULL_ROUNDING_EXACT_GLOBAL_MINIMAX_CERTIFICATE_2026-12-30.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R97_2026-12-30.md",
+    "docs/REVIEW_ROUND_R97_2026-12-30.json",
+    "scripts/civilian_r97_2021_full_rounding_exact_optimum.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

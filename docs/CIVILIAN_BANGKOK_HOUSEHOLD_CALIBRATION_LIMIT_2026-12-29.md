@@ -1,0 +1,7 @@
+# Civilian Bangkok — province calibration cannot identify omitted household outcomes
+
+A hypothetical calibration weight frame households/sample households per province gives effective sample size 74,673.24 (99.9588% of raw) using simple Kish expression. This is not published survey weight, sampling uncertainty, or actual design effect. As a counterexample assume 74,704 distinct sampled frame households, hypothetical binary outcome mean 0.5 and no information about unsampled households. 5,883,543 frame implies sharp finite-population mean [0.00635,0.99365] by assigning all unsampled 0 or 1. Stable province weights cannot resolve within-province selection. Quota survey and source distinctions retained; no actual person preference or vehicle design. Next search published adjustment methodology.
+
+Source: Thailand OTP, Bangkok Travel Demand Survey 2022 executive summary Oct 2023, [§3.1.1 PDF17](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=17), [Table3-2 PDF20](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=20), accessed 2026-12-29 official indexed primary pages. Selected public aggregates; original counterexamples, source rights not established.
+
+[Structured result](CIVILIAN_BANGKOK_HOUSEHOLD_CALIBRATION_LIMIT_2026-12-29.json), reproduce `node scripts/civilian_bangkok_household_calibration_limit.mjs`; V8 verified, independent review pending.

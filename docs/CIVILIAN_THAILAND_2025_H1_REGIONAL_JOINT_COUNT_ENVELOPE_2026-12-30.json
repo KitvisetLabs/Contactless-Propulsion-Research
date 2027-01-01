@@ -1,0 +1,34 @@
+{
+  "source": "Thailand NSO first-half 2025 SES [Table3 p26](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=26) and [Table2 p25](https://www.nso.go.th/nsoweb/downloadFile/survey/fNF/20251001104758_58836.pdf#page=25), published historical aggregate facts, prior interval packet.",
+  "result": {
+    "L": 24316296.932515338,
+    "H": 24376115.621156212,
+    "vertices": 42,
+    "lo": {
+      "n": [
+        5336678.4,
+        5758723.631508678,
+        3979447.2123368923,
+        6073742.612011439,
+        3176910.2730819248
+      ],
+      "den": 24325502.128938936,
+      "mean": 3403.342455550147
+    },
+    "hi": {
+      "n": [
+        5353810.593900481,
+        5774141.900937081,
+        3970028.402366864,
+        6062184.5861084685,
+        3185194.263363755
+      ],
+      "den": 24345359.746676654,
+      "mean": 3405.276205444427
+    },
+    "prior": [
+      3403.342455550147,
+      3405.276205444427
+    ]
+  }
+}

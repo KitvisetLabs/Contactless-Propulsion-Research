@@ -1,0 +1,72 @@
+{
+  "source": "Thailand OTP, Bangkok Travel Demand Survey 2022 executive summary Oct 2023 [Table4-6 PDF50](https://www.otp.go.th/uploads/tiny_uploads/ProjectOTP/2566/Project05/3_Executive_Summary_Report_eng.pdf#page=50), accessed official indexed page 2026-12-29. Selected historical aggregate cells and margins; original rounding analysis.",
+  "result": {
+    "rows": [
+      {
+        "j": 0,
+        "old": [
+          1.0988047808764942,
+          1.1020092735703244
+        ],
+        "margin": [
+          1.0990825688073393,
+          1.1006243114212269
+        ],
+        "both": [
+          1.0990825688073393,
+          1.1006243114212269
+        ],
+        "widthRatio": 0.481119091597848
+      },
+      {
+        "j": 1,
+        "old": [
+          3.6666666666666665,
+          3.7438016528925617
+        ],
+        "margin": [
+          3.6907630522088355,
+          3.7287449392712544
+        ],
+        "both": [
+          3.6907630522088355,
+          3.7287449392712544
+        ],
+        "widthRatio": 0.49240803584493137
+      },
+      {
+        "j": 2,
+        "old": [
+          0.6981934112646121,
+          0.7018104366347178
+        ],
+        "margin": [
+          0.6991418475517415,
+          0.7008590197069227
+        ],
+        "both": [
+          0.6991418475517415,
+          0.7008590197069227
+        ],
+        "widthRatio": 0.47474705855630384
+      },
+      {
+        "j": 3,
+        "old": [
+          3.4444444444444446,
+          3.526315789473684
+        ],
+        "margin": [
+          3.4676616915422893,
+          3.512562814070352
+        ],
+        "both": [
+          3.4676616915422893,
+          3.512562814070352
+        ],
+        "widthRatio": 0.5484351394499105
+      }
+    ],
+    "jointFeasibilityProven": false
+  }
+}

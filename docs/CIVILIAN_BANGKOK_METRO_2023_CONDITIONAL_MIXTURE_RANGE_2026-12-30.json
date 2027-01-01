@@ -1,0 +1,41 @@
+{
+  "source": "Thailand NSO, 2023 Household Socio-Economic Survey analytical report, Table15 [metro income and expenditure](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/91/), province [Bangkok](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/157/), [Nonthaburi](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/158/), [Pathum Thani](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/159/), [Samut Prakan](https://www.nso.go.th/public/e-book/Analytical-Reports/Income-2566/160/). Source figures from R54 direct collation; reopening this round failed in web tool, no independent fresh verification or redistribution license asserted.",
+  "result": {
+    "vertices": [
+      {
+        "skip": 2,
+        "ids": [
+          0,
+          1,
+          3
+        ],
+        "n": [
+          "5778760",
+          "202964",
+          "747340"
+        ],
+        "d": "6729064",
+        "travelNumerator": "32284449336",
+        "travel": 4797.762264707246
+      },
+      {
+        "skip": 0,
+        "ids": [
+          1,
+          2,
+          3
+        ],
+        "n": [
+          "4828354",
+          "5778760",
+          "3983110"
+        ],
+        "d": "14590224",
+        "travelNumerator": "79380979796",
+        "travel": 5440.696441398021
+      }
+    ],
+    "minimum": 4797.762264707246,
+    "maximum": 5440.696441398021
+  }
+}
