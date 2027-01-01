@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R261",
+  "base": "def37ba2dc0dcf9db22b7a300ff066dcb76e4a8b",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LOG_WIDTH_DIFFERENCE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LOG_WIDTH_DIFFERENCE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R261_2026-12-31.md",
+    "docs/REVIEW_ROUND_R261_2026-12-31.json",
+    "scripts/civilian_r261_log_width_difference.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
