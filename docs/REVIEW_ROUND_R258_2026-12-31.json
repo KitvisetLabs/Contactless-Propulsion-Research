@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R258",
+  "base": "a54ae8cd1ce9b82b70ad3526f1953dc2a18dde73",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SLOPE_MAX_CURVATURE_RELATION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SLOPE_MAX_CURVATURE_RELATION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R258_2026-12-31.md",
+    "docs/REVIEW_ROUND_R258_2026-12-31.json",
+    "scripts/civilian_r258_slope_max_curvature_relation.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
