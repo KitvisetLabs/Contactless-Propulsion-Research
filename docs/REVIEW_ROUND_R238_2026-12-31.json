@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R238",
+  "base": "73c778bdaad0d19c27f043171f3741f8857e1606",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ALTERNATIVE_PARETO_CERTIFICATE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ALTERNATIVE_PARETO_CERTIFICATE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R238_2026-12-31.md",
+    "docs/REVIEW_ROUND_R238_2026-12-31.json",
+    "scripts/civilian_r238_alternative_pareto.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
