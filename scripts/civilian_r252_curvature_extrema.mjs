@@ -1,0 +1,1 @@
+let checks=0;for(let d=1n;d<=100n;d++)for(let n=-d;n<=d;n++){let a=n*n,b=d*d;let left=4n*b*b*b-27n*a*(b-a)*(b-a),right=(b-3n*a)**2n*(4n*b-3n*a);if(left!==right||left<0n)throw Error("scope");checks++}console.log(JSON.stringify({checks,extremalF:"(3±sqrt(3))/6",absoluteCurvature:"sqrt(3)/18",squaredBound:[1,108],actualResidual:null}));
