@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R269",
+  "base": "023b12a92f536831b902b2d6e30647596310fcf0",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RATIO_BRACKET_REFINEMENT_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RATIO_BRACKET_REFINEMENT_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R269_2026-12-31.md",
+    "docs/REVIEW_ROUND_R269_2026-12-31.json",
+    "scripts/civilian_r269_ratio_bracket_refinement.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
