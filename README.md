@@ -1,5 +1,12 @@
 # Lane I — Field-Agnostic Contactless Vehicle Levitation and Propulsion
 
+> **หลักจริยธรรมสำคัญสูงสุดข้ามโครงการ** • [บารมีจากความสำรวมและการลดความสำคัญตน](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/main/PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) · [สันติภาพ P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md) · [กรอบวิจัยร่วม](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/main/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md)
+>
+> เมื่อมีข้อทักท้วงความปลอดภัย ให้ผู้ทดสอบหยุดการทดลองและทบทวนอย่างอิสระได้โดยไม่เสียสิทธิ รายงานผลลบด้วย ความสำรวมเป็นแนวทางใช้อำนาจในทีม ไม่ใช่กลไกสร้างแรงขับ
+>
+> Record dissent and failed tests. Protect the right to stop unsafe work. Claims about thrust still require measurements and controls.
+
+
 **Canonical repository:** https://github.com/KitvisetLabs/Contactless-Propulsion-Research
 
 Primary owner for contactless lift/propulsion research, including Earth-field feasibility bounds, superconducting guideway limits, atmospheric EHD/ionic wind, matched-mission noise/thrust/energy contracts and fusion-to-propulsion accounting.
