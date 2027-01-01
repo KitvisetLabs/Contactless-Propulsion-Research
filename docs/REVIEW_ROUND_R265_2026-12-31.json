@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R265",
+  "base": "732f4454d5b6ea1121c040ba362d754c82148fe1",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_HALF_WIDTH_INTERSECTION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_HALF_WIDTH_INTERSECTION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R265_2026-12-31.md",
+    "docs/REVIEW_ROUND_R265_2026-12-31.json",
+    "scripts/civilian_r265_half_width_intersection.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
