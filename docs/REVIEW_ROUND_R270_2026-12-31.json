@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R270",
+  "base": "0599693938489dcfe86f2deb0c3e123ca1f86b0e",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_DECIMAL_ENCLOSURE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_DECIMAL_ENCLOSURE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R270_2026-12-31.md",
+    "docs/REVIEW_ROUND_R270_2026-12-31.json",
+    "scripts/civilian_r270_decimal_enclosure.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

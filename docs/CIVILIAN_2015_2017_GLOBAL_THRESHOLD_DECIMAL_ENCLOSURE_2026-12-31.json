@@ -1,0 +1,30 @@
+{
+  "rows": [
+    {
+      "digits": 9,
+      "lowerNumerator": "747105379",
+      "upperNumerator": "747105380",
+      "denominator": "1000000000"
+    },
+    {
+      "digits": 12,
+      "lowerNumerator": "747105379784",
+      "upperNumerator": "747105379785",
+      "denominator": "1000000000000"
+    },
+    {
+      "digits": 15,
+      "lowerNumerator": "747105379784664",
+      "upperNumerator": "747105379784666",
+      "denominator": "1000000000000000"
+    },
+    {
+      "digits": 18,
+      "lowerNumerator": "747105379784664227",
+      "upperNumerator": "747105379784665643",
+      "denominator": "1000000000000000000"
+    }
+  ],
+  "checks": 8,
+  "actualResidual": null
+}
