@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R247",
+  "base": "837fbeb2e4b94a5756915281d7bbae9ec7add471",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SCALE_ELASTICITY_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SCALE_ELASTICITY_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R247_2026-12-31.md",
+    "docs/REVIEW_ROUND_R247_2026-12-31.json",
+    "scripts/civilian_r247_scale_elasticity.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
