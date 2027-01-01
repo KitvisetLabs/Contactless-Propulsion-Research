@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R233",
+  "base": "6c8d01bfc5d9213dce4ae651a1e1d868c540bb28",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LOCAL_RELATIVE_REDUCTION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LOCAL_RELATIVE_REDUCTION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R233_2026-12-31.md",
+    "docs/REVIEW_ROUND_R233_2026-12-31.json",
+    "scripts/civilian_r233_local_relative_reduction.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
