@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R214",
+  "base": "36662378d54d3f7b9fab0436617892c937ebaffa",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_THREE_PIECE_PEAK_WIDTH_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_THREE_PIECE_PEAK_WIDTH_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R214_2026-12-31.md",
+    "docs/REVIEW_ROUND_R214_2026-12-31.json",
+    "scripts/civilian_r214_three_piece_peak.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}
