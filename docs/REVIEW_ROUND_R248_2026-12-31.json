@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R248",
+  "base": "8175a06c004ed7a78de18f32eeed7988728b258b",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LOG_ODDS_SENSITIVITY_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LOG_ODDS_SENSITIVITY_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R248_2026-12-31.md",
+    "docs/REVIEW_ROUND_R248_2026-12-31.json",
+    "scripts/civilian_r248_log_odds_sensitivity.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
