@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R228",
+  "base": "5c4d966244a014c9266bb41f501bbb1cdb05c666",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PEAK_PAIR_INTERSECTIONS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PEAK_PAIR_INTERSECTIONS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R228_2026-12-31.md",
+    "docs/REVIEW_ROUND_R228_2026-12-31.json",
+    "scripts/civilian_r228_peak_pair_intersections.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
