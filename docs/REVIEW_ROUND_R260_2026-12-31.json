@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R260",
+  "base": "75691dd31b83b625404459e0b56beeba0e3aab29",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_WIDTH_SEPARATION_COMPARISON_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_WIDTH_SEPARATION_COMPARISON_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R260_2026-12-31.md",
+    "docs/REVIEW_ROUND_R260_2026-12-31.json",
+    "scripts/civilian_r260_width_separation_comparison.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
