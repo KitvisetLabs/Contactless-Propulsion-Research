@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R215",
+  "base": "fb26902d0c5764ab6fce9e6dcc58dd65f14dfd32",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_THREE_PIECE_ACTIVE_SUPPORTS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_THREE_PIECE_ACTIVE_SUPPORTS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R215_2026-12-31.md",
+    "docs/REVIEW_ROUND_R215_2026-12-31.json",
+    "scripts/civilian_r215_three_piece_active.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}
