@@ -1,0 +1,1 @@
+let rows=[];for(let [n,d] of [[1n,100n],[1n,2n],[1n,1n],[2n,1n],[100n,1n]]){let a=n*d*(d-n),b=(d+n)**3n,c=d*n*(n-d),e=(n+d)**3n;if(a*e+c*b!==0n)throw Error("scope");rows.push({centeredOdds:[String(n),String(d)],curvature:[String(a),String(b)],reflected:[String(c),String(e)]})}console.log(JSON.stringify({rows,checks:5,actualResidual:null}));

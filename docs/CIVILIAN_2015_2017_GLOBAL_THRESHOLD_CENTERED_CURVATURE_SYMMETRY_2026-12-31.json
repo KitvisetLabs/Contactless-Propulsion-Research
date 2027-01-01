@@ -1,0 +1,76 @@
+{
+  "rows": [
+    {
+      "centeredOdds": [
+        "1",
+        "100"
+      ],
+      "curvature": [
+        "9900",
+        "1030301"
+      ],
+      "reflected": [
+        "-9900",
+        "1030301"
+      ]
+    },
+    {
+      "centeredOdds": [
+        "1",
+        "2"
+      ],
+      "curvature": [
+        "2",
+        "27"
+      ],
+      "reflected": [
+        "-2",
+        "27"
+      ]
+    },
+    {
+      "centeredOdds": [
+        "1",
+        "1"
+      ],
+      "curvature": [
+        "0",
+        "8"
+      ],
+      "reflected": [
+        "0",
+        "8"
+      ]
+    },
+    {
+      "centeredOdds": [
+        "2",
+        "1"
+      ],
+      "curvature": [
+        "-2",
+        "27"
+      ],
+      "reflected": [
+        "2",
+        "27"
+      ]
+    },
+    {
+      "centeredOdds": [
+        "100",
+        "1"
+      ],
+      "curvature": [
+        "-9900",
+        "1030301"
+      ],
+      "reflected": [
+        "9900",
+        "1030301"
+      ]
+    }
+  ],
+  "checks": 5,
+  "actualResidual": null
+}
