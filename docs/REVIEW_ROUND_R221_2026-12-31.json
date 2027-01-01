@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R221",
+  "base": "27582871ba16ccb430d7be5d13eb9759b301c3cf",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LEFT_UPPER_KNOT_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LEFT_UPPER_KNOT_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R221_2026-12-31.md",
+    "docs/REVIEW_ROUND_R221_2026-12-31.json",
+    "scripts/civilian_r221_left_upper_knot.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}
