@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R245",
+  "base": "cfcbfe5058f0a12bf8dd1521b536d8dbe7348331",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_OBJECTIVE_SCALE_COMPOSITION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_OBJECTIVE_SCALE_COMPOSITION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R245_2026-12-31.md",
+    "docs/REVIEW_ROUND_R245_2026-12-31.json",
+    "scripts/civilian_r245_objective_scale_composition.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
