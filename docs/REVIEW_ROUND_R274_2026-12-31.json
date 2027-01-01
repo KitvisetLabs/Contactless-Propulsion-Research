@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R274",
+  "base": "c35c2d49bfe480828cc07a6f6bd0acdf8905b637",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_TIE_FREE_DECIMAL_REPORTING_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_TIE_FREE_DECIMAL_REPORTING_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R274_2026-12-31.md",
+    "docs/REVIEW_ROUND_R274_2026-12-31.json",
+    "scripts/civilian_r274_tie_free_decimal_reporting.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
