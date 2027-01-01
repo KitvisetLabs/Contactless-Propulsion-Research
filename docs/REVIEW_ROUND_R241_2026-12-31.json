@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R241",
+  "base": "1d9ca3d1381f05cb225a0afde806ebd2d2095c12",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_OBJECTIVE_ODDS_EQUIVALENCE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_OBJECTIVE_ODDS_EQUIVALENCE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R241_2026-12-31.md",
+    "docs/REVIEW_ROUND_R241_2026-12-31.json",
+    "scripts/civilian_r241_objective_odds_equivalence.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
