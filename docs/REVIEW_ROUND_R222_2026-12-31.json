@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R222",
+  "base": "0d64ff90c84f3690f357aade8ae3d0affa71cbd2",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FIVE_PIECE_PEAK_WIDTH_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FIVE_PIECE_PEAK_WIDTH_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R222_2026-12-31.md",
+    "docs/REVIEW_ROUND_R222_2026-12-31.json",
+    "scripts/civilian_r222_five_piece_peak.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "One non-force commit existing open PR; no merge. README untouched; civilian artifacts only."
+}
