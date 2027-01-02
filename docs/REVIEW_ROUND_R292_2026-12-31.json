@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R292",
+  "base": "faaf32df172b29b0f4958413c5e4284699c2149f",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_CENTER_LOSS_NORMALIZATION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_CENTER_LOSS_NORMALIZATION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R292_2026-12-31.md",
+    "docs/REVIEW_ROUND_R292_2026-12-31.json",
+    "scripts/civilian_r292_center_loss_normalization.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
