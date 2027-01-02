@@ -1,0 +1,1 @@
+let k=10,D=10n**BigInt(k),n=BigInt("00049632276"),m=100n*D-n;function fmt(v){let s=String(v).padStart(k+1,"0");return s.slice(0,-k)+"."+s.slice(-k)}if(m+n!==100n*D||fmt(n)!=="0.0049632276"||m%10n===0n)throw Error("scope");console.log(JSON.stringify({retained:fmt(n),removed:fmt(m),sum:fmt(m+n),scale:String(D),actualResidual:null}));

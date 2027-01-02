@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — fixed-decimal complement
+
+Same-parent [R310](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/07be06117206157dd1e8e56d7eee1f45903b9d28/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RETAINED_PERCENT_TERMINATING_CERTIFICATE_2026-12-31.json) blobdf3293ae81ea56a5ff2be1acdd6403c240eb509d. Compute complement at exact common 10-digit scale; retained and removed sum to 100.0000000000 without rounding. Historical NSO context [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). Shared historical data, no additional observations or actual household welfare. Next paired rounding complement check.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FIXED_DECIMAL_COMPLEMENT_2026-12-31.json), `node scripts/civilian_r311_fixed_decimal_complement.mjs`; V8 checked.
