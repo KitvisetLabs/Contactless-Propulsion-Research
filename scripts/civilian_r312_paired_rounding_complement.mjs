@@ -1,0 +1,1 @@
+let D=10000000000n,n=BigInt("00049632276"),m=BigInt("999950367724"),rows=[];for(let k=0n;k<=10n;k++){let d=10n**k,q=D/d,a=(2n*n+q)/(2n*q),b=(2n*m+q)/(2n*q),tie=(2n*n)% (2n*q)===q;if(tie||a+b!==100n*d)throw Error("scope");rows.push({places:String(k),retainedUnits:String(a),removedUnits:String(b),sumUnits:String(a+b),tie})}console.log(JSON.stringify({rows,actualResidual:null}));

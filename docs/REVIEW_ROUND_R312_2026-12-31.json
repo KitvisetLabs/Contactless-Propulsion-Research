@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R312",
+  "base": "9b7ab38b75789487504b40415e0d88c9d24a6e8a",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PAIRED_ROUNDING_COMPLEMENT_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PAIRED_ROUNDING_COMPLEMENT_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R312_2026-12-31.md",
+    "docs/REVIEW_ROUND_R312_2026-12-31.json",
+    "scripts/civilian_r312_paired_rounding_complement.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

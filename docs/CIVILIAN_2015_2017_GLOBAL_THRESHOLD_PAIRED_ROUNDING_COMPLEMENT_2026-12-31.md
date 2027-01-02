@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — paired nearest rounding complement
+
+Same-parent [R311](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/9b7ab38b75789487504b40415e0d88c9d24a6e8a/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FIXED_DECIMAL_COMPLEMENT_2026-12-31.json) blob54211a437e201df6f9d687b6a2f100f04748935f. Check both complementary percentages at 0–10 decimal places; no ties and rounded sum remains exactly 100 at each scale. Historical NSO context [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). Shared historical data, no additional observations or actual household welfare. Next characterize rounding errors at each scale.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PAIRED_ROUNDING_COMPLEMENT_2026-12-31.json), `node scripts/civilian_r312_paired_rounding_complement.mjs`; V8 checked.
