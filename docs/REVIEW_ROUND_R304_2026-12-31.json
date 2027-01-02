@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R304",
+  "base": "fef5b4e74588036add3b555de9adbeb4ef9dcf61",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_MEAN_GAP_PRODUCT_ENCLOSURE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_MEAN_GAP_PRODUCT_ENCLOSURE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R304_2026-12-31.md",
+    "docs/REVIEW_ROUND_R304_2026-12-31.json",
+    "scripts/civilian_r304_mean_gap_product_enclosure.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
