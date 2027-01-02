@@ -1,0 +1,1 @@
+let n=112500000n,d=91931n,k=10000n,b=n*k/d;if(!(b*d<n*k&&(b+1n)*d>n*k)||b!==12237438n||n+d!==112591931n)throw Error("scope");console.log(JSON.stringify({exactRatio:[String(n),String(d)],strictDecimalBracket:["1223.7438","1223.7439"],bindingStep:2,actualResidual:null}));

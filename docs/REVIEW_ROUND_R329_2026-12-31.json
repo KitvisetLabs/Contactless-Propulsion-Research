@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R329",
+  "base": "047f6ba42a665bf45d24f7178968f78d8fff96de",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_LOST_RETAINED_RATIO_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_LOST_RETAINED_RATIO_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R329_2026-12-31.md",
+    "docs/REVIEW_ROUND_R329_2026-12-31.json",
+    "scripts/civilian_r329_nested_rounding_lost_retained_ratio.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
