@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R290",
+  "base": "c56ea0d37b910442c983eca46ce9c68ea3b949ef",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RELATIVE_LOSS_SHORTFALL_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RELATIVE_LOSS_SHORTFALL_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R290_2026-12-31.md",
+    "docs/REVIEW_ROUND_R290_2026-12-31.json",
+    "scripts/civilian_r290_relative_loss_shortfall.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
