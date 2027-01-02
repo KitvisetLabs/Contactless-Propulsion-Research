@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R325",
+  "base": "6152523a52a8c786db9ab102a6085bff42b28515",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_WORST_RELATIVE_LOSS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_WORST_RELATIVE_LOSS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R325_2026-12-31.md",
+    "docs/REVIEW_ROUND_R325_2026-12-31.json",
+    "scripts/civilian_r325_nested_rounding_worst_relative_loss.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

@@ -1,0 +1,12 @@
+{
+  "exact": [
+    "112500000",
+    "112591931"
+  ],
+  "strictDecimalBracket": [
+    "0.99918350",
+    "0.99918351"
+  ],
+  "bindingStep": 2,
+  "actualResidual": null
+}

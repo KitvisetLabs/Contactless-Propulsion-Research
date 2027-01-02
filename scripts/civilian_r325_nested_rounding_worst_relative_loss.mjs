@@ -1,0 +1,1 @@
+let d=112591931n,n=91931n,l=d-n,k=100000000n,b=l*k/d;if(l!==112500000n||!(b*d<l*k&&(b+1n)*d>l*k))throw Error("scope");console.log(JSON.stringify({exact:[String(l),String(d)],strictDecimalBracket:["0.99918350","0.99918351"],bindingStep:2,actualResidual:null}));
