@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — nearest-cell rounding margin
+
+Same-parent [R315](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/a9225f8eed34ae2e4d0e6d6edc06f4c758ee70a1/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ROUNDING_UNIT_NORMALIZED_ERRORS_2026-12-31.json) blobb78dd96e8670bce827d55f4db0df863898a754af. Exact normalized distance to nearest rounding-cell boundary = 1/2 − unit-normalized absolute error; all strictly positive. Historical NSO context [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). Shared historical data, no additional observations or actual household welfare. Next absolute cell margin by scale.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NEAREST_CELL_ROUNDING_MARGIN_2026-12-31.json), `node scripts/civilian_r316_nearest_cell_rounding_margin.mjs`; V8 checked.
