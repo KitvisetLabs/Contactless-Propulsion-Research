@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R319",
+  "base": "05b7b2d56549b9e92f95aa070af8bd7dcd63f9e2",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_SCALE_MONOTONICITY_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_SCALE_MONOTONICITY_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R319_2026-12-31.md",
+    "docs/REVIEW_ROUND_R319_2026-12-31.json",
+    "scripts/civilian_r319_nested_rounding_scale_monotonicity.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
