@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R322",
+  "base": "9c1da51e90e9a8d39dbebb781dd3c213f5a94228",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_RATIO_TELESCOPING_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_RATIO_TELESCOPING_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R322_2026-12-31.md",
+    "docs/REVIEW_ROUND_R322_2026-12-31.json",
+    "scripts/civilian_r322_nested_rounding_ratio_telescoping.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
