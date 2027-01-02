@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R302",
+  "base": "fdc2305e71d09744b32e3e8b8def097f5d21b097",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_MEAN_GAP_GM_NORMALIZATION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_MEAN_GAP_GM_NORMALIZATION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R302_2026-12-31.md",
+    "docs/REVIEW_ROUND_R302_2026-12-31.json",
+    "scripts/civilian_r302_mean_gap_gm_normalization.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
