@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — paired rounding errors
+
+Same-parent [R312](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/d28f22dcaa72ece15709b71cfab8a1a8867256d3/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PAIRED_ROUNDING_COMPLEMENT_2026-12-31.json) blobc06a9866a211595a144ea035c323cc22c678f6b5. All eleven nearest-rounding error pairs are exact negatives at common scale 10^10; each magnitude strictly less than half its rounding unit. Historical NSO context [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). Shared historical data, no additional observations or actual household welfare. Next error magnitude maximum at each scale.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PAIRED_ROUNDING_ERRORS_2026-12-31.json), `node scripts/civilian_r313_paired_rounding_errors.mjs`; V8 checked.
