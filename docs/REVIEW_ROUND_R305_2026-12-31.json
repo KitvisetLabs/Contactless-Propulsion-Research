@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R305",
+  "base": "3c0d8a05883895a847f59c61c420928f8baaa3da",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRODUCT_ENCLOSURE_SHRINKAGE_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRODUCT_ENCLOSURE_SHRINKAGE_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R305_2026-12-31.md",
+    "docs/REVIEW_ROUND_R305_2026-12-31.json",
+    "scripts/civilian_r305_product_enclosure_shrinkage.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
