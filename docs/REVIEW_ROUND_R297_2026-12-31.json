@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R297",
+  "base": "56ca4e6f4639436b30952500cac672b41e33a4d2",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_GEOMETRIC_MEAN_IDENTITY_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_GEOMETRIC_MEAN_IDENTITY_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R297_2026-12-31.md",
+    "docs/REVIEW_ROUND_R297_2026-12-31.json",
+    "scripts/civilian_r297_geometric_mean_identity.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
