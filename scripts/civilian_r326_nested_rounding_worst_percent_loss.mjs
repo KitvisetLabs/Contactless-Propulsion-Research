@@ -1,0 +1,1 @@
+let d=112591931n,n=112500000n,l=n*100n,k=1000000n,b=l*k/d;if(!(b*d<l*k&&(b+1n)*d>l*k)||b!==99918350n)throw Error("scope");console.log(JSON.stringify({exactPercentage:[String(l),String(d)],strictDecimalBracket:["99.918350","99.918351"],bindingStep:2,actualResidual:null}));
