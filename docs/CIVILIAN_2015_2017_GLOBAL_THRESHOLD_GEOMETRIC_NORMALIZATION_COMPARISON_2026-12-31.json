@@ -1,0 +1,14 @@
+{
+  "strictOrder": true,
+  "strictNormalizedFloor10000": "197",
+  "geometricLower": [
+    "9963",
+    "500000"
+  ],
+  "geometricUpper": [
+    "19927",
+    "1000000"
+  ],
+  "centerNormalizedFloor10000": "201",
+  "actualResidual": null
+}
