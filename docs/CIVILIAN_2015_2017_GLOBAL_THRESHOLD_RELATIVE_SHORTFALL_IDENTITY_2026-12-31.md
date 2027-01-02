@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — relative shortfall identity
+
+Same-source ratio enclosure [R268](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/023b12a92f536831b902b2d6e30647596310fcf0/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_REFINED_ATANH_RATIO_2026-12-31.json) blob a0f42505cdb53161f89159d2dd07da165932f80c. Exact algebraic cross-check: 1−(center loss / strict loss) equals (strict loss−center loss)/strict loss, verified as reduced rational; [0.0197,0.0198). Historical NSO metadata: [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). No actual household welfare. Next alternative normalization by center loss.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RELATIVE_SHORTFALL_IDENTITY_2026-12-31.json), `node scripts/civilian_r291_relative_shortfall_identity.mjs`; V8 checked.
