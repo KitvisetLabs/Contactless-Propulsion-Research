@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — normalization gap factorization
+
+Same-source ratio enclosure [R268](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/023b12a92f536831b902b2d6e30647596310fcf0/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_REFINED_ATANH_RATIO_2026-12-31.json) blob a0f42505cdb53161f89159d2dd07da165932f80c. For positive strict loss L and center loss C < L, (L−C)/C−(L−C)/L=(L−C)²/(LC), exactly verified; [0.000397,0.000398). Historical NSO metadata: [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). No actual household welfare. Next square-root relation.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NORMALIZATION_GAP_FACTORIZATION_2026-12-31.json), `node scripts/civilian_r294_normalization_gap_factorization.mjs`; V8 checked.

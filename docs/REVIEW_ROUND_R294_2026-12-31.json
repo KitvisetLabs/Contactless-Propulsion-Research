@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R294",
+  "base": "cdd81b0c5e4168b84e079908d147f0b60863d2fc",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NORMALIZATION_GAP_FACTORIZATION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NORMALIZATION_GAP_FACTORIZATION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R294_2026-12-31.md",
+    "docs/REVIEW_ROUND_R294_2026-12-31.json",
+    "scripts/civilian_r294_normalization_gap_factorization.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
