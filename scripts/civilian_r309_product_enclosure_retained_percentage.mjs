@@ -1,0 +1,1 @@
+let [p,q]=["249987591931","2500000000"].map(BigInt),a=100n*q-p,b=q,k=a*1000000n/b;if(a<=0n||a+p!==100n*b||k!==4963n)throw Error("scope");console.log(JSON.stringify({retainedPercent:[String(a),String(b)],floorMicroPercent:String(k),sumPercent:"100",actualResidual:null}));

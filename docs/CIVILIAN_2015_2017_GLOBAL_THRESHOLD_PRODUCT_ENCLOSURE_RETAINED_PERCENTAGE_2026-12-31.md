@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — exact retained percentage
+
+Same-parent [R308](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/000779597996e87a3587200d363b4fec428be616/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRODUCT_ENCLOSURE_PERCENT_SHRINKAGE_2026-12-31.json) blobefdaca9b635e667b08587e943bb30bed34deb647. Positive complement of exact percentage shrinkage sums exactly to 100%; retained percentage is exact rational. Historical NSO context [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). Shared historical data, no additional observations or actual household welfare. Next decimal precision certificate.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRODUCT_ENCLOSURE_RETAINED_PERCENTAGE_2026-12-31.json), `node scripts/civilian_r309_product_enclosure_retained_percentage.mjs`; V8 checked.
