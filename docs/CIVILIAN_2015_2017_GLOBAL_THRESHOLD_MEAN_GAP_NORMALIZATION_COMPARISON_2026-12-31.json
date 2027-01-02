@@ -1,0 +1,6 @@
+{
+  "strictOrder": true,
+  "gapLowerFloor1e12": "764",
+  "gapUpperCeiling1e12": "5748",
+  "actualResidual": null
+}

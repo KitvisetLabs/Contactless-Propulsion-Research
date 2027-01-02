@@ -1,0 +1,2 @@
+// Parent exact interval results R301 and R302; shared true quantity, not independent observations.
+let A=["49630839","49632084"].map(BigInt),G=["49632849","49636586"].map(BigInt);if(A[1]>=G[0])throw Error("intervals overlap");let gap=[G[0]-A[1]-1n,G[1]+1n-A[0]];if(gap[0]<=0n)throw Error("order");console.log(JSON.stringify({strictOrder:true,gapLowerFloor1e12:String(gap[0]),gapUpperCeiling1e12:String(gap[1]),actualResidual:null}));
