@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — terminating decimal certificate
+
+Same-parent [R309](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/04cc1fb23dcfedc1ff8410be2b6001c09ba0cdef/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRODUCT_ENCLOSURE_RETAINED_PERCENTAGE_2026-12-31.json) blob1c5eb4ea5eb12eb22aa42aa4b6f072b8b2a92c85. Reduced denominator factors only 2 and 5; exact scaling and final nonzero digit prove minimal terminating precision of retained percent. Historical NSO context [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). Shared historical data, no additional observations or actual household welfare. Next exact fixed-decimal complement.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_RETAINED_PERCENT_TERMINATING_CERTIFICATE_2026-12-31.json), `node scripts/civilian_r310_retained_percent_terminating_certificate.mjs`; V8 checked.
