@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R321",
+  "base": "7fcf4a27e144611b3b9c58abbf6e05c10e682149",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_STRICT_DROP_RATIOS_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_STRICT_DROP_RATIOS_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R321_2026-12-31.md",
+    "docs/REVIEW_ROUND_R321_2026-12-31.json",
+    "scripts/civilian_r321_nested_rounding_strict_drop_ratios.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

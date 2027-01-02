@@ -1,0 +1,85 @@
+{
+  "rows": [
+    {
+      "maxPlaces": "1",
+      "retainedRatio": [
+        "112591931",
+        "1237591931"
+      ],
+      "strict": true
+    },
+    {
+      "maxPlaces": "2",
+      "retainedRatio": [
+        "91931",
+        "112591931"
+      ],
+      "strict": true
+    },
+    {
+      "maxPlaces": "3",
+      "retainedRatio": [
+        "1",
+        "1"
+      ],
+      "strict": false
+    },
+    {
+      "maxPlaces": "4",
+      "retainedRatio": [
+        "33069",
+        "91931"
+      ],
+      "strict": true
+    },
+    {
+      "maxPlaces": "5",
+      "retainedRatio": [
+        "1477",
+        "11023"
+      ],
+      "strict": true
+    },
+    {
+      "maxPlaces": "6",
+      "retainedRatio": [
+        "227",
+        "1477"
+      ],
+      "strict": true
+    },
+    {
+      "maxPlaces": "7",
+      "retainedRatio": [
+        "56",
+        "681"
+      ],
+      "strict": true
+    },
+    {
+      "maxPlaces": "8",
+      "retainedRatio": [
+        "13",
+        "112"
+      ],
+      "strict": true
+    },
+    {
+      "maxPlaces": "9",
+      "retainedRatio": [
+        "1",
+        "26"
+      ],
+      "strict": true
+    },
+    {
+      "maxPlaces": "10",
+      "retainedRatio": [
+        "1",
+        "2"
+      ],
+      "strict": true
+    }
+  ],
+  "actualResidual": null
+}
