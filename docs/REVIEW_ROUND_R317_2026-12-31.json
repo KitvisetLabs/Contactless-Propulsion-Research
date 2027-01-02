@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R317",
+  "base": "d5e3162f43eacb8ccb7388cf654c6315cb2354f1",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ABSOLUTE_ROUNDING_CELL_MARGIN_SCALES_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ABSOLUTE_ROUNDING_CELL_MARGIN_SCALES_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R317_2026-12-31.md",
+    "docs/REVIEW_ROUND_R317_2026-12-31.json",
+    "scripts/civilian_r317_absolute_rounding_cell_margin_scales.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

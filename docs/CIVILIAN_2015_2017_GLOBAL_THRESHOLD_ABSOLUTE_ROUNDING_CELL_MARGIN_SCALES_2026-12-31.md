@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — absolute rounding-cell margins
+
+Same-parent [R316](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/d5e3162f43eacb8ccb7388cf654c6315cb2354f1/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NEAREST_CELL_ROUNDING_MARGIN_2026-12-31.json) blobe5c21b11b72f0a25f5e17b822327a049674740f3. Scale exact unit-normalized distance by 10^-k, yielding positive absolute margins in percentage points. Exact minimum compared by cross products; same historical data. Historical NSO context [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). No actual household welfare. Next largest safe common perturbation across selected scales.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ABSOLUTE_ROUNDING_CELL_MARGIN_SCALES_2026-12-31.json), `node scripts/civilian_r317_absolute_rounding_cell_margin_scales.mjs`; V8 checked.
