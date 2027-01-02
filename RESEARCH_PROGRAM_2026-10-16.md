@@ -2,6 +2,12 @@
 
 > **หลักสำคัญด้านบารมีและการไม่เบียดเบียน** เมื่อผู้ทดสอบขอหยุดเพราะกังวลเรื่องความปลอดภัย ใครรับเรื่องและทบทวนก่อนเริ่มใหม่ [ดูแนวปฏิบัติและบันทึกประกอบงานวิจัย](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md)
 
+> [!IMPORTANT]
+> **ทองคำจากตะกั่วและไฟฟ้าฟิวชัน • เป้าหมายร่วมจากชุมชนสู่เมืองใหม่**  
+> แยกโจทย์รถยนต์ การบินในอากาศ การขึ้นวงโคจร และการเดินทางในอวกาศ ให้ประเมินน้ำหนักระบบพลังงานและความปลอดภัยตลอดภารกิจตั้งแต่ยานส่วนบุคคลจนถึงขนส่งสาธารณะ  
+> [แผนร่วมจากไร่สู่เมืองและเศรษฐกิจอวกาศ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [หลักฐานและข้อจำกัด](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md)  
+> **“ไอเสียเป็นทองคำ”** เป็นวิสัยทัศน์ระยะไกล ต้องพิสูจน์การเก็บทองคำจากตะกั่วในระบบปิดพร้อมไฟฟ้าสุทธิ แยกจากสารที่ปล่อยออก ยังไม่มีผลยืนยันบนยานหรือรายได้ที่นำมาค้ำแผนเมืองได้
+
 Date: 2026-10-16 | Status: PROPOSED / MODEL_ONLY | Primary owner: Lane I
 Source conversation: https://chatgpt.com/share/6ad1b8c8-1728-83ec-879b-59abee2fb891?ogimg=plain
 Source page title: สนามแม่เหล็กสร้างรถลอย. The public page did not expose its full transcript to the retrieval interface; scope below is based on the owner's stated requirements, not a purported verbatim transcript.
