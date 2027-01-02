@@ -1,0 +1,1 @@
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}let [d,n]=["250000000000","12408069"].map(BigInt),a=100n*(d-n),b=d,g=gcd(a,b),p=a/g,q=b/g,scale=1000000n,k=p*scale/q;if(p*d!==q*a||k<99990000n||k>=100000000n)throw Error("scope");console.log(JSON.stringify({percent:[String(p),String(q)],floorMicroPercent:String(k),actualResidual:null}));

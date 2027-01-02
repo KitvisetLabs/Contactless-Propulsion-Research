@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — strict percentage shrinkage
+
+Same-parent [R307](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/350c27e8e5b168d9cb4eb07ce39ce79b1aa97d67/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRODUCT_ENCLOSURE_RECIPROCAL_COMPRESSION_2026-12-31.json) blob8b68a47248eeb61a8be1f3cee9fa7ae2fc9c6201. Exact shrinkage percentage 100(1−new/old) derived from reciprocal width factor. Historical NSO context [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). Shared historical data, no additional observations or actual household welfare. Next exact retained percentage.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRODUCT_ENCLOSURE_PERCENT_SHRINKAGE_2026-12-31.json), `node scripts/civilian_r308_product_enclosure_percent_shrinkage.mjs`; V8 checked.
