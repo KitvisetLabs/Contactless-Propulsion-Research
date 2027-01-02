@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "id": "coarse",
+      "selected": [
+        "0",
+        "1",
+        "2"
+      ],
+      "strictRadius": [
+        "91931",
+        "2500000000"
+      ],
+      "binding": [
+        "2"
+      ],
+      "boundaryGuaranteed": false
+    },
+    {
+      "id": "medium",
+      "selected": [
+        "3",
+        "4",
+        "5"
+      ],
+      "strictRadius": [
+        "4431",
+        "2500000000"
+      ],
+      "binding": [
+        "5"
+      ],
+      "boundaryGuaranteed": false
+    },
+    {
+      "id": "fine",
+      "selected": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "strictRadius": [
+        "1",
+        "20000000000"
+      ],
+      "binding": [
+        "10"
+      ],
+      "boundaryGuaranteed": false
+    },
+    {
+      "id": "all",
+      "selected": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "strictRadius": [
+        "1",
+        "20000000000"
+      ],
+      "binding": [
+        "10"
+      ],
+      "boundaryGuaranteed": false
+    }
+  ],
+  "actualResidual": null
+}

@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — common strict rounding perturbation
+
+Same-parent [R317](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/e4fe10eb3dd0bc0a1cbc934e2530b30ebb93a5cc/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ABSOLUTE_ROUNDING_CELL_MARGIN_SCALES_2026-12-31.json) blob9ccbdf0686ca08b64427e20ce11939400958d0c7. Common strict perturbation radius is min absolute margin across predeclared coarse 0–2, medium3–5, fine6–10, all0–10; boundary excluded because tie policy may differ. Exact binding scale(s) recorded. Historical NSO context [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). No actual household welfare. Next nested-scale radius monotonicity.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_COMMON_STRICT_ROUNDING_PERTURBATION_2026-12-31.json), `node scripts/civilian_r318_common_strict_rounding_perturbation.mjs`; V8 checked.
