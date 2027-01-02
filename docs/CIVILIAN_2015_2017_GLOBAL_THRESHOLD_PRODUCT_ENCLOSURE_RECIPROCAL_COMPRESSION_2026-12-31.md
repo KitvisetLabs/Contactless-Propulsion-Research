@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — reciprocal compression
+
+Same-parent [R306](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/2ff060f831ad3602827f4988d70d5531440fb2cb/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRODUCT_ENCLOSURE_RETAINED_FRACTION_2026-12-31.json) blobfccd1ee405b57bf9a11d8ab332dcbc6cc4bf0f72. Reciprocal of exact retained fraction is exact old/new width quotient with rational identity checked. Historical NSO context [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). Shared historical data, no additional observations or actual household welfare. Next strict percentage shrinkage.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRODUCT_ENCLOSURE_RECIPROCAL_COMPRESSION_2026-12-31.json), `node scripts/civilian_r307_product_enclosure_reciprocal_compression.mjs`; V8 checked.

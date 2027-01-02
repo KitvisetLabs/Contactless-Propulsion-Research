@@ -1,0 +1,1 @@
+let [n,d]=["12408069","250000000000"].map(BigInt),a=d,b=n,floor100=a*100n/b;if(n*d!==d*n||a*n!==b*d||floor100/100n!==20148n)throw Error("scope");console.log(JSON.stringify({reciprocal:[String(a),String(b)],floor100:String(floor100),identity:true,actualResidual:null}));

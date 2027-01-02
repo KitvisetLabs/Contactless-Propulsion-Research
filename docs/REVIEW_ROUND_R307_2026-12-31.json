@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R307",
+  "base": "2ff060f831ad3602827f4988d70d5531440fb2cb",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRODUCT_ENCLOSURE_RECIPROCAL_COMPRESSION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRODUCT_ENCLOSURE_RECIPROCAL_COMPRESSION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R307_2026-12-31.md",
+    "docs/REVIEW_ROUND_R307_2026-12-31.json",
+    "scripts/civilian_r307_product_enclosure_reciprocal_compression.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
