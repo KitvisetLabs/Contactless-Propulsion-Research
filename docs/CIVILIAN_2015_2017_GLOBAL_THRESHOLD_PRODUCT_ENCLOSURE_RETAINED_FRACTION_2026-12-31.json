@@ -1,0 +1,12 @@
+{
+  "fraction": [
+    "12408069",
+    "250000000000"
+  ],
+  "removedFraction": [
+    "249987591931",
+    "250000000000"
+  ],
+  "floorPPB": "49632",
+  "actualResidual": null
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R306",
+  "base": "557b03dcada7c2a2bb148f584f903d122dca6de9",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRODUCT_ENCLOSURE_RETAINED_FRACTION_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PRODUCT_ENCLOSURE_RETAINED_FRACTION_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R306_2026-12-31.md",
+    "docs/REVIEW_ROUND_R306_2026-12-31.json",
+    "scripts/civilian_r306_product_enclosure_retained_fraction.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

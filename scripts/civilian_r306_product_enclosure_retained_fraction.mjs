@@ -1,0 +1,1 @@
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}let n=247367263584n,d=4984000000000000n,g=gcd(n,d),a=n/g,b=d/g;if(a*b<=0n||a*d!==b*n||a>=b)throw Error("scope");console.log(JSON.stringify({fraction:[String(a),String(b)],removedFraction:[String(b-a),String(b)],floorPPB:String(a*1000000000n/b),actualResidual:null}));
