@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R320",
+  "base": "e63414e027cd062b2cb9305ec8ad963d4804ba2a",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_BINDING_SWITCHES_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_BINDING_SWITCHES_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R320_2026-12-31.md",
+    "docs/REVIEW_ROUND_R320_2026-12-31.json",
+    "scripts/civilian_r320_nested_rounding_binding_switches.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

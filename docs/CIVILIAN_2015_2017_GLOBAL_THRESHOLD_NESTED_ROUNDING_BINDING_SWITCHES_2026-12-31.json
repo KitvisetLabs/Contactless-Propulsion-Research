@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "maxPlaces": "1",
+      "previous": "0",
+      "current": "1",
+      "switched": true
+    },
+    {
+      "maxPlaces": "2",
+      "previous": "1",
+      "current": "2",
+      "switched": true
+    },
+    {
+      "maxPlaces": "3",
+      "previous": "2",
+      "current": "2",
+      "switched": false
+    },
+    {
+      "maxPlaces": "4",
+      "previous": "2",
+      "current": "4",
+      "switched": true
+    },
+    {
+      "maxPlaces": "5",
+      "previous": "4",
+      "current": "5",
+      "switched": true
+    },
+    {
+      "maxPlaces": "6",
+      "previous": "5",
+      "current": "6",
+      "switched": true
+    },
+    {
+      "maxPlaces": "7",
+      "previous": "6",
+      "current": "7",
+      "switched": true
+    },
+    {
+      "maxPlaces": "8",
+      "previous": "7",
+      "current": "8",
+      "switched": true
+    },
+    {
+      "maxPlaces": "9",
+      "previous": "8",
+      "current": "9",
+      "switched": true
+    },
+    {
+      "maxPlaces": "10",
+      "previous": "9",
+      "current": "10",
+      "switched": true
+    }
+  ],
+  "count": 9,
+  "actualResidual": null
+}
