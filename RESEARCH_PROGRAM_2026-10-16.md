@@ -1,4 +1,7 @@
 # Lane I — Field-Agnostic Contactless Vehicle Levitation and Propulsion
+
+> **หลักสำคัญด้านบารมีและการไม่เบียดเบียน** เมื่อผู้ทดสอบขอหยุดเพราะกังวลเรื่องความปลอดภัย ใครรับเรื่องและทบทวนก่อนเริ่มใหม่ [ดูแนวปฏิบัติและบันทึกประกอบงานวิจัย](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md)
+
 Date: 2026-10-16 | Status: PROPOSED / MODEL_ONLY | Primary owner: Lane I
 Source conversation: https://chatgpt.com/share/6ad1b8c8-1728-83ec-879b-59abee2fb891?ogimg=plain
 Source page title: สนามแม่เหล็กสร้างรถลอย. The public page did not expose its full transcript to the retrieval interface; scope below is based on the owner's stated requirements, not a purported verbatim transcript.
