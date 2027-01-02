@@ -1,0 +1,14 @@
+{
+  "totalToRetained": [
+    "112591931",
+    "91931"
+  ],
+  "lostToRetained": [
+    "112500000",
+    "91931"
+  ],
+  "difference": "1",
+  "scaledFloorDifference": "10000",
+  "bindingStep": 2,
+  "actualResidual": null
+}

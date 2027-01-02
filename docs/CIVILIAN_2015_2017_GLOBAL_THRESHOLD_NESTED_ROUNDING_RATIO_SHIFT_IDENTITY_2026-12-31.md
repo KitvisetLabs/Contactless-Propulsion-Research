@@ -1,0 +1,5 @@
+# Civilian historical aggregate exact ratio shift identity
+
+Parent [R329 lost/retained](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_LOST_RETAINED_RATIO_2026-12-31.md), 84d963dd8ffb3519c99d75265611f57232b5af79. Total-to-retained minus lost-to-retained equals exactly 1: (112591931−112500000)/91931=1; four-decimal lower scaled integers differ by exactly 10000. Step2 alone binds. Historical civilian reporting sensitivity only, not actual household welfare. [Thai NSO 2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [Thai NSO 2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [NSO source](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69); numerical facts only. Next ratio relative difference. No engineering.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_RATIO_SHIFT_IDENTITY_2026-12-31.json), `node scripts/civilian_r330_nested_rounding_ratio_shift_identity.mjs`; V8 checked.

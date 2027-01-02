@@ -1,0 +1,1 @@
+let n=112500000n,d=91931n,t=112591931n;if(t-n!==d||t*d-n*d!==d*d)throw Error("scope");let k=10000n,b=n*k/d,a=t*k/d;if(a-b!==k)throw Error("decimal");console.log(JSON.stringify({totalToRetained:[String(t),String(d)],lostToRetained:[String(n),String(d)],difference:"1",scaledFloorDifference:String(a-b),bindingStep:2,actualResidual:null}));

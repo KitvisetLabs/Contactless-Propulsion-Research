@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R330",
+  "base": "84d963dd8ffb3519c99d75265611f57232b5af79",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_RATIO_SHIFT_IDENTITY_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_RATIO_SHIFT_IDENTITY_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R330_2026-12-31.md",
+    "docs/REVIEW_ROUND_R330_2026-12-31.json",
+    "scripts/civilian_r330_nested_rounding_ratio_shift_identity.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
