@@ -1,0 +1,77 @@
+{
+  "results": [
+    {
+      "places": "0",
+      "maxNumerator": "49632276",
+      "denominator": "10000000000",
+      "unitNumerator": "10000000000"
+    },
+    {
+      "places": "1",
+      "maxNumerator": "49632276",
+      "denominator": "10000000000",
+      "unitNumerator": "1000000000"
+    },
+    {
+      "places": "2",
+      "maxNumerator": "49632276",
+      "denominator": "10000000000",
+      "unitNumerator": "100000000"
+    },
+    {
+      "places": "3",
+      "maxNumerator": "367724",
+      "denominator": "10000000000",
+      "unitNumerator": "10000000"
+    },
+    {
+      "places": "4",
+      "maxNumerator": "367724",
+      "denominator": "10000000000",
+      "unitNumerator": "1000000"
+    },
+    {
+      "places": "5",
+      "maxNumerator": "32276",
+      "denominator": "10000000000",
+      "unitNumerator": "100000"
+    },
+    {
+      "places": "6",
+      "maxNumerator": "2276",
+      "denominator": "10000000000",
+      "unitNumerator": "10000"
+    },
+    {
+      "places": "7",
+      "maxNumerator": "276",
+      "denominator": "10000000000",
+      "unitNumerator": "1000"
+    },
+    {
+      "places": "8",
+      "maxNumerator": "24",
+      "denominator": "10000000000",
+      "unitNumerator": "100"
+    },
+    {
+      "places": "9",
+      "maxNumerator": "4",
+      "denominator": "10000000000",
+      "unitNumerator": "10"
+    },
+    {
+      "places": "10",
+      "maxNumerator": "0",
+      "denominator": "10000000000",
+      "unitNumerator": "1"
+    }
+  ],
+  "max": {
+    "places": "0",
+    "maxNumerator": "49632276",
+    "denominator": "10000000000",
+    "unitNumerator": "10000000000"
+  },
+  "actualResidual": null
+}

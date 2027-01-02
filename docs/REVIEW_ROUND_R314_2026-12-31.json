@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R314",
+  "base": "5c6722bec628fd577f74808520828b3238dc481e",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PAIRED_ROUNDING_MAGNITUDES_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PAIRED_ROUNDING_MAGNITUDES_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R314_2026-12-31.md",
+    "docs/REVIEW_ROUND_R314_2026-12-31.json",
+    "scripts/civilian_r314_paired_rounding_magnitudes.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
