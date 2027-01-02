@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — worst retained ratio
+
+Parent exact [R321](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/9c1da51e90e9a8d39dbebb781dd3c213f5a94228/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_STRICT_DROP_RATIOS_2026-12-31.json) blob438cd6f3629a6e7a519f9d642757f2cfce8fb892. Cross-product comparison of ten exact retained-radius ratios finds minimum and all binding step labels; same historical evidence, no new observations. Historical NSO context [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). No actual household welfare. Next worst-step reciprocal.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_WORST_RETAINED_RATIO_2026-12-31.json), `node scripts/civilian_r323_nested_rounding_worst_retained_ratio.mjs`; V8 checked.

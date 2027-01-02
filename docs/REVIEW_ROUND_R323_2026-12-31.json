@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "round": "R323",
+  "base": "6df6523dc3f17c21f582cae814f9957e9ccf4944",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_WORST_RETAINED_RATIO_2026-12-31.json",
+    "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_NESTED_ROUNDING_WORST_RETAINED_RATIO_2026-12-31.md",
+    "docs/CIVILIAN_RESEARCH_HANDOFF_R323_2026-12-31.md",
+    "docs/REVIEW_ROUND_R323_2026-12-31.json",
+    "scripts/civilian_r323_nested_rounding_worst_retained_ratio.mjs"
+  ],
+  "expectedCount": 5,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
