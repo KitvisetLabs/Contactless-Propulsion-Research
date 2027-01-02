@@ -2,6 +2,12 @@
 Date: 2026-10-16 | Status: RESEARCH_PLAN / MODEL_ONLY
 Canonical base: RESEARCH_PROGRAM_2026-10-16.md; main sync: integration/MAIN_COMMIT_SYNC_POLICY_2026-10-16.md; cross-lane: integration/PERMANENT_CROSS_LANE_CONTINUOUS_INTEGRATION_PROTOCOL_2026-10-16.md.
 
+> [!IMPORTANT]
+> **ทองคำจากตะกั่วและไฟฟ้าฟิวชัน • เป้าหมายร่วมจากชุมชนสู่เมืองใหม่**  
+> แยกแหล่งไฟฟ้าบนยานจากนอกยาน และแยกแรงขับในอากาศจากการเร่งมวลขับดันในสุญญากาศ ประเมินว่าการดัดแปลงเครื่องบินต้องเปลี่ยนระบบใดก่อนสรุปถึงการใช้แทนจรวดเคมี  
+> [แผนร่วมจากไร่สู่เมืองและเศรษฐกิจอวกาศ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [หลักฐานและข้อจำกัด](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md)  
+> **“ไอเสียเป็นทองคำ”** เป็นวิสัยทัศน์ระยะไกล ต้องพิสูจน์การเก็บทองคำจากตะกั่วในระบบปิดพร้อมไฟฟ้าสุทธิ แยกจากสารที่ปล่อยออก ยังไม่มีผลยืนยันบนยานหรือรายได้ที่นำมาค้ำแผนเมืองได้
+
 ## Mission
 Research whether ionic jet / electrohydrodynamic (EHD) propulsion and fusion-sourced electricity could contribute to quiet, efficient, high-thrust, **fully contactless** automobile and motorcycle lift, propulsion and stabilization. Keep this work **parallel** with I-001..007, all A–H, FND/EQN. Nothing here asserts feasibility of human-scale ionic lift or vehicle-mounted fusion.
 
