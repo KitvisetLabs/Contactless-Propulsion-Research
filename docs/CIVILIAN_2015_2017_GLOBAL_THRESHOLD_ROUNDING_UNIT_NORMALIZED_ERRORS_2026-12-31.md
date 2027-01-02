@@ -1,0 +1,5 @@
+# Civilian historical socioeconomic aggregate arithmetic — unit-normalized rounding errors
+
+Same-parent [R314](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/0e95a71f6c579f0875aee8494ca3e15fc84e1145/docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_PAIRED_ROUNDING_MAGNITUDES_2026-12-31.json) blob01fbc12b5033f3e3d412bddb7ef01888355f8fa3. Exact magnitude divided by each scale rounding unit, compared as reduced fractions; all strictly below 1/2. Historical NSO context [2015](https://catalogapi.nso.go.th/api/doc/SES_29_2.pdf#page=9), [2017](https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230503192425_47888.pdf#page=67), [historical table](https://www.nso.go.th/nsoweb/downloadFile/survey/f8Q/20240702120458_45133.pdf#page=69). Shared historical data, no additional observations or actual household welfare. Next nearest-cell margin by decimal precision.
+
+[Result](CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ROUNDING_UNIT_NORMALIZED_ERRORS_2026-12-31.json), `node scripts/civilian_r315_rounding_unit_normalized_errors.mjs`; V8 checked.
